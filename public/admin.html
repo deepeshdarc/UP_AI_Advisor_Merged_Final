@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="admin-auth.js"></script>
+    <link rel="stylesheet" href="admin-modern.css" />
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Admin - UP Advisor</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: Arial, sans-serif; background: radial-gradient(circle at top left, rgba(37,99,235,0.16), transparent 24%), linear-gradient(135deg, #0f172a 0%, #111827 100%); color: #e2e8f0; padding: 20px; margin: 0; }
+        .container { max-width: 1400px; margin: auto; }
+        .card { background: rgba(15,23,42,0.86); backdrop-filter: blur(8px); border-radius: 18px; padding: 20px; margin-bottom: 25px; border: 1px solid rgba(148,163,184,0.16); box-shadow: 0 18px 40px rgba(0,0,0,0.22); }
+        .card h2 { margin-top: 0; color: #94a3b8; font-weight: 400; border-bottom: 1px solid #334155; padding-bottom: 10px; }
+        .flex { display: flex; gap: 24px; flex-wrap: wrap; align-items: flex-start; }
+        .left-panel { flex: 0 0 30%; min-width: 260px; }
+        .right-panel { flex: 1; min-width: 0; }
+        input, textarea, select, button { width: 100%; padding: 10px 14px; margin: 6px 0; border-radius: 8px; border: none; background: #0f172a; color: #e2e8f0; font-size: 14px; border: 1px solid #334155; }
+        button { background: #10a558; color: white; font-weight: bold; cursor: pointer; border: none; }
+        button:hover { background: #0f6b3d; }
+        .btn-danger { background: #ef4444; }
+        .btn-danger:hover { background: #dc2626; }
+        .btn-warning { background: #f59e0b; color: #0f172a; }
+        .btn-warning:hover { background: #d97706; }
+        .btn-success { background: #22c55e; color: #0f172a; }
+        .btn-success:hover { background: #16a34a; }
+        .btn-info { background: #3b82f6; color: #fff; }
+        .btn-info:hover { background: #2563eb; }
+        .btn-group { display: flex; gap: 10px; flex-wrap: wrap; }
+        .btn-group button { flex: 1; min-width: 100px; }
+        .table-wrap { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: 14px; }
+        th { text-align: left; padding: 12px 8px; background: #0f172a; color: #94a3b8; border-bottom: 2px solid #334155; }
+        td { padding: 10px 8px; border-bottom: 1px solid #1e293b; vertical-align: middle; }
+        tr:hover td { background: #2a3a52; }
+        .badge { display: inline-block; padding: 2px 10px; border-radius: 50px; font-size: 11px; font-weight: bold; background: #334155; color: #94a3b8; }
+        .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); z-index: 1000; overflow-y: auto; padding: 30px; }
+        .modal-content { max-width: 950px; margin: auto; background: #1e293b; border-radius: 16px; padding: 30px; border: 1px solid #334155; }
+        .modal-close { float: right; background: none; border: none; color: #94a3b8; font-size: 28px; cursor: pointer; width: auto; padding: 0 10px; }
+        .log { background: #0f172a; padding: 15px; border-radius: 8px; height: 120px; overflow-y: scroll; font-size: 13px; font-family: monospace; margin-top: 15px; }
+        .success { color: #4ade80; }
+        .error { color: #f87171; }
+        .status-badge { display: inline-block; padding: 2px 12px; border-radius: 50px; font-size: 12px; font-weight: bold; }
+        .status-exists { background: #f59e0b; color: #000; }
+        .status-new { background: #4ade80; color: #000; }
+        #previewArea { background: #0f172a; border-radius: 8px; padding: 20px; max-height: 650px; overflow-y: auto; }
+        #extractedPreview { white-space: pre-wrap; font-family: monospace; font-size: 13px; background: #0a0f1a; padding: 15px; border-radius: 6px; min-height: 180px; border: 1px solid #1e293b; }
+        .match-list { margin: 10px 0; padding: 10px; background: #0a0f1a; border-radius: 8px; border: 1px solid #334155; }
+        .match-list .match-item { padding: 8px 12px; margin: 6px 0; background: #1e293b; border-radius: 4px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+        .match-list .match-item.exact { border-left: 4px solid #4ade80; background: #0a2a1a; }
+        .match-list .match-item.similar { border-left: 4px solid #f59e0b; }
+        .match-list .match-item .name { font-weight: bold; }
+        .match-list .match-item .id { color: #94a3b8; font-size: 12px; margin-left: 10px; }
+        .match-list .match-item .badge-exact { background: #4ade80; color: #000; padding: 2px 8px; border-radius: 50px; font-size: 10px; font-weight: bold; margin-left: 10px; }
+        .match-list .match-item .badge-similar { background: #f59e0b; color: #000; padding: 2px 8px; border-radius: 50px; font-size: 10px; font-weight: bold; margin-left: 10px; }
+        .match-list .match-item .action-radio { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+        .match-list .match-item .action-radio input[type="radio"] { width: auto; margin: 0; }
+        #addNewRadioWrap { padding: 8px 12px; background: #0a0f1a; border-radius: 4px; margin-bottom: 8px; display: flex; align-items: center; gap: 10px; border: 1px solid #334155; }
+
+        .quick-field-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin: 10px 0; }
+        .quick-field-item { background: #0f172a; padding: 8px 12px; border-radius: 6px; border: 1px solid #1e293b; display: flex; flex-direction: column; }
+        .quick-field-item label { font-weight: bold; color: #94a3b8; font-size: 13px; margin-bottom: 4px; display: flex; justify-content: space-between; align-items: center; }
+        .quick-field-item label small { font-weight: normal; color: #64748b; font-size: 11px; }
+        .quick-field-item input, .quick-field-item textarea, .quick-field-item select { width: 100%; padding: 8px 10px; border-radius: 6px; border: none; background: #1e293b; color: #e2e8f0; font-size: 13px; border: 1px solid #334155; }
+        .quick-field-item textarea { resize: vertical; min-height: 60px; font-family: monospace; white-space: pre-wrap; word-wrap: break-word; }
+        .quick-field-item textarea.large { min-height: 120px; }
+        .quick-field-item .hint { color: #64748b; font-size: 11px; margin-top: 2px; }
+
+        .process-image-area { margin-top: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 8px; background: #0f172a; border-radius: 6px; border: 1px dashed #334155; }
+        .process-image-area .preview { display: flex; align-items: center; gap: 10px; }
+        .process-image-area .preview img { max-width: 120px; max-height: 80px; border-radius: 6px; border: 1px solid #334155; }
+        .process-image-area .actions { display: flex; gap: 6px; }
+        .process-image-area .actions button { width: auto; padding: 4px 10px; font-size: 12px; }
+
+        .new-field-row { display: flex; gap: 10px; margin-bottom: 8px; align-items: center; flex-wrap: wrap; background: #1e293b; padding: 8px; border-radius: 6px; border: 1px solid #334155; }
+        .new-field-row input { flex: 1; min-width: 150px; margin: 0; }
+        .new-field-row .btn-danger { width: auto; padding: 4px 12px; font-size: 12px; }
+        #quickEditContainer { max-height: 600px; overflow-y: auto; }
+        #quickEditStatus { color: #94a3b8; font-size: 14px; }
+        @media (max-width: 768px) { .quick-field-grid { grid-template-columns: 1fr; } }
+        .modal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .modal-grid .full { grid-column: 1 / -1; }
+        @media (max-width: 600px) { .modal-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+<div class="container" id="app">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; margin-bottom:18px;">
+        <div>
+            <h1 style="margin:0 0 6px; font-size: 30px;">🤖 Super Admin Dashboard</h1>
+            <p style="margin:0; color: #94a3b8;">Manage schemes, keywords, benefits, and ingest new PDFs in one place.</p>
+        </div>
+        <div style="padding:10px 14px; border:1px solid #334155; border-radius:999px; background:#0f172a; color:#e2e8f0;">⚡ Fast scheme updates</div>
+    </div>
+
+    <div class="card">
+        <h2>📄 PDF Ingest (Extract + Add/Update)</h2>
+        <div class="flex">
+            <div class="left-panel">
+                <div style="background:#0f172a; border:1px solid #334155; border-radius:10px; padding:12px; margin-bottom:12px;">
+                    <label style="display:block; margin-bottom:6px; color:#94a3b8; font-size:13px;">Upload PDF</label>
+                    <input type="file" id="pdfFile" accept=".pdf">
+                </div>
+                <div style="background:#0f172a; border:1px solid #334155; border-radius:10px; padding:12px; margin-bottom:12px;">
+                    <label style="display:block; margin-bottom:6px; color:#94a3b8; font-size:13px;">Admin Secret Key</label>
+                    <input type="password" id="adminKey" placeholder="Admin API Key (managed by login)" value="" autocomplete="off" readonly>
+                </div>
+                <div class="btn-group">
+                    <button onclick="extractPDF()">📤 Step 1: Extract & Preview</button>
+                </div>
+            </div>
+            <div class="right-panel">
+                <div id="previewArea" style="display:none;">
+                    <h4>📋 Extracted Data Preview</h4>
+                    <div id="extractedPreview"></div>
+                    <div id="matchingSchemesContainer" style="margin-top:15px; display:none;">
+                        <h5>📌 Choose Action:</h5>
+                        <div id="matchingSchemesList" class="match-list"></div>
+                    </div>
+                    <div id="saveStatus" style="margin:10px 0;"></div>
+                    <button onclick="saveScheme()" class="btn-warning" style="width:100%; padding:14px; font-size:16px;">💾 Step 2: Confirm & Save</button>
+                </div>
+            </div>
+        </div>
+        <div class="log" id="logBox">✅ System Ready. Upload PDF to extract...</div>
+    </div>
+
+    <div class="card">
+        <h2>📋 All Schemes (Manage Keywords & Synonyms)</h2>
+        <button onclick="loadAllSchemes()" style="width:auto; padding:8px 20px;">📂 लोड करें</button>
+        <div class="table-wrap" style="margin-top:15px;">
+            <table>
+                <thead><tr><th>ID</th><th>Name</th><th>Category</th><th>Keywords</th><th>Actions</th></tr></thead>
+                <tbody id="schemesTableBody">
+                    <tr><td colspan="5" style="text-align:center; color:#64748b; padding:40px 0;">📌 कृपया <strong>“लोड करें”</strong> बटन दबाएँ।</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>⚙️ Advanced Scheme Editor (Quick Edit & Add Fields)</h2>
+        <div class="flex" style="align-items: center;">
+            <div style="flex: 3;">
+                <label style="display:block; margin-bottom:4px;">Select Scheme</label>
+                <select id="quickEditSchemeSelect" onchange="loadSchemeForQuickEdit()">
+                    <option value="">-- Select a Scheme --</option>
+                </select>
+            </div>
+            <div style="flex: 1; display: flex; gap: 10px; margin-top: 22px;">
+                <button onclick="loadQuickEditorSchemes()" style="width:auto; padding: 10px 20px; background: #3b82f6;">📂 Load</button>
+            </div>
+        </div>
+        <div id="quickEditContainer" style="margin-top: 15px; display: none; border-top: 1px solid #334155; padding-top: 15px;">
+            <div id="quickEditFieldsContainer"></div>
+            <hr style="border-color: #334155; margin: 15px 0;">
+            <div id="newFieldsContainer">
+                <h4 style="color: #94a3b8;">➕ Add New Fields</h4>
+                <div id="newFieldsList"></div>
+                <button onclick="addQuickFieldRow()" class="btn-warning" style="width:auto; padding:5px 15px; margin-top:5px;">➕ Add Field</button>
+            </div>
+            <div style="margin-top: 20px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap;">
+                <button onclick="saveQuickEdit()" class="btn-success" style="width:auto; padding:10px 30px;">💾 Update Scheme</button>
+                <span id="quickEditStatus"></span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="editModal" class="modal">
+    <div class="modal-content">
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+        <h2>✏️ Edit Scheme: <span id="editSchemeName"></span></h2>
+        <form id="editForm" onsubmit="saveEditedScheme(event)">
+            <input type="hidden" id="editSchemeId">
+
+            <div class="modal-grid">
+                <div class="full"><label>Name (English)</label><input type="text" id="editName" required></div>
+                <div class="full"><label>Name (Hindi)</label><input type="text" id="editNameHi"></div>
+                <div><label>Scheme Code</label><input type="text" id="editSchemeCode"></div>
+                <div><label>Category</label><input type="text" id="editCategory"></div>
+                <div><label>Department</label><input type="text" id="editDepartment"></div>
+                <div><label>State</label><input type="text" id="editState" placeholder="Uttar Pradesh"></div>
+
+                <div class="full"><label>Objective (short)</label><textarea id="editObjective" rows="2"></textarea></div>
+                <div class="full"><label>Detailed Description</label><textarea id="editDescription" rows="4"></textarea></div>
+
+                <div class="full"><label>Eligibility (Comma separated)</label><textarea id="editEligibility" rows="2" placeholder="Point 1, Point 2"></textarea></div>
+                <div class="full"><label>Benefits (Comma separated)</label><textarea id="editBenefits" rows="2" placeholder="Benefit 1, Benefit 2"></textarea></div>
+                <div class="full"><label>Benefits (Hindi)</label><textarea id="editBenefitsHi" rows="2"></textarea></div>
+
+                <div class="full"><label>Applicant Types (Comma separated)</label><textarea id="editApplicantType" rows="2" placeholder="Farmers, Unemployed Youth, Women, SHG"></textarea></div>
+
+                <div class="full"><label>Activities Covered (Comma separated)</label><textarea id="editActivities" rows="2" placeholder="Mulberry Plantation, Silkworm Rearing, Reeling"></textarea></div>
+
+                <div class="full"><label>Subsidy Details</label><textarea id="editSubsidyDetails" rows="4" placeholder="Full subsidy details with rates, caps, conditions..."></textarea></div>
+
+                <div class="full"><label>Central Government Assistance</label><textarea id="editCentralAssistance" rows="2" placeholder="CSB, GoI support details..."></textarea></div>
+
+                <div class="full"><label>Training Details</label><textarea id="editTrainingDetails" rows="3" placeholder="Eligibility, duration, stipend, venue..."></textarea></div>
+
+                <div class="full"><label>Project Example</label><textarea id="editProjectExample" rows="3" placeholder="Sample project scenario with investment and benefits..."></textarea></div>
+
+                <div class="full"><label>Application Channels (Comma separated)</label><textarea id="editApplicationChannels" rows="2" placeholder="DIC, Bank, Nivesh Mitra Portal"></textarea></div>
+
+                <div class="full"><label>Policy Linkage</label><textarea id="editPolicyLinkage" rows="3" placeholder="Textile & Garmenting Policy 2022, etc."></textarea></div>
+
+                <div><label>Funding Amount (₹ Cr)</label><input type="text" id="editFundingAmount" placeholder="e.g., 100"></div>
+                <div><label>Subsidy %</label><input type="text" id="editSubsidy" placeholder="e.g., 25"></div>
+                <div><label>Max Loan (₹ Lakh)</label><input type="text" id="editLoanAmount" placeholder="e.g., 50"></div>
+                <div><label>Repayment (months)</label><input type="text" id="editTenure" placeholder="e.g., 60"></div>
+
+                <div><label>Launch Date</label><input type="text" id="editLaunchDate" placeholder="YYYY-MM-DD"></div>
+                <div><label>Application Deadline</label><input type="text" id="editDeadline" placeholder="YYYY-MM-DD"></div>
+                <div><label>Status</label>
+                    <select id="editStatus">
+                        <option value="active">Active</option>
+                        <option value="inactive">Inactive</option>
+                    </select>
+                </div>
+
+                <div class="full"><label>Target Beneficiaries (Comma separated)</label><textarea id="editTarget" rows="1" placeholder="SC, ST, OBC, Women"></textarea></div>
+                <div class="full"><label>Sector (Comma separated)</label><textarea id="editSector" rows="1" placeholder="Manufacturing, Services"></textarea></div>
+                <div><label>Scheme Type</label><input type="text" id="editSchemeType" placeholder="credit, subsidy"></div>
+
+                <div class="full"><label>Required Documents (Comma separated)</label><textarea id="editDocuments" rows="2" placeholder="Aadhaar, PAN, etc."></textarea></div>
+                <div class="full"><label>Application Process (step-by-step)</label><textarea id="editProcess" rows="3" placeholder="1. Visit portal..."></textarea></div>
+                <div class="full"><label>Contact Information</label><input type="text" id="editContact" placeholder="e.g., 1800-XXX-XXXX"></div>
+                <div class="full"><label>Official Portal URL</label><input type="text" id="editPortal" placeholder="https://..."></div>
+
+                <div class="full"><label>Keywords (Comma separated)</label><textarea id="editKeywords" rows="2" placeholder="Keyword1, Keyword2"></textarea></div>
+                <div class="full"><label>Colloquial Searches (Comma separated)</label><textarea id="editColloquial" rows="2" placeholder="Hinglish 1, Hinglish 2"></textarea></div>
+
+                <div><label>Age Min</label><input type="text" id="editAgeMin" placeholder="18"></div>
+                <div><label>Age Max</label><input type="text" id="editAgeMax" placeholder="60"></div>
+
+                <input type="hidden" id="editLastUpdated">
+            </div>
+
+            <div class="btn-group" style="margin-top:15px;">
+                <button type="submit" class="btn-warning">💾 Save Changes</button>
+                <button type="button" onclick="closeModal()" class="btn-danger">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+    function getAdminKey() {
+        return (document.getElementById('adminKey')?.value || '').trim();
+    }
+    const TESSERACT_CDN = 'https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js';
+
+    let extractedData = null;
+    let existingSchemes = [];
+    let processImageData = null;
+    let ocrEnabled = false;
+
+    async function fetchAdminConfig() {
+        try {
+            const response = await fetch('/api/admin/config', { headers: { 'x-admin-key': getAdminKey() } });
+            const result = await response.json();
+            if (result.success) {
+                ocrEnabled = result.config.ocrEnabled;
+                if (ocrEnabled) {
+                    const script = document.createElement('script');
+                    script.src = TESSERACT_CDN;
+                    document.head.appendChild(script);
+                    console.log("📄 OCR Enabled - Tesseract loaded");
+                }
+            }
+        } catch (e) {
+            console.warn("Could not fetch admin config, using defaults", e);
+        }
+    }
+
+    async function extractPDF() {
+        const fileInput = document.getElementById('pdfFile');
+        const keyInput = document.getElementById('adminKey');
+        const logBox = document.getElementById('logBox');
+
+        if (!fileInput.files[0]) {
+            logBox.innerHTML += `<br><span class="error">❌ कोई PDF Select नहीं की।</span>`;
+            return;
+        }
+        if (!getAdminKey()) {
+            logBox.innerHTML += `<br><span class="error">❌ गलत Admin Key!</span>`;
+            return;
+        }
+
+        const file = fileInput.files[0];
+        logBox.innerHTML += `<br>⏳ Reading PDF: ${file.name} ...`;
+
+        try {
+            const arrayBuffer = await file.arrayBuffer();
+            const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
+            let fullText = "";
+            for (let i = 1; i <= pdf.numPages; i++) {
+                const page = await pdf.getPage(i);
+                const content = await page.getTextContent();
+                fullText += content.items.map(item => item.str).join(" ");
+                fullText += "\n";
+            }
+
+            if (fullText.trim().length < 100 && ocrEnabled && typeof Tesseract !== 'undefined') {
+                logBox.innerHTML += `<br>⚠️ Normal text extraction failed. Trying OCR... (This may take a minute)`;
+                const worker = await Tesseract.createWorker('eng+hin', 1, {
+                    logger: m => {
+                        if (m.status === 'recognizing text') {
+                            logBox.innerHTML += `<br>🔍 OCR Progress: ${Math.round(m.progress * 100)}%`;
+                        }
+                    }
+                });
+                const { data: { text } } = await worker.recognize(file);
+                fullText = text;
+                await worker.terminate();
+            }
+
+            if (!fullText.trim()) {
+                logBox.innerHTML += `<br><span class="error">❌ PDF में कोई Text नहीं मिला।</span>`;
+                return;
+            }
+
+            logBox.innerHTML += `<br>📡 Sending to Groq AI...`;
+
+            const response = await fetch('/api/admin/extract-pdf', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    fileName: file.name,
+                    pdfText: fullText
+                })
+            });
+            const result = await response.json();
+
+            if (result.success) {
+                extractedData = result.data;
+                existingSchemes = result.allSchemes || [];
+
+                document.getElementById('extractedPreview').innerHTML = JSON.stringify(extractedData, null, 2);
+
+                const container = document.getElementById('matchingSchemesContainer');
+                container.style.display = 'none';
+                const listDiv = document.getElementById('matchingSchemesList');
+                listDiv.innerHTML = '';
+
+                let matchListHtml = '';
+                let exactMatch = result.exactMatch || null;
+                let similarSchemes = result.similarSchemes || [];
+
+                matchListHtml += `<div id="addNewRadioWrap">
+                    <input type="radio" name="schemeAction" value="add" id="radioAddNew" ${!exactMatch ? 'checked' : ''}>
+                    <label for="radioAddNew"><strong>➕ Add as New</strong></label>
+                </div>`;
+
+                function schemeRadioHtml(scheme, type) {
+                    const isExact = (type === 'exact');
+                    const badge = isExact ? '<span class="badge-exact">EXACT</span>' : '<span class="badge-similar">SIMILAR</span>';
+                    const id = scheme.id;
+                    const value = `update_${id}`;
+                    const checked = isExact ? 'checked' : '';
+                    return `<div class="match-item ${isExact ? 'exact' : 'similar'}">
+                        <span>
+                            <span class="name">${scheme.name}</span>
+                            <span class="id">(${id})</span>
+                            ${badge}
+                            <span class="category">${scheme.category || ''}</span>
+                        </span>
+                        <div class="action-radio">
+                            <input type="radio" name="schemeAction" value="${value}" id="radio_${id}" ${checked}>
+                            <label for="radio_${id}">🔄 Update</label>
+                        </div>
+                    </div>`;
+                }
+
+                if (exactMatch) {
+                    matchListHtml += schemeRadioHtml(exactMatch, 'exact');
+                    similarSchemes = similarSchemes.filter(s => s.id !== exactMatch.id);
+                }
+                if (similarSchemes.length > 0) {
+                    similarSchemes.slice(0, 10).forEach(s => {
+                        matchListHtml += schemeRadioHtml(s, 'similar');
+                    });
+                }
+
+                if (matchListHtml) {
+                    listDiv.innerHTML = matchListHtml;
+                    container.style.display = 'block';
+                } else {
+                    listDiv.innerHTML = '<div style="color:#94a3b8;">No options available.</div>';
+                    container.style.display = 'block';
+                }
+
+                if (exactMatch) {
+                    document.getElementById('saveStatus').innerHTML = `<span class="status-badge status-exists">⚠️ Exact Scheme Exists! Select Update below or Add as New.</span>`;
+                } else if (similarSchemes.length > 0) {
+                    document.getElementById('saveStatus').innerHTML = `<span class="status-badge status-exists">⚠️ Similar Schemes Found! Choose Update or Add as New.</span>`;
+                } else {
+                    document.getElementById('saveStatus').innerHTML = `<span class="status-badge status-new">✅ No matching scheme. You can Add as New.</span>`;
+                }
+
+                document.getElementById('previewArea').style.display = 'block';
+                logBox.innerHTML += `<br><span class="success">✅ Extract successful! Choose action below and click Save.</span>`;
+
+            } else {
+                logBox.innerHTML += `<br><span class="error">❌ Error: ${result.error}</span>`;
+            }
+        } catch (err) {
+            logBox.innerHTML += `<br><span class="error">❌ System Error: ${err.message}</span>`;
+            console.error(err);
+        }
+    }
+
+    async function saveScheme() {
+        if (!extractedData) {
+            alert('Please extract data first.');
+            return;
+        }
+
+        const key = document.getElementById('adminKey').value;
+        const logBox = document.getElementById('logBox');
+
+        const selected = document.querySelector('input[name="schemeAction"]:checked');
+        if (!selected) {
+            alert('Please select an action (Add as New or Update a scheme).');
+            return;
+        }
+
+        const value = selected.value;
+        let mode, targetId = null;
+
+        if (value === 'add') {
+            mode = 'add';
+        } else if (value.startsWith('update_')) {
+            mode = 'update';
+            targetId = value.replace('update_', '');
+        } else {
+            alert('Invalid selection.');
+            return;
+        }
+
+        logBox.innerHTML += `<br>⏳ Saving (${mode})...`;
+
+        try {
+            const response = await fetch('/api/admin/save-scheme', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    schemeData: extractedData,
+                    mode: mode,
+                    targetId: targetId
+                })
+            });
+            const result = await response.json();
+            if (result.success) {
+                logBox.innerHTML += `<br><span class="success">✅ SUCCESS! ${result.scheme.name} ${mode === 'add' ? 'Added' : 'Updated'}!</span>`;
+                document.getElementById('previewArea').style.display = 'none';
+                extractedData = null;
+                document.getElementById('matchingSchemesContainer').style.display = 'none';
+                loadAllSchemes();
+                loadQuickEditorSchemes();
+            } else {
+                logBox.innerHTML += `<br><span class="error">❌ Failed: ${result.error}</span>`;
+            }
+        } catch (err) {
+            logBox.innerHTML += `<br><span class="error">❌ Error: ${err.message}</span>`;
+            console.error(err);
+        }
+    }
+
+    async function fetchSchemesData() {
+        try {
+            const response = await fetch('/api/admin/schemes/list', { headers: { 'x-admin-key': getAdminKey() } });
+            if (!response.ok) throw new Error(`HTTP error! status: ${response.status}`);
+            const result = await response.json();
+            if (result.success) {
+                existingSchemes = result.schemes;
+                return true;
+            } else {
+                throw new Error(result.error || 'Unknown error');
+            }
+        } catch (err) {
+            console.error('fetchSchemesData error:', err);
+            alert('Schemes load karne mein error aaya: ' + err.message);
+            return false;
+        }
+    }
+
+    async function loadAllSchemes() {
+        const tbody = document.getElementById('schemesTableBody');
+        tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; color:#60a5fa;">⏳ Loading schemes...</td></tr>`;
+        const success = await fetchSchemesData();
+        if (success) renderTable(existingSchemes);
+        else tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; color:#f87171;">❌ Error loading schemes.</td></tr>`;
+    }
+
+    async function loadQuickEditorSchemes() {
+        const success = await fetchSchemesData();
+        if (success) populateQuickEditDropdown(existingSchemes);
+        else alert('Error loading schemes for Quick Editor.');
+    }
+
+    function renderTable(schemes) {
+        const tbody = document.getElementById('schemesTableBody');
+        if (!schemes || schemes.length === 0) {
+            tbody.innerHTML = `<tr><td colspan="5" style="text-align:center; color:#64748b;">No schemes found.</td></tr>`;
+            return;
+        }
+        let html = '';
+        schemes.forEach(s => {
+            const keywords = (s.keywords || []).join(', ');
+            html += `<tr>
+                <td><span class="badge">${s.id || 'N/A'}</span></td>
+                <td><strong>${s.name}</strong><br><small style="color:#94a3b8;">${s.name_hi || ''}</small></td>
+                <td>${s.category || 'N/A'}</td>
+                <td><span style="font-size:12px; color:#94a3b8;">${keywords || '—'}</span></td>
+                <td>
+                    <button onclick="openEditModal('${s.id}')" style="padding:4px 12px; font-size:12px; background:#3b82f6;">✏️ Edit</button>
+                    <button onclick="deleteScheme('${s.id}')" style="padding:4px 12px; font-size:12px; background:#ef4444;">🗑️</button>
+                </td>
+            </tr>`;
+        });
+        tbody.innerHTML = html;
+    }
+
+    function populateQuickEditDropdown(schemes) {
+        const select = document.getElementById('quickEditSchemeSelect');
+        select.innerHTML = '<option value="">-- Select a Scheme --</option>';
+        if (!schemes || schemes.length === 0) {
+            select.innerHTML += '<option value="" disabled>⚠️ No schemes loaded.</option>';
+            return;
+        }
+        schemes.forEach(s => {
+            const option = document.createElement('option');
+            option.value = s.id || s.scheme_id || '';
+            option.textContent = `${s.name || s.scheme_name} (${s.id || s.scheme_id})`;
+            select.appendChild(option);
+        });
+        console.log(`✅ Dropdown populated with ${schemes.length} schemes.`);
+    }
+
+    function openEditModal(id) {
+        const scheme = existingSchemes.find(s => s.id === id);
+        if (!scheme) {
+            alert('Scheme not found!');
+            return;
+        }
+
+        document.getElementById('editSchemeId').value = scheme.id;
+        document.getElementById('editSchemeName').textContent = scheme.name;
+        document.getElementById('editName').value = scheme.name || '';
+        document.getElementById('editNameHi').value = scheme.name_hi || '';
+        document.getElementById('editSchemeCode').value = scheme.scheme_code || '';
+        document.getElementById('editCategory').value = scheme.category || '';
+        document.getElementById('editDepartment').value = scheme.department || '';
+        document.getElementById('editState').value = scheme.state || '';
+        document.getElementById('editObjective').value = scheme.objective || '';
+        document.getElementById('editDescription').value = scheme.description || '';
+        document.getElementById('editEligibility').value = (scheme.eligibility || []).join(', ');
+        document.getElementById('editBenefits').value = (scheme.benefits || []).join(', ');
+        document.getElementById('editBenefitsHi').value = scheme.benefits_hi || '';
+        document.getElementById('editApplicantType').value = (scheme.applicant_type || []).join(', ');
+        document.getElementById('editActivities').value = (scheme.activities_covered || []).join(', ');
+        document.getElementById('editSubsidyDetails').value = scheme.subsidy_details || '';
+        document.getElementById('editCentralAssistance').value = scheme.central_assistance || '';
+        document.getElementById('editTrainingDetails').value = scheme.training_details || '';
+        document.getElementById('editProjectExample').value = scheme.project_example || '';
+        document.getElementById('editApplicationChannels').value = (scheme.application_channels || []).join(', ');
+        document.getElementById('editPolicyLinkage').value = scheme.policy_linkage || '';
+        document.getElementById('editFundingAmount').value = scheme.funding_amount || '';
+        document.getElementById('editSubsidy').value = scheme.subsidy_percentage || '';
+        document.getElementById('editLoanAmount').value = scheme.loan_amount || '';
+        document.getElementById('editTenure').value = scheme.repayment_tenure || '';
+        document.getElementById('editLaunchDate').value = scheme.launch_date || '';
+        document.getElementById('editDeadline').value = scheme.application_deadline || '';
+        document.getElementById('editStatus').value = scheme.status || 'active';
+        document.getElementById('editTarget').value = (scheme.target_beneficiaries || []).join(', ');
+        document.getElementById('editSector').value = (scheme.sector || []).join(', ');
+        document.getElementById('editSchemeType').value = scheme.scheme_type || '';
+        document.getElementById('editDocuments').value = (scheme.required_documents || []).join(', ');
+        document.getElementById('editProcess').value = scheme.application_process || '';
+        document.getElementById('editContact').value = scheme.contact_info || '';
+        document.getElementById('editPortal').value = scheme.official_portal || '';
+        document.getElementById('editKeywords').value = (scheme.keywords || []).join(', ');
+        document.getElementById('editColloquial').value = (scheme.colloquial_searches || []).join(', ');
+        document.getElementById('editAgeMin').value = scheme.age_min || '';
+        document.getElementById('editAgeMax').value = scheme.age_max || '';
+        document.getElementById('editLastUpdated').value = new Date().toISOString();
+
+        document.getElementById('editModal').style.display = 'block';
+    }
+
+    function closeModal() {
+        document.getElementById('editModal').style.display = 'none';
+    }
+
+    async function saveEditedScheme(e) {
+        e.preventDefault();
+        const id = document.getElementById('editSchemeId').value;
+        const adminKey = document.getElementById('adminKey').value;
+
+        const updatedData = {
+            name: document.getElementById('editName').value,
+            name_hi: document.getElementById('editNameHi').value,
+            scheme_code: document.getElementById('editSchemeCode').value,
+            category: document.getElementById('editCategory').value,
+            department: document.getElementById('editDepartment').value,
+            state: document.getElementById('editState').value,
+            objective: document.getElementById('editObjective').value,
+            description: document.getElementById('editDescription').value,
+            eligibility: document.getElementById('editEligibility').value.split(',').map(s => s.trim()).filter(s => s),
+            benefits: document.getElementById('editBenefits').value.split(',').map(s => s.trim()).filter(s => s),
+            benefits_hi: document.getElementById('editBenefitsHi').value,
+            applicant_type: document.getElementById('editApplicantType').value.split(',').map(s => s.trim()).filter(s => s),
+            activities_covered: document.getElementById('editActivities').value.split(',').map(s => s.trim()).filter(s => s),
+            subsidy_details: document.getElementById('editSubsidyDetails').value,
+            central_assistance: document.getElementById('editCentralAssistance').value,
+            training_details: document.getElementById('editTrainingDetails').value,
+            project_example: document.getElementById('editProjectExample').value,
+            application_channels: document.getElementById('editApplicationChannels').value.split(',').map(s => s.trim()).filter(s => s),
+            policy_linkage: document.getElementById('editPolicyLinkage').value,
+            funding_amount: document.getElementById('editFundingAmount').value || null,
+            subsidy_percentage: document.getElementById('editSubsidy').value || null,
+            loan_amount: document.getElementById('editLoanAmount').value || null,
+            repayment_tenure: document.getElementById('editTenure').value || null,
+            launch_date: document.getElementById('editLaunchDate').value || null,
+            application_deadline: document.getElementById('editDeadline').value || null,
+            status: document.getElementById('editStatus').value,
+            target_beneficiaries: document.getElementById('editTarget').value.split(',').map(s => s.trim()).filter(s => s),
+            sector: document.getElementById('editSector').value.split(',').map(s => s.trim()).filter(s => s),
+            scheme_type: document.getElementById('editSchemeType').value,
+            required_documents: document.getElementById('editDocuments').value.split(',').map(s => s.trim()).filter(s => s),
+            application_process: document.getElementById('editProcess').value,
+            contact_info: document.getElementById('editContact').value,
+            official_portal: document.getElementById('editPortal').value,
+            keywords: document.getElementById('editKeywords').value.split(',').map(s => s.trim()).filter(s => s),
+            colloquial_searches: document.getElementById('editColloquial').value.split(',').map(s => s.trim()).filter(s => s),
+            age_min: document.getElementById('editAgeMin').value || null,
+            age_max: document.getElementById('editAgeMax').value || null,
+            last_updated: document.getElementById('editLastUpdated').value || new Date().toISOString()
+        };
+
+        try {
+            const response = await fetch(`/api/admin/schemes/${id}`, {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ schemeData: updatedData })
+            });
+            const result = await response.json();
+            if (result.success) {
+                closeModal();
+                loadAllSchemes();
+                loadQuickEditorSchemes();
+                document.getElementById('logBox').innerHTML += `<br><span class="success">✅ ${result.scheme.name} Updated!</span>`;
+            } else {
+                alert('Update failed: ' + result.error);
+            }
+        } catch (err) {
+            alert('Error: ' + err.message);
+            console.error(err);
+        }
+    }
+
+    async function deleteScheme(id) {
+        if (!confirm(`Are you sure you want to delete scheme ${id}?`)) return;
+        try {
+            const response = await fetch(`/api/admin/schemes/${id}`, { method: 'DELETE' });
+            const result = await response.json();
+            if (result.success) {
+                loadAllSchemes();
+                loadQuickEditorSchemes();
+                document.getElementById('logBox').innerHTML += `<br><span class="success">🗑️ ${id} Deleted!</span>`;
+            } else {
+                alert('Delete failed: ' + result.error);
+            }
+        } catch (err) {
+            alert('Error: ' + err.message);
+            console.error(err);
+        }
+    }
+
+    function addQuickFieldRow() {
+        const list = document.getElementById('newFieldsList');
+        const row = document.createElement('div');
+        row.className = 'new-field-row';
+        row.innerHTML = `
+            <input type="text" placeholder="Field Name (e.g., helpline_number)" style="flex:1;">
+            <input type="text" placeholder="Field Value" style="flex:2;">
+            <button onclick="removeQuickFieldRow(this)" class="btn-danger" style="width:auto; padding:4px 12px;">✖</button>
+        `;
+        list.appendChild(row);
+    }
+
+    function removeQuickFieldRow(btn) {
+        btn.closest('.new-field-row').remove();
+    }
+
+    function uploadProcessImage(event) {
+        const file = event.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function(e) {
+            processImageData = e.target.result;
+            const scheme = existingSchemes.find(s => (s.id || s.scheme_id) === document.getElementById('quickEditSchemeSelect').value);
+            if (scheme) renderQuickFields(scheme);
+        };
+        reader.readAsDataURL(file);
+        event.target.value = '';
+    }
+
+    function removeProcessImage() {
+        if (!confirm('क्या आप Application Process Image हटाना चाहते हैं?')) return;
+        processImageData = null;
+        const scheme = existingSchemes.find(s => (s.id || s.scheme_id) === document.getElementById('quickEditSchemeSelect').value);
+        if (scheme) renderQuickFields(scheme);
+    }
+
+    const FIELD_DEFS = [
+        { key: 'id', label: 'ID', type: 'string', max: 20, hint: 'Unique ID' },
+        { key: 'name', label: 'Name (English)', type: 'string', max: 200 },
+        { key: 'name_hi', label: 'Name (Hindi)', type: 'string', max: 200 },
+        { key: 'scheme_code', label: 'Scheme Code', type: 'string', max: 20, hint: 'Optional' },
+        { key: 'category', label: 'Category', type: 'string', max: 100 },
+        { key: 'category_hi', label: 'Category (Hindi)', type: 'string', max: 100 },
+        { key: 'department', label: 'Department', type: 'string', max: 200 },
+        { key: 'state', label: 'State', type: 'string', max: 100, default: 'Uttar Pradesh' },
+        { key: 'description', label: 'Description (English)', type: 'text', max: 500, rows: 3 },
+        { key: 'description_hi', label: 'Description (Hindi)', type: 'text', max: 500, rows: 3 },
+        { key: 'objective', label: 'Objective (short)', type: 'text', max: 500, rows: 2 },
+        { key: 'objective_why', label: 'Objective Why', type: 'text', max: 500, rows: 2 },
+        { key: 'policy_vision', label: 'Policy Vision', type: 'text', max: 200, rows: 2 },
+        { key: 'eligibility', label: 'Eligibility (comma)', type: 'array', max: 200, rows: 3 },
+        { key: 'eligibility_hi', label: 'Eligibility (Hindi)', type: 'text', max: 500, rows: 3 },
+        { key: 'benefits', label: 'Benefits (comma)', type: 'array', max: 300, rows: 4 },
+        { key: 'benefits_hi', label: 'Benefits (Hindi)', type: 'text', max: 1000, rows: 4 },
+        { key: 'exclusions', label: 'Exclusions (comma)', type: 'array', max: 100, rows: 2 },
+        { key: 'exclusions_hi', label: 'Exclusions (Hindi)', type: 'text', max: 500, rows: 2 },
+        { key: 'funding_amount', label: 'Funding Amount (₹ Cr)', type: 'number', hint: 'e.g., 100' },
+        { key: 'subsidy_percentage', label: 'Subsidy %', type: 'number', hint: 'e.g., 25' },
+        { key: 'loan_amount', label: 'Max Loan (₹ Lakh)', type: 'number', hint: 'e.g., 50' },
+        { key: 'repayment_tenure', label: 'Repayment (months)', type: 'string', max: 50, hint: 'e.g., 60' },
+        { key: 'max_limit', label: 'Max Limit', type: 'text', max: 100, rows: 1 },
+        { key: 'subsidy_details', label: 'Subsidy Details (full)', type: 'text', max: 1000, rows: 4 },
+        { key: 'launch_date', label: 'Launch Date', type: 'string', max: 20, hint: 'DD-MMM-YY' },
+        { key: 'application_deadline', label: 'Application Deadline', type: 'string', max: 20, hint: 'YYYY-MM-DD' },
+        { key: 'status', label: 'Status', type: 'select', options: ['Active', 'Inactive'] },
+        { key: 'target_beneficiaries', label: 'Target Beneficiaries (comma)', type: 'array', max: 100, rows: 2 },
+        { key: 'sector', label: 'Sector (comma)', type: 'array', max: 100, rows: 2 },
+        { key: 'scheme_type', label: 'Scheme Type', type: 'string', max: 100, hint: 'credit, subsidy' },
+        { key: 'applicant_type', label: 'Applicant Types (comma)', type: 'array', max: 100, rows: 2 },
+        { key: 'activities_covered', label: 'Activities Covered (comma)', type: 'array', max: 100, rows: 2 },
+        { key: 'required_documents', label: 'Required Documents (comma)', type: 'array', max: 200, rows: 3 },
+        { key: 'application_process', label: 'Application Process (steps)', type: 'text', max: 1000, rows: 4, hasImage: true },
+        { key: 'application_channels', label: 'Application Channels (comma)', type: 'array', max: 200, rows: 2 },
+        { key: 'contact_info', label: 'Contact Info', type: 'text', max: 500, rows: 2 },
+        { key: 'official_portal', label: 'Official Portal URL', type: 'string', max: 200 },
+        { key: 'application_portal', label: 'Application Portal URL', type: 'string', max: 200 },
+        { key: 'go_link', label: 'GO Link', type: 'string', max: 200 },
+        { key: 'age_min', label: 'Age Min', type: 'number', hint: 'e.g., 18' },
+        { key: 'age_max', label: 'Age Max', type: 'number', hint: 'null for no limit' },
+        { key: 'education_req', label: 'Education Requirement', type: 'text', max: 200, rows: 1 },
+        { key: 'relaxations', label: 'Relaxations', type: 'text', max: 500, rows: 2 },
+        { key: 'rejection_criteria', label: 'Rejection Criteria', type: 'text', max: 500, rows: 2 },
+        { key: 'keywords', label: 'Keywords (comma)', type: 'array', max: 50, rows: 2 },
+        { key: 'colloquial_searches', label: 'Colloquial Searches (comma)', type: 'array', max: 100, rows: 2 },
+        { key: 'hinglish_queries', label: 'Hinglish Queries (comma)', type: 'array', max: 150, rows: 2 },
+        { key: 'typo_variants', label: 'Typo Variants (comma)', type: 'array', max: 50, rows: 2 },
+        { key: 'related_questions', label: 'Related Questions (comma)', type: 'array', max: 200, rows: 2 },
+        { key: 'policy_under', label: 'Policy Under', type: 'string', max: 200 },
+        { key: 'policy_linkage', label: 'Policy Linkage', type: 'text', max: 500, rows: 2 },
+        { key: 'government_level', label: 'Government Level', type: 'string', max: 50, hint: 'State (UP) or Central' },
+        { key: 'implementing_agency', label: 'Implementing Agency', type: 'string', max: 200 },
+        { key: 'Additional_Provisions', label: 'Additional Provisions', type: 'text', max: 1000, rows: 3 },
+        { key: 'central_assistance', label: 'Central Assistance', type: 'text', max: 500, rows: 2 },
+        { key: 'training_details', label: 'Training Details', type: 'text', max: 500, rows: 2 },
+        { key: 'project_example', label: 'Project Example', type: 'text', max: 1000, rows: 3 },
+        { key: 'helpline_number', label: 'Helpline Number', type: 'string', max: 20, hint: 'e.g., 1800-XXX' },
+    ];
+
+    function renderQuickFields(scheme) {
+        const container = document.getElementById('quickEditFieldsContainer');
+        if (!scheme) {
+            container.innerHTML = '<p style="color:#64748b;">No scheme loaded.</p>';
+            return;
+        }
+
+        let html = '<div class="quick-field-grid">';
+        for (const def of FIELD_DEFS) {
+            const key = def.key;
+            const value = scheme[key] !== undefined ? scheme[key] : (def.default || '');
+            const label = def.label;
+            const hint = def.hint || '';
+            const type = def.type;
+            let inputHtml = '';
+            const inputId = `qf_${key}`;
+
+            if (key === 'application_process') {
+                let displayVal = value;
+                if (Array.isArray(value)) displayVal = value.join(', ');
+                const rows = def.rows || 4;
+                inputHtml = `
+                    <textarea id="${inputId}" rows="${rows}" class="large" placeholder="${label}">${escapeHtml(displayVal)}</textarea>
+                    <div class="process-image-area">
+                        <span style="color:#94a3b8; font-size:12px;">📎 Process Image (PNG, JPG, SVG, BMP, etc.):</span>
+                        ${processImageData ? `<div class="preview"><img src="${processImageData}" alt="Process Image"><div class="actions"><button onclick="removeProcessImage()" class="btn-danger">🗑️</button></div></div>` : '<span style="color:#64748b; font-size:12px;">No image uploaded.</span>'}
+                        <input type="file" id="processImageInput" accept="image/*" style="display:none;" onchange="uploadProcessImage(event)">
+                        <button onclick="document.getElementById('processImageInput').click()" class="btn-info" style="width:auto; padding:4px 12px;">📤 Upload Image</button>
+                    </div>
+                `;
+                html += `
+                    <div class="quick-field-item" style="grid-column: 1 / -1;">
+                        <label for="${inputId}">${label} <small>${def.type}</small></label>
+                        ${inputHtml}
+                        ${hint ? `<div class="hint">${hint}</div>` : ''}
+                    </div>
+                `;
+                continue;
+            }
+
+            if (type === 'select') {
+                const opts = def.options || [];
+                let optsHtml = opts.map(opt => `<option value="${opt}" ${value === opt ? 'selected' : ''}>${opt}</option>`).join('');
+                inputHtml = `<select id="${inputId}">${optsHtml}</select>`;
+            } else if (type === 'text' || type === 'array') {
+                let displayVal = value;
+                if (Array.isArray(value)) displayVal = value.join(', ');
+                const rows = def.rows || 2;
+                const extraClass = rows >= 4 ? 'large' : '';
+                inputHtml = `<textarea id="${inputId}" rows="${rows}" class="${extraClass}" placeholder="${label}">${escapeHtml(displayVal)}</textarea>`;
+            } else if (type === 'number') {
+                inputHtml = `<input type="number" id="${inputId}" value="${value}" step="any" placeholder="${hint}">`;
+            } else {
+                inputHtml = `<input type="text" id="${inputId}" value="${escapeHtml(value)}" placeholder="${hint}" maxlength="${def.max || 200}">`;
+            }
+
+            const hintHtml = hint ? `<div class="hint">${hint}</div>` : '';
+            html += `
+                <div class="quick-field-item">
+                    <label for="${inputId}">${label} <small>${def.type}</small></label>
+                    ${inputHtml}
+                    ${hintHtml}
+                </div>
+            `;
+        }
+        html += '</div>';
+        container.innerHTML = html;
+    }
+
+    function escapeHtml(text) {
+        if (text === null || text === undefined) return '';
+        const div = document.createElement('div');
+        div.textContent = String(text);
+        return div.innerHTML;
+    }
+
+    function loadSchemeForQuickEdit() {
+        const select = document.getElementById('quickEditSchemeSelect');
+        const schemeId = select.value;
+        const container = document.getElementById('quickEditContainer');
+        const statusEl = document.getElementById('quickEditStatus');
+        const newFieldsList = document.getElementById('newFieldsList');
+        newFieldsList.innerHTML = '';
+
+        if (!schemeId) {
+            container.style.display = 'none';
+            statusEl.textContent = '';
+            return;
+        }
+
+        const scheme = existingSchemes.find(s => (s.id || s.scheme_id) === schemeId);
+        if (!scheme) {
+            container.style.display = 'none';
+            statusEl.textContent = '❌ Scheme not found. Please load schemes first.';
+            statusEl.style.color = '#f87171';
+            return;
+        }
+
+        container.style.display = 'block';
+        statusEl.textContent = `📂 Loaded: ${scheme.name}`;
+        statusEl.style.color = '#4ade80';
+
+        processImageData = null;
+        if (scheme.images && Array.isArray(scheme.images)) {
+            const processImg = scheme.images.find(img => img.title === 'Application Process');
+            if (processImg && processImg.url) {
+                processImageData = processImg.url;
+            }
+        }
+
+        renderQuickFields(scheme);
+    }
+
+    async function saveQuickEdit() {
+        const select = document.getElementById('quickEditSchemeSelect');
+        const schemeId = select.value;
+        const statusEl = document.getElementById('quickEditStatus');
+
+        if (!schemeId) {
+            statusEl.textContent = '❌ Please select a scheme first.';
+            statusEl.style.color = '#f87171';
+            return;
+        }
+
+        const originalScheme = existingSchemes.find(s => (s.id || s.scheme_id) === schemeId);
+        if (!originalScheme) {
+            statusEl.textContent = '❌ Scheme not found.';
+            statusEl.style.color = '#f87171';
+            return;
+        }
+
+        const updatedData = { ...originalScheme };
+
+        for (const def of FIELD_DEFS) {
+            const key = def.key;
+            const input = document.getElementById(`qf_${key}`);
+            if (!input) continue;
+            let val = input.value.trim();
+            if (def.type === 'array') {
+                val = val.split(',').map(s => s.trim()).filter(s => s);
+            } else if (def.type === 'number') {
+                val = val === '' ? null : parseFloat(val);
+            } else {
+                val = val === '' ? null : val;
+            }
+            updatedData[key] = val;
+        }
+
+        let images = updatedData.images || [];
+        images = images.filter(img => img.title !== 'Application Process');
+
+        if (processImageData) {
+            images.push({ title: 'Application Process', url: processImageData });
+        }
+        updatedData.images = images;
+
+        const newRows = document.querySelectorAll('#newFieldsList .new-field-row');
+        newRows.forEach(row => {
+            const inputs = row.querySelectorAll('input');
+            if (inputs.length === 2) {
+                const key = inputs[0].value.trim();
+                const value = inputs[1].value.trim();
+                if (key) updatedData[key] = value;
+            }
+        });
+
+        delete updatedData._isService;
+        delete updatedData._originalService;
+        delete updatedData._raw;
+        delete updatedData._modules;
+        delete updatedData._transformed;
+
+        statusEl.textContent = '⏳ Saving...';
+        statusEl.style.color = '#60a5fa';
+
+        try {
+            const response = await fetch(`/api/admin/schemes/${schemeId}`, {
+                method: 'PUT',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ schemeData: updatedData })
+            });
+            const result = await response.json();
+            if (result.success) {
+                statusEl.textContent = `✅ Success! "${result.scheme.name}" updated.`;
+                statusEl.style.color = '#4ade80';
+                loadAllSchemes();
+                loadQuickEditorSchemes();
+                setTimeout(() => loadSchemeForQuickEdit(), 300);
+            } else {
+                statusEl.textContent = `❌ Failed: ${result.error}`;
+                statusEl.style.color = '#f87171';
+            }
+        } catch (err) {
+            statusEl.textContent = `❌ Error: ${err.message}`;
+            statusEl.style.color = '#f87171';
+            console.error(err);
+        }
+    }
+
+    window.onclick = function(event) {
+        const modal = document.getElementById('editModal');
+        if (event.target === modal) closeModal();
+    };
+
+    window.extractPDF = extractPDF;
+    window.saveScheme = saveScheme;
+    window.loadAllSchemes = loadAllSchemes;
+    window.loadQuickEditorSchemes = loadQuickEditorSchemes;
+    window.openEditModal = openEditModal;
+    window.closeModal = closeModal;
+    window.saveEditedScheme = saveEditedScheme;
+    window.deleteScheme = deleteScheme;
+    window.loadSchemeForQuickEdit = loadSchemeForQuickEdit;
+    window.addQuickFieldRow = addQuickFieldRow;
+    window.removeQuickFieldRow = removeQuickFieldRow;
+    window.saveQuickEdit = saveQuickEdit;
+    window.uploadProcessImage = uploadProcessImage;
+    window.removeProcessImage = removeProcessImage;
+
+    fetchAdminConfig();
+    console.log("✅ Admin Dashboard ready with full Edit Modal.");
+</script>
+<script src="admin-easy-editor.js"></script>
+</body>
+</html>

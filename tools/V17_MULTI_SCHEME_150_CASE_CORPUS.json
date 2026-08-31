@@ -1,0 +1,1105 @@
+{
+  "count": 150,
+  "cases": [
+    {
+      "family": "explicit_multi_scheme",
+      "question": "UP MSME Promotion Policy 2022 aur U.P. Technology Upgradation Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "TECH-001",
+        "TECH-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "UP MSME Promotion Policy 2022 and U.P. Technology Upgradation Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "TECH-001",
+        "TECH-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe UP MSME Promotion Policy 2022 aur U.P. Technology Upgradation Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "TECH-001",
+        "TECH-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "UP MSME Promotion Policy 2022 aur U.P. Technology Upgradation Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "TECH-001",
+        "TECH-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "UP MSME Promotion Policy 2022, U.P. Technology Upgradation Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "TECH-001",
+        "TECH-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "U.P. Technology Upgradation Scheme aur Textile & Garmenting Policy 2022 ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "TECH-002",
+        "TECH-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "U.P. Technology Upgradation Scheme and Textile & Garmenting Policy 2022 mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "TECH-002",
+        "TECH-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe U.P. Technology Upgradation Scheme aur Textile & Garmenting Policy 2022 ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "TECH-002",
+        "TECH-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "U.P. Technology Upgradation Scheme aur Textile & Garmenting Policy 2022 ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "TECH-002",
+        "TECH-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "U.P. Technology Upgradation Scheme, Textile & Garmenting Policy 2022 mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "TECH-002",
+        "TECH-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Textile & Garmenting Policy 2022 aur Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "TECH-003",
+        "TECH-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Textile & Garmenting Policy 2022 and Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "TECH-003",
+        "TECH-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Textile & Garmenting Policy 2022 aur Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "TECH-003",
+        "TECH-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Textile & Garmenting Policy 2022 aur Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "TECH-003",
+        "TECH-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Textile & Garmenting Policy 2022, Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "TECH-003",
+        "TECH-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana aur Jhalkari Bai Kori Handloom & Powerloom Development Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "TECH-004",
+        "TECH-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana and Jhalkari Bai Kori Handloom & Powerloom Development Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "TECH-004",
+        "TECH-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana aur Jhalkari Bai Kori Handloom & Powerloom Development Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "TECH-004",
+        "TECH-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana aur Jhalkari Bai Kori Handloom & Powerloom Development Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "TECH-004",
+        "TECH-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana, Jhalkari Bai Kori Handloom & Powerloom Development Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "TECH-004",
+        "TECH-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme aur Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "TECH-005",
+        "TECH-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme and Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "TECH-005",
+        "TECH-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Jhalkari Bai Kori Handloom & Powerloom Development Scheme aur Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "TECH-005",
+        "TECH-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme aur Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "TECH-005",
+        "TECH-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme, Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "TECH-005",
+        "TECH-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme aur Handloom Weavers Electricity Rate Exemption ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "TECH-006",
+        "TECH-007"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme and Handloom Weavers Electricity Rate Exemption mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "TECH-006",
+        "TECH-007"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme aur Handloom Weavers Electricity Rate Exemption ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "TECH-006",
+        "TECH-007"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme aur Handloom Weavers Electricity Rate Exemption ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "TECH-006",
+        "TECH-007"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme, Handloom Weavers Electricity Rate Exemption mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "TECH-006",
+        "TECH-007"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Handloom Weavers Electricity Rate Exemption aur Mulkha Mantri Bunkar Saur Urja Yojana ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "TECH-007",
+        "TECH-008"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Handloom Weavers Electricity Rate Exemption and Mulkha Mantri Bunkar Saur Urja Yojana mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "TECH-007",
+        "TECH-008"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Handloom Weavers Electricity Rate Exemption aur Mulkha Mantri Bunkar Saur Urja Yojana ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "TECH-007",
+        "TECH-008"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Handloom Weavers Electricity Rate Exemption aur Mulkha Mantri Bunkar Saur Urja Yojana ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "TECH-007",
+        "TECH-008"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Handloom Weavers Electricity Rate Exemption, Mulkha Mantri Bunkar Saur Urja Yojana mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "TECH-007",
+        "TECH-008"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mulkha Mantri Bunkar Saur Urja Yojana aur Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "TECH-008",
+        "CREDIT-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mulkha Mantri Bunkar Saur Urja Yojana and Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "TECH-008",
+        "CREDIT-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Mulkha Mantri Bunkar Saur Urja Yojana aur Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "TECH-008",
+        "CREDIT-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mulkha Mantri Bunkar Saur Urja Yojana aur Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "TECH-008",
+        "CREDIT-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mulkha Mantri Bunkar Saur Urja Yojana, Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "TECH-008",
+        "CREDIT-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) aur Mukhyamantri Yuva Swarozgar Yojana (MYSY) ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "CREDIT-001",
+        "CREDIT-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) and Mukhyamantri Yuva Swarozgar Yojana (MYSY) mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "CREDIT-001",
+        "CREDIT-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) aur Mukhyamantri Yuva Swarozgar Yojana (MYSY) ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "CREDIT-001",
+        "CREDIT-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) aur Mukhyamantri Yuva Swarozgar Yojana (MYSY) ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "CREDIT-001",
+        "CREDIT-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA), Mukhyamantri Yuva Swarozgar Yojana (MYSY) mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "CREDIT-001",
+        "CREDIT-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhyamantri Yuva Swarozgar Yojana (MYSY) aur ODOP Margin Money Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "CREDIT-002",
+        "CREDIT-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhyamantri Yuva Swarozgar Yojana (MYSY) and ODOP Margin Money Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "CREDIT-002",
+        "CREDIT-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Mukhyamantri Yuva Swarozgar Yojana (MYSY) aur ODOP Margin Money Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "CREDIT-002",
+        "CREDIT-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhyamantri Yuva Swarozgar Yojana (MYSY) aur ODOP Margin Money Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "CREDIT-002",
+        "CREDIT-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mukhyamantri Yuva Swarozgar Yojana (MYSY), ODOP Margin Money Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "CREDIT-002",
+        "CREDIT-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODOP Margin Money Scheme aur Prime Minister's Employment Generation Programme (PMEGP) ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "CREDIT-003",
+        "CREDIT-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODOP Margin Money Scheme and Prime Minister's Employment Generation Programme (PMEGP) mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "CREDIT-003",
+        "CREDIT-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe ODOP Margin Money Scheme aur Prime Minister's Employment Generation Programme (PMEGP) ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "CREDIT-003",
+        "CREDIT-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODOP Margin Money Scheme aur Prime Minister's Employment Generation Programme (PMEGP) ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "CREDIT-003",
+        "CREDIT-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODOP Margin Money Scheme, Prime Minister's Employment Generation Programme (PMEGP) mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "CREDIT-003",
+        "CREDIT-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Prime Minister's Employment Generation Programme (PMEGP) aur PLEDGE Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "CREDIT-004",
+        "INFRA-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Prime Minister's Employment Generation Programme (PMEGP) and PLEDGE Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "CREDIT-004",
+        "INFRA-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Prime Minister's Employment Generation Programme (PMEGP) aur PLEDGE Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "CREDIT-004",
+        "INFRA-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Prime Minister's Employment Generation Programme (PMEGP) aur PLEDGE Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "CREDIT-004",
+        "INFRA-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Prime Minister's Employment Generation Programme (PMEGP), PLEDGE Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "CREDIT-004",
+        "INFRA-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "PLEDGE Scheme aur Industrial Estate Management Policy ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "INFRA-001",
+        "INFRA-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "PLEDGE Scheme and Industrial Estate Management Policy mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "INFRA-001",
+        "INFRA-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe PLEDGE Scheme aur Industrial Estate Management Policy ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "INFRA-001",
+        "INFRA-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "PLEDGE Scheme aur Industrial Estate Management Policy ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "INFRA-001",
+        "INFRA-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "PLEDGE Scheme, Industrial Estate Management Policy mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "INFRA-001",
+        "INFRA-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Industrial Estate Management Policy aur ODOP CFC (Common Facility Centres) Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "INFRA-002",
+        "INFRA-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Industrial Estate Management Policy and ODOP CFC (Common Facility Centres) Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "INFRA-002",
+        "INFRA-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Industrial Estate Management Policy aur ODOP CFC (Common Facility Centres) Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "INFRA-002",
+        "INFRA-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Industrial Estate Management Policy aur ODOP CFC (Common Facility Centres) Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "INFRA-002",
+        "INFRA-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Industrial Estate Management Policy, ODOP CFC (Common Facility Centres) Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "INFRA-002",
+        "INFRA-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODOP CFC (Common Facility Centres) Scheme aur MSE-CDP (Micro & Small Enterprises Cluster Development Programme) ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "INFRA-003",
+        "INFRA-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODOP CFC (Common Facility Centres) Scheme and MSE-CDP (Micro & Small Enterprises Cluster Development Programme) mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "INFRA-003",
+        "INFRA-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe ODOP CFC (Common Facility Centres) Scheme aur MSE-CDP (Micro & Small Enterprises Cluster Development Programme) ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "INFRA-003",
+        "INFRA-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODOP CFC (Common Facility Centres) Scheme aur MSE-CDP (Micro & Small Enterprises Cluster Development Programme) ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "INFRA-003",
+        "INFRA-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODOP CFC (Common Facility Centres) Scheme, MSE-CDP (Micro & Small Enterprises Cluster Development Programme) mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "INFRA-003",
+        "INFRA-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme) aur Export-Oriented Specific Project Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "INFRA-004",
+        "INFRA-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme) and Export-Oriented Specific Project Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "INFRA-004",
+        "INFRA-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe MSE-CDP (Micro & Small Enterprises Cluster Development Programme) aur Export-Oriented Specific Project Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "INFRA-004",
+        "INFRA-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme) aur Export-Oriented Specific Project Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "INFRA-004",
+        "INFRA-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme), Export-Oriented Specific Project Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "INFRA-004",
+        "INFRA-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Export-Oriented Specific Project Scheme aur Export Infrastructure Development Scheme (NAVY) ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "INFRA-005",
+        "INFRA-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Export-Oriented Specific Project Scheme and Export Infrastructure Development Scheme (NAVY) mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "INFRA-005",
+        "INFRA-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Export-Oriented Specific Project Scheme aur Export Infrastructure Development Scheme (NAVY) ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "INFRA-005",
+        "INFRA-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Export-Oriented Specific Project Scheme aur Export Infrastructure Development Scheme (NAVY) ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "INFRA-005",
+        "INFRA-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Export-Oriented Specific Project Scheme, Export Infrastructure Development Scheme (NAVY) mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "INFRA-005",
+        "INFRA-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Export Infrastructure Development Scheme (NAVY) aur Gateway Port Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "INFRA-006",
+        "MKT-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Export Infrastructure Development Scheme (NAVY) and Gateway Port Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "INFRA-006",
+        "MKT-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Export Infrastructure Development Scheme (NAVY) aur Gateway Port Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "INFRA-006",
+        "MKT-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Export Infrastructure Development Scheme (NAVY) aur Gateway Port Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "INFRA-006",
+        "MKT-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Export Infrastructure Development Scheme (NAVY), Gateway Port Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "INFRA-006",
+        "MKT-001"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Gateway Port Scheme aur Air Freight Rationalization Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "MKT-001",
+        "MKT-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Gateway Port Scheme and Air Freight Rationalization Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "MKT-001",
+        "MKT-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Gateway Port Scheme aur Air Freight Rationalization Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "MKT-001",
+        "MKT-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Gateway Port Scheme aur Air Freight Rationalization Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "MKT-001",
+        "MKT-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Gateway Port Scheme, Air Freight Rationalization Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "MKT-001",
+        "MKT-002"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Air Freight Rationalization Scheme aur Marketing Development Assistance (MDA) Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "MKT-002",
+        "MKT-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Air Freight Rationalization Scheme and Marketing Development Assistance (MDA) Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "MKT-002",
+        "MKT-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Air Freight Rationalization Scheme aur Marketing Development Assistance (MDA) Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "MKT-002",
+        "MKT-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Air Freight Rationalization Scheme aur Marketing Development Assistance (MDA) Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "MKT-002",
+        "MKT-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Air Freight Rationalization Scheme, Marketing Development Assistance (MDA) Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "MKT-002",
+        "MKT-003"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Marketing Development Assistance (MDA) Scheme aur ODPMDA Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "MKT-003",
+        "MKT-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Marketing Development Assistance (MDA) Scheme and ODPMDA Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "MKT-003",
+        "MKT-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Marketing Development Assistance (MDA) Scheme aur ODPMDA Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "MKT-003",
+        "MKT-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Marketing Development Assistance (MDA) Scheme aur ODPMDA Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "MKT-003",
+        "MKT-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Marketing Development Assistance (MDA) Scheme, ODPMDA Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "MKT-003",
+        "MKT-004"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODPMDA Scheme aur E-Commerce Onboarding Assistance Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "MKT-004",
+        "MKT-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODPMDA Scheme and E-Commerce Onboarding Assistance Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "MKT-004",
+        "MKT-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe ODPMDA Scheme aur E-Commerce Onboarding Assistance Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "MKT-004",
+        "MKT-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODPMDA Scheme aur E-Commerce Onboarding Assistance Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "MKT-004",
+        "MKT-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "ODPMDA Scheme, E-Commerce Onboarding Assistance Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "MKT-004",
+        "MKT-005"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "E-Commerce Onboarding Assistance Scheme aur Dak Ghar Niryat Kendra (DNK) Assistance Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "MKT-005",
+        "MKT-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "E-Commerce Onboarding Assistance Scheme and Dak Ghar Niryat Kendra (DNK) Assistance Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "MKT-005",
+        "MKT-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe E-Commerce Onboarding Assistance Scheme aur Dak Ghar Niryat Kendra (DNK) Assistance Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "MKT-005",
+        "MKT-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "E-Commerce Onboarding Assistance Scheme aur Dak Ghar Niryat Kendra (DNK) Assistance Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "MKT-005",
+        "MKT-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "E-Commerce Onboarding Assistance Scheme, Dak Ghar Niryat Kendra (DNK) Assistance Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "MKT-005",
+        "MKT-006"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme aur MICE Promotion Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "MKT-006",
+        "MKT-007"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme and MICE Promotion Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "MKT-006",
+        "MKT-007"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe Dak Ghar Niryat Kendra (DNK) Assistance Scheme aur MICE Promotion Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "MKT-006",
+        "MKT-007"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme aur MICE Promotion Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "MKT-006",
+        "MKT-007"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme, MICE Promotion Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "MKT-006",
+        "MKT-007"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "MICE Promotion Scheme aur Export Performance-Based Incentive Scheme ke documents aur process batao; dono ko alag-alag cover karo.",
+      "expected_ids": [
+        "MKT-007",
+        "MKT-008"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "MICE Promotion Scheme and Export Performance-Based Incentive Scheme mein eligibility aur benefits kya hain; separate answer do.",
+      "expected_ids": [
+        "MKT-007",
+        "MKT-008"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "Mujhe MICE Promotion Scheme aur Export Performance-Based Incentive Scheme ke liye 10 lakh ke aas-paas business support ki details chahiye; har scheme ko separately explain karo.",
+      "expected_ids": [
+        "MKT-007",
+        "MKT-008"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "MICE Promotion Scheme aur Export Performance-Based Incentive Scheme ke portal, application process aur required papers alag-alag batao.",
+      "expected_ids": [
+        "MKT-007",
+        "MKT-008"
+      ]
+    },
+    {
+      "family": "explicit_multi_scheme",
+      "question": "MICE Promotion Scheme, Export Performance-Based Incentive Scheme mein subsidy, loan ya financial support ki jo bhi verified details hain, separate sections mein do.",
+      "expected_ids": [
+        "MKT-007",
+        "MKT-008"
+      ]
+    },
+    {
+      "family": "multi_track",
+      "question": "business loan chahiye aur CFC bhi banana hai"
+    },
+    {
+      "family": "multi_track",
+      "question": "ODOP business ke liye loan aur export support chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "CFC banana hai aur export ke liye government help chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "new business hai loan, training aur export support chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "10 crore project hai CFC aur export dono karna hai"
+    },
+    {
+      "family": "multi_track",
+      "question": "loan ke saath marketing aur export help chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "loan aur cluster facility ke saath export support chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "project ke liye funding chahiye aur CFC banana hai"
+    },
+    {
+      "family": "multi_track",
+      "question": "ODOP unit ke liye financing aur export marketing support chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "new manufacturing unit ke liye loan aur training support chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "10 lakh business ke liye loan aur export support chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "CFC ke liye project funding aur export assistance chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "cluster banana hai aur marketing plus export help chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "loan, CFC aur export tino mein relevant schemes batao"
+    },
+    {
+      "family": "multi_track",
+      "question": "finance aur CFC ke baad export ke liye government schemes batao"
+    },
+    {
+      "family": "multi_track",
+      "question": "pehle loan, phir CFC aur baad mein export karna hai"
+    },
+    {
+      "family": "multi_track",
+      "question": "ODOP project ke liye finance aur cluster development chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "export business ke liye financing aur CFC support chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "mujhe loan ke saath skill training aur export assistance chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "business start karna hai aur CFC plus export support chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "project funding, CFC aur export ke relevant options batao"
+    },
+    {
+      "family": "multi_track",
+      "question": "loan ke liye scheme aur export ke liye scheme dono batao"
+    },
+    {
+      "family": "multi_track",
+      "question": "cluster facility aur export promotion ke saath financial support chahiye"
+    },
+    {
+      "family": "multi_track",
+      "question": "10 crore ke project mein CFC aur export dono ke liye options batao"
+    },
+    {
+      "family": "multi_track",
+      "question": "finance, training aur export ke liye alag-alag schemes batao"
+    }
+  ]
+}

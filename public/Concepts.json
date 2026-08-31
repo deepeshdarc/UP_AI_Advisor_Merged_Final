@@ -1,0 +1,77 @@
+{
+  "concepts": [
+    {
+      "keys": [
+        "zed",
+        "zero defect",
+        "जेडईडी"
+      ],
+      "answer": "**ZED (जीरो डिफेक्ट जीरो इफेक्ट)**\n\nZED (जीरो डिफेक्ट जीरो इफेक्ट) MSMEs के लिए एक प्रमाणन (certification) है। इसका उद्देश्य है कि उत्पाद बिना किसी दोष (Zero Defect) के बनें और पर्यावरण पर कोई बुरा प्रभाव (Zero Effect) न डालें। ZED सर्टिफाइड MSMEs को कई योजनाओं में प्राथमिकता और छूट मिलती है।"
+    },
+    {
+      "keys": [
+        "carpenter",
+        "बढ़ई",
+        "badhai"
+      ],
+      "answer": "**बढ़ई (Carpenter)** – बढ़ई के लिए **Vishwakarma Shram Samman Yojana (VSSY)** सबसे उपयुक्त है, जिसमें 10 दिन का निःशुल्क प्रशिक्षण और उन्नत टूलकिट दिया जाता है। इसके अलावा, **ODOP Toolkit** और **PMEGP** (लोन) का भी लाभ लिया जा सकता है।"
+    },
+    {
+      "keys": [
+        "ODOP margin money",
+        "odop margin money scheme"
+      ],
+      "answer": "**ODOP Margin Money Scheme**\n\nODOP Margin Money Scheme में सब्सिडी की गणना प्रोजेक्ट लागत के आधार पर स्लैब में होती है:\n• ₹25 लाख तक – 25% सब्सिडी\n• ₹25-50 लाख – 20% या ₹6.25 लाख (जो अधिक हो)\n• ₹50-150 लाख – 10% या ₹10 लाख (जो अधिक हो)\n• ₹150 लाख से अधिक – 10% (अधिकतम ₹20 लाख)\n\nइसके अलावा, आपको 10% अपना योगदान (मार्जिन मनी) देना होता है, और बाकी बैंक लोन होता है।"
+    },
+    {
+      "keys": [
+        "treds",
+        "treDS",
+        "trade receivables",
+        "ट्रेड रिसीवेबल्स"
+      ],
+      "answer": "**TReDS (Trade Receivables Discounting System)** एक इलेक्ट्रॉनिक प्लेटफॉर्म व्यवस्था है जिसके माध्यम से MSME व्यापारिक receivables को financiers के माध्यम से discount/finance कराया जा सकता है। यह working-capital liquidity तक पहुँच बेहतर करने में मदद कर सकता है।"
+    },
+    {
+      "keys": [
+        "spv",
+        "special purpose vehicle",
+        "विशेष प्रयोजन वाहन"
+      ],
+      "answer": "**SPV (Special Purpose Vehicle)** किसी खास परियोजना या उद्देश्य के लिए बनाई गई अलग कानूनी/संगठनात्मक इकाई होती है। किसी scheme में SPV की भूमिका, योगदान और पात्रता संबंधित scheme के JSON data के अनुसार बदल सकती है।"
+    },
+    {
+      "keys": [
+        "cfc",
+        "common facility centre",
+        "common facility centres",
+        "सामान्य सुविधा केंद्र"
+      ],
+      "answer": "**CFC (Common Facility Centre)** ऐसी साझा सुविधा है जिसका उपयोग किसी cluster या जुड़े हुए enterprises/artisans द्वारा common machinery, testing, processing, training या अन्य साझा सुविधाओं के लिए किया जा सकता है। किसी specific CFC scheme के funding rules अलग हो सकते हैं।"
+    },
+    {
+      "keys": [
+        "margin money",
+        "margin money meaning",
+        "मार्जिन मनी"
+      ],
+      "answer": "**Margin Money** सामान्यतः किसी financing arrangement में beneficiary/borrower की अपनी contribution या financing gap को पूरा करने वाली राशि को कहा जाता है। इसकी प्रतिशत दर, सीमा और calculation संबंधित scheme के JSON rules पर निर्भर करती है।"
+    },
+    {
+      "keys": [
+        "udyam assist",
+        "udyam assist platform",
+        "उद्यम असिस्ट प्लेटफॉर्म"
+      ],
+      "answer": "**Udyam Assist Platform** informal/micro enterprises को formalisation और MSME ecosystem तक पहुँच में सहायता देने के लिए उपयोग किया जाने वाला platform है। इससे जुड़ी सेवा-विशेष जानकारी current services.json से निर्धारित होगी।"
+    },
+    {
+      "keys": [
+        "working capital",
+        "working capital meaning",
+        "कार्यशील पूंजी"
+      ],
+      "answer": "**Working Capital** व्यवसाय के रोज़मर्रा के संचालन के लिए आवश्यक funds को कहा जाता है, जैसे inventory, receivables, wages, utilities और अन्य short-term operating needs।"
+    }
+  ]
+}

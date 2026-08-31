@@ -1,0 +1,12 @@
+const assert = require('assert');
+const schemesData = require('../public/schemes.json');
+const schemes = schemesData.schemes || schemesData;
+const r = schemes.find(x => x.id === 'AWARD-004');
+assert.ok(r, 'AWARD-004 missing');
+assert.strictEqual(r.data_status, 'VERIFIED_PARTIAL');
+assert.strictEqual(r.last_updated, '2026-08-25');
+assert.strictEqual(r.source_type, 'official_government_document');
+assert.strictEqual(r.source_url, 'https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_18062025010259varshiki3.pdf');
+assert.strictEqual(r.status, 'Active');
+assert.strictEqual(Array.isArray(r.benefits) ? r.benefits.join(' ') : String(r.benefits), 'State-level recognition');
+console.log('✅ AWARD-004 provenance/partial-verification contract PASS');

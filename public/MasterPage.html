@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ODOP AI Advisor — MasterPage</title>
+  <link rel="stylesheet" href="MasterPage.css" />
+  <script defer src="MasterPage.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">ODOP AI ADVISOR • V13 ADMIN FINAL</div>
+        <h1>MasterPage</h1>
+        <p>Scheme &amp; Service completeness, editing and process-flow workspace.</p>
+      </div>
+      <div class="top-actions">
+        <button id="healthBtn" class="btn secondary">Data Health</button><button id="newRecordBtn" class="btn primary">+ Add New Record</button><button id="testCenterBtn" type="button" class="btn primary test-center-trigger" aria-controls="testCenterPanel" aria-expanded="false">Test Center</button>
+        <button id="refreshBtn" class="btn secondary">Refresh</button>
+        <button id="logoutBtn" class="btn danger">Logout</button>
+      </div>
+    </header>
+
+    <section id="loginCard" class="login-card panel">
+      <div class="login-badge">🔐</div>
+      <h2>Admin access</h2>
+      <p>Use the existing <code>x-admin-key</code> admin secret. The key is kept only in this browser session.</p>
+      <label for="adminKey">Admin Key</label>
+      <input id="adminKey" type="password" autocomplete="off" placeholder="Enter ADMIN_SECRET_KEY" />
+      <button id="loginBtn" class="btn primary wide">Open MasterPage</button>
+      <div id="loginMsg" class="msg"></div>
+    </section>
+
+    <main id="mainApp" class="hidden">
+      <section class="stats-grid">
+        <div class="stat panel"><span>Records</span><strong id="statRecords">0</strong></div>
+        <div class="stat panel"><span>Complete</span><strong id="statComplete">0</strong></div>
+        <div class="stat panel"><span>Needs Data</span><strong id="statMissing">0</strong></div>
+        <div class="stat panel"><span>Needs Verification</span><strong id="statVerify">0</strong></div>
+      </section>
+
+      <section class="toolbar panel">
+        <input id="searchBox" placeholder="Search scheme/service name or ID…" />
+        <select id="typeFilter"><option value="all">All types</option><option value="Scheme">Schemes</option><option value="Service">Services</option></select>
+        <select id="statusFilter"><option value="all">All status</option><option value="missing">Needs data</option><option value="verify">Needs verification</option><option value="complete">Complete</option></select>
+      </section>
+
+      <section id="healthPanel" class="health-panel panel hidden">
+        <div class="health-head">
+          <div><div class="eyebrow">DATA HEALTH</div><h2>What is still pending?</h2><p class="muted">This view groups missing and verification items across all schemes/services.</p></div>
+          <button id="closeHealthBtn" class="btn secondary">Close</button>
+        </div>
+        <div id="healthSummary" class="health-summary"></div>
+        <div class="health-legend">
+          <span class="health-legend-item critical">🔴 Required missing</span>
+          <span class="health-legend-item verify">🔵 Verification pending</span>
+          <span class="health-legend-item ok">🟢 Complete</span>
+          <span class="health-legend-item na">⚪ Not applicable / not required</span>
+        </div>
+        <div id="healthItems" class="health-items"></div>
+      </section>
+
+      <section id="testCenterPanel" class="test-center panel hidden">
+        <div class="subhead-row"><div><div class="eyebrow">TEST CENTER</div><h2>Release & regression tests</h2><p class="muted test-center-intro">Choose a test to copy its exact Windows command. Tests are run in the terminal, not inside the browser.</p></div><button id="closeTestCenter" class="btn secondary" type="button">Close</button></div>
+        <div class="test-center-help"><strong>Safe workflow:</strong> copy the command → run it in the V13 terminal → review the result before publishing data changes.</div>
+        <div class="test-command-grid"><button type="button" class="btn secondary" data-test-cmd="npm test -- --runInBand">Jest 193</button><button type="button" class="btn secondary" data-test-cmd="npm run benchmark:714">714 Benchmark</button><button type="button" class="btn secondary" data-test-cmd="node test\finalStressTest.js">Final Stress</button><button type="button" class="btn secondary" data-test-cmd="node tools\concurrency_certification.js">Concurrency</button><button type="button" class="btn secondary" data-test-cmd="node tools\endurance_certification.js">Endurance</button><button type="button" class="btn secondary" data-test-cmd="node tools\release_gate.js">Release Gate</button><button type="button" class="btn secondary" data-test-cmd="npm run baseline:check">Baseline Check</button><button type="button" class="btn secondary" data-test-cmd="npm run test:golden">Golden</button></div>
+        <textarea id="testCommandBox" readonly placeholder="Select a test button…"></textarea><div id="testCenterNote" class="field-note">Select a test to copy its command.</div>
+      </section>
+
+      <section class="workspace">
+        <aside class="records panel">
+          <div class="section-title"><span>Records</span><span id="recordCount" class="pill">0</span></div>
+          <div id="recordList" class="record-list"></div>
+        </aside>
+
+        <section id="editorPanel" class="editor panel">
+          <div class="empty-state" id="emptyState">
+            <div class="empty-icon">🧭</div>
+            <h2>Select a record</h2>
+            <p>Choose a scheme or service to inspect missing data, edit supported fields and preview its process flow.</p>
+          </div>
+
+          <div id="detailState" class="hidden">
+            <div class="record-head">
+              <div>
+                <div id="detailType" class="eyebrow"></div>
+                <h2 id="detailName"></h2>
+                <div id="detailId" class="muted"></div><div class="record-head-actions"><button id="recordImpactBtn" class="btn secondary" type="button">Change Impact</button><button id="deleteRecordBtn" class="btn danger" type="button">Delete Record</button></div>
+              </div>
+              <div id="readinessBadge" class="readiness"></div>
+            </div>
+
+            <div id="impactPanel" class="impact-panel hidden"></div>
+
+            <div class="tabs">
+              <button class="tab active" data-tab="overview">Overview</button>
+              <button class="tab" data-tab="data">Data</button>
+              <button class="tab" data-tab="process">Process Flow</button>
+            </div>
+
+            <div id="tab-overview" class="tab-pane active">
+              <div id="missingGrid" class="missing-grid"></div>
+              <div class="panel subpanel"><h3>Quick status</h3><div id="quickStatus" class="quick-status"></div></div>
+            </div>
+
+            <div id="tab-data" class="tab-pane">
+              <div class="field-note">Only fields approved by the existing admin allowlist can be saved.</div>
+              <div class="calc-assist panel subpanel">
+                <div class="subhead-row"><div><h3>Calculation quick editor</h3><p class="muted">For supported dynamic schemes, edit inputs, outputs and rules without hand-writing the whole object.</p></div><span id="calcAssistStatus" class="badge info">Not loaded</span></div>
+                <div id="calcEditor" class="calc-editor"></div>
+                <div class="calc-actions"><button id="buildCalculationBtn" class="btn secondary">Build Calculation JSON</button><button id="saveCalculationBtn" class="btn primary">Save Calculation</button></div>
+              </div>
+              <div id="fieldEditor" class="field-editor"></div>
+            </div>
+
+            <div id="tab-process" class="tab-pane">
+              <div class="process-toolbar">
+                <button id="processSourceBtn" class="btn secondary">Reload Process</button>
+                <button id="addProcessStepBtn" class="btn primary">+ Add Step</button>
+                <button id="syncProcessJsonBtn" class="btn secondary">Sync JSON</button>
+                <span id="processSource" class="muted"></span>
+              </div>
+              <div id="processFlow" class="process-flow"></div>
+              <div class="process-edit panel subpanel">
+                <div class="subhead-row"><div><h3>Process steps editor</h3><p class="muted">Edit steps visually. The JSON is kept in sync for the existing hardened save endpoint.</p></div><span id="processStepCount" class="pill">0 steps</span></div>
+                <div id="processEditor" class="process-editor"></div>
+                <details class="advanced-json"><summary>Advanced JSON view</summary><textarea id="processJson" spellcheck="false"></textarea></details>
+                <button id="saveProcessBtn" class="btn primary">Save Process Steps</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <footer class="footer">
+        <span>V13 Development workspace — V12 remains untouched.</span>
+        <span id="lastRefresh"></span>
+      </footer>
+    </main>
+  </div>
+
+    <section id="newRecordModal" class="modal-backdrop hidden">
+      <div class="modal-card panel">
+        <div class="modal-head"><div><div class="eyebrow">SAFE CREATE WORKFLOW</div><h2>Add New Scheme / Service</h2></div><button id="closeNewRecord" class="btn secondary">Close</button></div>
+        <p class="field-note">Drafts stay only in this browser until you publish. Publish is server-validated and a JSON backup is created first.</p>
+        <div class="wizard-grid">
+          <label>Type<select id="newType"><option value="Scheme">Scheme</option><option value="Service">Service</option></select></label>
+          <label>ID <span class="muted">(optional)</span><input id="newId" placeholder="e.g. TECH-011" /></label>
+          <label>Name<input id="newName" /></label>
+          <label>Hindi Name<input id="newNameHi" /></label>
+          <label class="full">Description<textarea id="newDescription"></textarea></label>
+          <label class="full">Description (Hindi)<textarea id="newDescriptionHi"></textarea></label>
+          <label>Eligibility <span class="muted">JSON array or text</span><textarea id="newEligibility">[]</textarea></label>
+          <label>Benefits <span class="muted">JSON array or text</span><textarea id="newBenefits">[]</textarea></label>
+          <label>Official Portal<input id="newPortal" /></label>
+          <label>Source URL<input id="newSource" /></label>
+          <label>Source Verification Note<textarea id="newSourceNote"></textarea></label>
+          <label>Last Updated<input id="newUpdated" placeholder="YYYY-MM-DD" /></label>
+          <label>Required Documents <span class="muted">JSON array or one item per line</span><textarea id="newDocuments">[]</textarea></label>
+          <label class="full">Application Process <span class="muted">JSON array recommended</span><textarea id="newProcess">[]</textarea><small class="muted">Tip: after creating the record, use the Process Flow editor to manage steps visually.</small></label>
+          <label class="full">Calculation <span class="muted">optional advanced JSON; after draft, use the Calculation Quick Editor</span><textarea id="newCalculation"></textarea></label>
+        </div>
+        <div id="newValidation" class="validation-box"></div>
+        <div class="modal-actions"><button id="saveDraftBtn" class="btn secondary">Save Draft</button><button id="validateNewBtn" class="btn secondary">Validate</button><button id="publishNewBtn" class="btn primary">Validate &amp; Publish</button></div>
+      </div>
+    </section>
+  <div id="toast" class="toast"></div>
+</body>
+</html>

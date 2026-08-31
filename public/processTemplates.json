@@ -1,0 +1,401 @@
+{
+  "version": "1.2",
+  "templates": {
+    "mysy": {
+      "type": "scheme_specific",
+      "source": "https://mysy.msmeup.org.in/",
+      "steps_en": [
+        "Check eligibility and sector (industrial/service).",
+        "Prepare project report and required documents.",
+        "Register/login on the MYSY portal.",
+        "Fill and submit the online application.",
+        "DIC/competent authority verifies and processes the application.",
+        "DLTFC considers the proposal where applicable.",
+        "The approved case is forwarded to the bank for loan processing and margin-money claim."
+      ],
+      "steps_hi": [
+        "पात्रता और क्षेत्र (औद्योगिक/सेवा) की जाँच करें।",
+        "प्रोजेक्ट रिपोर्ट और आवश्यक दस्तावेज़ तैयार करें।",
+        "MYSY पोर्टल पर पंजीकरण/लॉगिन करें।",
+        "ऑनलाइन आवेदन भरकर जमा करें।",
+        "DIC/सक्षम प्राधिकारी द्वारा आवेदन की जाँच और प्रक्रिया की जाती है।",
+        "जहाँ लागू हो, प्रकरण DLTFC के समक्ष रखा जाता है।",
+        "स्वीकृत प्रकरण बैंक को ऋण प्रक्रिया और मार्जिन मनी दावे के लिए भेजा जाता है।"
+      ],
+      "selector": {
+        "any": [
+          "MYSY"
+        ]
+      }
+    },
+    "pmegp": {
+      "type": "scheme_specific",
+      "source": "https://www.kviconline.gov.in/",
+      "steps_en": [
+        "Check eligibility and project category.",
+        "Prepare the project report and documents.",
+        "Apply through the official PMEGP portal.",
+        "Submit the application for scrutiny and DLTFC consideration.",
+        "After approval, the case is forwarded to the financing bank.",
+        "Bank processes the loan; margin-money subsidy is handled as per PMEGP rules."
+      ],
+      "steps_hi": [
+        "पात्रता और परियोजना श्रेणी की जाँच करें।",
+        "प्रोजेक्ट रिपोर्ट और आवश्यक दस्तावेज़ तैयार करें।",
+        "आधिकारिक PMEGP पोर्टल से आवेदन करें।",
+        "आवेदन की जाँच और DLTFC विचार के लिए प्रस्तुत करें।",
+        "स्वीकृति के बाद प्रकरण वित्तपोषक बैंक को भेजा जाता है।",
+        "बैंक ऋण की प्रक्रिया करता है और PMEGP नियमों के अनुसार मार्जिन मनी सब्सिडी की प्रक्रिया होती है।"
+      ],
+      "selector": {
+        "any": [
+          "PMEGP"
+        ]
+      }
+    },
+    "mudra": {
+      "type": "scheme_specific",
+      "source": "https://www.mudra.org.in/",
+      "steps_en": [
+        "Prepare a business proposal and required KYC/project documents.",
+        "Approach a participating bank, NBFC or MFI, or use the applicable online channel.",
+        "Submit the loan application and supporting documents.",
+        "The lender appraises the proposal and applies its lending norms.",
+        "If sanctioned, complete documentation and loan disbursement formalities."
+      ],
+      "steps_hi": [
+        "व्यवसाय प्रस्ताव और आवश्यक KYC/परियोजना दस्तावेज़ तैयार करें।",
+        "भागीदार बैंक, NBFC या MFI से संपर्क करें या लागू ऑनलाइन माध्यम का उपयोग करें।",
+        "ऋण आवेदन और सहायक दस्तावेज़ जमा करें।",
+        "ऋणदाता अपनी लागू ऋण-मानकों के अनुसार प्रस्ताव का आकलन करता है।",
+        "स्वीकृति होने पर दस्तावेज़ीकरण और ऋण वितरण की प्रक्रिया पूरी करें।"
+      ],
+      "selector": {
+        "any": [
+          "MUDRA"
+        ]
+      }
+    },
+    "cm_yuva": {
+      "type": "scheme_specific",
+      "source": "https://msme1connect.up.gov.in/scheme-list/-mukhyamantri-yuva-udyami-vikas-abhiyan-yojana-%28cm-yuva%29",
+      "steps_en": [
+        "Check eligibility and business category.",
+        "Complete the mandatory counselling session before applying.",
+        "Register/login on the UPMSME/CM-YUVA application portal.",
+        "Fill the application and upload required documents/project report.",
+        "Submit the application for departmental scrutiny and further processing.",
+        "Complete lender/bank formalities after approval, as applicable."
+      ],
+      "steps_hi": [
+        "पात्रता और व्यवसाय श्रेणी की जाँच करें।",
+        "आवेदन से पहले अनिवार्य काउंसलिंग सत्र पूरा करें।",
+        "UPMSME/CM-YUVA आवेदन पोर्टल पर पंजीकरण/लॉगिन करें।",
+        "आवेदन भरें और आवश्यक दस्तावेज़/प्रोजेक्ट रिपोर्ट अपलोड करें।",
+        "आवेदन विभागीय जाँच और आगे की प्रक्रिया के लिए जमा करें।",
+        "स्वीकृति के बाद जहाँ लागू हो, बैंक/ऋणदाता की औपचारिकताएँ पूरी करें।"
+      ],
+      "selector": {
+        "any": [
+          "CM-YUVA",
+          "CM YUVA"
+        ]
+      }
+    },
+    "vishwakarma": {
+      "type": "scheme_specific",
+      "source": "https://msme1connect.up.gov.in/scheme-list/vishwakarma-shram-samman-yojana",
+      "steps_en": [
+        "Open the Directorate of Industries UPMSME portal.",
+        "Create a profile or log in.",
+        "Select the scheme under the beneficiary section.",
+        "Fill the application and upload required documents.",
+        "Submit the application for verification and selection.",
+        "Complete the prescribed training/beneficiary process and receive the toolkit, where applicable."
+      ],
+      "steps_hi": [
+        "उद्योग निदेशालय के UPMSME पोर्टल पर जाएँ।",
+        "नया प्रोफाइल बनाएँ या लॉगिन करें।",
+        "Beneficiary section में योजना का चयन करें।",
+        "आवेदन भरें और आवश्यक दस्तावेज़ अपलोड करें।",
+        "सत्यापन और चयन के लिए आवेदन जमा करें।",
+        "निर्धारित प्रशिक्षण/लाभार्थी प्रक्रिया पूरी करें और जहाँ लागू हो टूलकिट प्राप्त करें।"
+      ],
+      "selector": {
+        "any": [
+          "Vishwakarma Shram Samman"
+        ]
+      }
+    },
+    "odop_margin": {
+      "type": "scheme_specific",
+      "source": "https://msme1connect.up.gov.in/scheme-list/financial-assistance-scheme-for-one-district-one-product-%28odop-margin-money-scheme%29",
+      "steps_en": [
+        "Confirm that the project produces the ODOP-identified product for the district.",
+        "Apply through the Directorate of Industries UPMSME portal.",
+        "Submit the project and supporting details.",
+        "The application is reviewed and verified by the competent authorities.",
+        "Selected applications are forwarded to the bank for loan sanction/disbursement and margin-money processing."
+      ],
+      "steps_hi": [
+        "यह सुनिश्चित करें कि परियोजना जिले के चिन्हित ODOP उत्पाद से संबंधित है।",
+        "उद्योग निदेशालय के UPMSME पोर्टल से आवेदन करें।",
+        "परियोजना और आवश्यक विवरण जमा करें।",
+        "सक्षम प्राधिकारी द्वारा आवेदन की समीक्षा और सत्यापन किया जाता है।",
+        "चयनित आवेदन बैंक को ऋण स्वीकृति/वितरण और मार्जिन मनी प्रक्रिया के लिए भेजे जाते हैं।"
+      ],
+      "selector": {
+        "any": [
+          "ODOP Margin Money"
+        ]
+      }
+    },
+    "odop_training": {
+      "type": "scheme_specific",
+      "source": "https://msme1connect.up.gov.in/GovernmentScheme/GovernmentScheme638769666097415675.pdf",
+      "steps_en": [
+        "Check age, domicile and previous-toolkit eligibility.",
+        "Apply through the DI UPMSME portal.",
+        "Submit identity/age and applicable supporting documents.",
+        "Application is screened/selected by the competent authority.",
+        "Attend the prescribed free training and complete the programme.",
+        "Receive the relevant toolkit after training, subject to scheme conditions."
+      ],
+      "steps_hi": [
+        "आयु, निवास और पूर्व टूलकिट-लाभ की पात्रता जाँचें।",
+        "DI UPMSME पोर्टल से आवेदन करें।",
+        "पहचान/आयु और लागू सहायक दस्तावेज़ जमा करें।",
+        "सक्षम प्राधिकारी द्वारा आवेदन की जाँच/चयन किया जाता है।",
+        "निर्धारित निःशुल्क प्रशिक्षण में भाग लेकर प्रशिक्षण पूरा करें।",
+        "योजना की शर्तों के अनुसार प्रशिक्षण के बाद संबंधित टूलकिट प्राप्त करें।"
+      ],
+      "selector": {
+        "any": [
+          "ODOP Training and Toolkit Scheme"
+        ]
+      }
+    },
+    "mse_cdp": {
+      "type": "scheme_specific",
+      "source": "https://cluster.dcmsme.gov.in/",
+      "steps_en": [
+        "Register as a new user on the MSE-CDP portal.",
+        "Log in with the registered credentials.",
+        "Fill all requested application fields and upload required documents/DPR as applicable.",
+        "Finalize the application and take the signed printout as instructed.",
+        "Submit the signed application/documents through the prescribed route.",
+        "The State Government forwards it to the concerned MSME-DFO for recommendation/verification and further submission to DC-MSME.",
+        "Monitor application status online and respond to clarifications, if any."
+      ],
+      "steps_hi": [
+        "MSE-CDP पोर्टल पर नए उपयोगकर्ता के रूप में पंजीकरण करें।",
+        "पंजीकृत विवरण से लॉगिन करें।",
+        "आवेदन के सभी आवश्यक फ़ील्ड भरें और जहाँ लागू हो दस्तावेज़/DPR अपलोड करें।",
+        "आवेदन को Finalize करें और निर्देशानुसार हस्ताक्षरित प्रिंट लें।",
+        "निर्धारित माध्यम से हस्ताक्षरित आवेदन/दस्तावेज़ जमा करें।",
+        "राज्य सरकार इसे अनुशंसा/सत्यापन और आगे DC-MSME को भेजने के लिए संबंधित MSME-DFO को भेजती है।",
+        "ऑनलाइन स्थिति देखें और आवश्यकता होने पर स्पष्टीकरण दें।"
+      ],
+      "selector": {
+        "any": [
+          "MSE-CDP"
+        ]
+      }
+    },
+    "odop_cfc": {
+      "type": "scheme_specific",
+      "source": "https://odopup.in/downloadmedia/siteContent/202503041326422152SOP-for-ODOP-CFC-0325.pdf",
+      "steps_en": [
+        "Preparation of Diagnostic Study Report (DSR).",
+        "DIC invites/identifies eligible SPVs at district level.",
+        "SPV submits EOI/proposal at district level.",
+        "District-level committee recommends/sanctions the proposal.",
+        "Proposal is forwarded to the ODOP Cell for in-principle approval at the competent level.",
+        "Prepare and appraise the DPR.",
+        "Final approval, sanction letter and staged release of funds follow as per the applicable SOP."
+      ],
+      "steps_hi": [
+        "Diagnostic Study Report (DSR) तैयार करें।",
+        "DIC जिला स्तर पर पात्र SPV को आमंत्रित/चिन्हित करता है।",
+        "SPV जिला स्तर पर EOI/प्रस्ताव जमा करता है।",
+        "जिला स्तरीय समिति प्रस्ताव पर अनुशंसा/स्वीकृति करती है।",
+        "प्रस्ताव को सक्षम स्तर पर In-Principle approval के लिए ODOP Cell को भेजा जाता है।",
+        "DPR तैयार और उसका appraisal कराया जाता है।",
+        "SOP के अनुसार अंतिम स्वीकृति, sanction letter और चरणबद्ध निधि जारी की जाती है।"
+      ],
+      "selector": {
+        "any": [
+          "ODOP CFC",
+          "Common Facility Centres"
+        ]
+      }
+    },
+    "niveshmitra": {
+      "type": "portal_guided",
+      "source": "https://niveshmitra.up.nic.in/",
+      "steps_en": [
+        "Know your required approvals.",
+        "Check the comprehensive approval/checklist/procedure information.",
+        "Register and activate your account.",
+        "Fill the Common Application Form (CAF).",
+        "Apply for the relevant NOC/licence/approval.",
+        "Pay the consolidated processing fee, where applicable.",
+        "Track the application and download the issued certificate/NOC."
+      ],
+      "steps_hi": [
+        "आवश्यक approvals की पहचान करें।",
+        "Comprehensive approval/checklist/procedure की जानकारी देखें।",
+        "पंजीकरण करके account activate करें।",
+        "Common Application Form (CAF) भरें।",
+        "संबंधित NOC/लाइसेंस/approval के लिए आवेदन करें।",
+        "जहाँ लागू हो consolidated processing fee का भुगतान करें।",
+        "आवेदन की स्थिति देखें और जारी certificate/NOC डाउनलोड करें।"
+      ],
+      "portal_selector": {
+        "domains": [
+          "niveshmitra.up.nic.in"
+        ]
+      }
+    },
+    "epb_export": {
+      "type": "portal_guided",
+      "source": "https://epbupindia.in/Home/Forms",
+      "steps_en": [
+        "Confirm registration/eligibility for the relevant export incentive.",
+        "Obtain/download the applicable form or online application option.",
+        "Prepare invoices, expenditure proof and other scheme documents.",
+        "Submit the application/claim to Export Promotion Bureau through the prescribed route.",
+        "Department verifies the claim and supporting records.",
+        "Approved assistance is released as per the scheme rules."
+      ],
+      "steps_hi": [
+        "संबंधित export incentive के लिए registration/पात्रता सुनिश्चित करें।",
+        "लागू form या online application विकल्प प्राप्त करें।",
+        "बिल/व्यय प्रमाण और अन्य आवश्यक दस्तावेज़ तैयार करें।",
+        "निर्धारित माध्यम से Export Promotion Bureau को आवेदन/claim जमा करें।",
+        "विभाग claim और सहायक अभिलेखों का सत्यापन करता है।",
+        "स्वीकृति के बाद योजना नियमों के अनुसार सहायता जारी होती है।"
+      ],
+      "portal_selector": {
+        "domains": [
+          "epbupindia.in"
+        ]
+      }
+    },
+    "upmsme_portal": {
+      "type": "portal_guided",
+      "source": "https://msme1connect.up.gov.in/pdf/msme_user_manual-1.pdf",
+      "steps_en": [
+        "Open the Directorate of Industries/UPMSME scheme portal.",
+        "Register a new profile or log in.",
+        "Select the relevant scheme under the beneficiary/service section.",
+        "Fill the application details and upload the required documents.",
+        "Submit the application.",
+        "The competent department/authority reviews and verifies the application and proceeds according to the scheme."
+      ],
+      "steps_hi": [
+        "उद्योग निदेशालय/UPMSME योजना पोर्टल खोलें।",
+        "नया प्रोफाइल बनाएँ या लॉगिन करें।",
+        "Beneficiary/Service section में संबंधित योजना चुनें।",
+        "आवेदन की जानकारी भरें और आवश्यक दस्तावेज़ अपलोड करें।",
+        "आवेदन जमा करें।",
+        "सक्षम विभाग/प्राधिकारी आवेदन की समीक्षा एवं सत्यापन करके योजना के अनुसार आगे की प्रक्रिया करता है।"
+      ],
+      "portal_selector": {
+        "domains": [
+          "msme.up.gov.in"
+        ]
+      }
+    },
+    "handloom_portal": {
+      "type": "portal_guided",
+      "source": "https://handloom.upsdc.gov.in",
+      "steps_en": [
+        "Check scheme eligibility and required documents.",
+        "Use the official Handloom/Powerloom department portal or prescribed department route.",
+        "Register/login where an online application is provided.",
+        "Fill the scheme form and upload/submit the required documents.",
+        "Department verifies the application and eligibility.",
+        "Approved benefit is released/implemented as per the scheme conditions."
+      ],
+      "steps_hi": [
+        "योजना की पात्रता और आवश्यक दस्तावेज़ जाँचें।",
+        "आधिकारिक Handloom/Powerloom विभागीय पोर्टल या निर्धारित विभागीय माध्यम का उपयोग करें।",
+        "जहाँ online application उपलब्ध हो वहाँ पंजीकरण/लॉगिन करें।",
+        "योजना का form भरें और आवश्यक दस्तावेज़ अपलोड/जमा करें।",
+        "विभाग आवेदन और पात्रता का सत्यापन करता है।",
+        "स्वीकृति के बाद योजना की शर्तों के अनुसार लाभ जारी/लागू किया जाता है।"
+      ],
+      "portal_selector": {
+        "domains": [
+          "handloom.upsdc.gov.in"
+        ]
+      }
+    },
+    "odop_portal": {
+      "type": "portal_guided",
+      "source": "https://odopup.in",
+      "steps_en": [
+        "Confirm the ODOP product and scheme eligibility for the district.",
+        "Open the official ODOP portal and locate the relevant scheme/application route.",
+        "Register/login or obtain the prescribed application/EOI form, as applicable.",
+        "Submit the required project/claim documents.",
+        "The competent ODOP authority reviews and processes the proposal/claim.",
+        "Track further approval/release steps according to the scheme."
+      ],
+      "steps_hi": [
+        "जिले के ODOP उत्पाद और संबंधित योजना की पात्रता सुनिश्चित करें।",
+        "आधिकारिक ODOP पोर्टल खोलकर संबंधित योजना/आवेदन मार्ग खोजें।",
+        "जहाँ लागू हो पंजीकरण/लॉगिन करें या निर्धारित application/EOI form प्राप्त करें।",
+        "आवश्यक परियोजना/claim दस्तावेज़ जमा करें।",
+        "सक्षम ODOP प्राधिकारी प्रस्ताव/claim की समीक्षा और प्रक्रिया करता है।",
+        "योजना के अनुसार आगे की स्वीकृति/रिलीज़ प्रक्रिया की स्थिति देखें।"
+      ],
+      "portal_selector": {
+        "domains": [
+          "odopup.in"
+        ]
+      }
+    },
+    "portal_guided": {
+      "type": "portal_guided",
+      "source": "",
+      "steps_en": [
+        "Check the scheme eligibility and current application instructions on the official portal.",
+        "Register/login or use the prescribed application route.",
+        "Fill the application and submit required documents.",
+        "Submit the application/claim and retain the acknowledgement.",
+        "The competent authority verifies and processes the application according to the scheme rules.",
+        "Track status and complete further approval/disbursement formalities, where applicable."
+      ],
+      "steps_hi": [
+        "आधिकारिक पोर्टल पर योजना की पात्रता और वर्तमान आवेदन निर्देश देखें।",
+        "पंजीकरण/लॉगिन करें या निर्धारित आवेदन माध्यम अपनाएँ।",
+        "आवेदन भरें और आवश्यक दस्तावेज़ जमा करें।",
+        "आवेदन/claim जमा करके acknowledgement सुरक्षित रखें।",
+        "सक्षम प्राधिकारी योजना नियमों के अनुसार आवेदन का सत्यापन और प्रसंस्करण करता है।",
+        "स्थिति देखें और जहाँ लागू हो आगे की स्वीकृति/वितरण औपचारिकताएँ पूरी करें।"
+      ]
+    },
+    "dic_guided": {
+      "type": "general_guidance",
+      "source": "https://msme1connect.up.gov.in/",
+      "steps_en": [
+        "Check the official scheme order/guidelines and confirm eligibility.",
+        "Contact the concerned District Industries Centre (DIC) or scheme nodal office for the current application channel.",
+        "Prepare the prescribed form/project/claim documents.",
+        "Submit the application through the notified portal or department route.",
+        "Complete verification and any committee/department process prescribed for the scheme.",
+        "Track approval, benefit release or award communication."
+      ],
+      "steps_hi": [
+        "आधिकारिक योजना आदेश/दिशानिर्देश देखकर पात्रता सुनिश्चित करें।",
+        "वर्तमान आवेदन माध्यम की पुष्टि के लिए संबंधित जिला उद्योग केंद्र (DIC) या योजना के nodal office से संपर्क करें।",
+        "निर्धारित form/project/claim documents तैयार करें।",
+        "अधिसूचित portal या विभागीय माध्यम से आवेदन जमा करें।",
+        "योजना के अनुसार verification और समिति/विभागीय प्रक्रिया पूरी करें।",
+        "स्वीकृति, लाभ जारी होने या award communication की स्थिति देखें।"
+      ]
+    }
+  }
+}

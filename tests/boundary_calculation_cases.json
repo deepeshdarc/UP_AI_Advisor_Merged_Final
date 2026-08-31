@@ -1,0 +1,262 @@
+[
+  {
+    "id": "B01",
+    "scheme": "CREDIT-004",
+    "q": "PMEGP me 50 lakh manufacturing urban general",
+    "expected": [
+      7.5,
+      5,
+      37.5
+    ]
+  },
+  {
+    "id": "B02",
+    "scheme": "CREDIT-004",
+    "q": "PMEGP me 50.01 lakh manufacturing urban general",
+    "expected": [
+      7.5,
+      5,
+      37.5
+    ]
+  },
+  {
+    "id": "B03",
+    "scheme": "CREDIT-004",
+    "q": "PMEGP me 20 lakh project, urban, general, service",
+    "expected": [
+      3,
+      2,
+      15
+    ],
+    "contextEntities": {
+      "sector": "service"
+    }
+  },
+  {
+    "id": "B04",
+    "scheme": "CREDIT-004",
+    "q": "PMEGP me 20.01 lakh project, urban, general, service",
+    "expected": [
+      3,
+      2,
+      15
+    ],
+    "contextEntities": {
+      "sector": "service"
+    }
+  },
+  {
+    "id": "B05",
+    "scheme": "CREDIT-003",
+    "q": "ODOP Margin Money me 25 lakh project",
+    "expected": [
+      6.25
+    ]
+  },
+  {
+    "id": "B06",
+    "scheme": "CREDIT-003",
+    "q": "ODOP Margin Money me 25.01 lakh project",
+    "expected": [
+      6.25
+    ]
+  },
+  {
+    "id": "B07",
+    "scheme": "CREDIT-003",
+    "q": "ODOP Margin Money me 50 lakh project",
+    "expected": [
+      10
+    ]
+  },
+  {
+    "id": "B08",
+    "scheme": "CREDIT-003",
+    "q": "ODOP Margin Money me 50.01 lakh project",
+    "expected": [
+      10
+    ]
+  },
+  {
+    "id": "B09",
+    "scheme": "CREDIT-003",
+    "q": "ODOP Margin Money me 150 lakh project",
+    "expected": [
+      15
+    ]
+  },
+  {
+    "id": "B10",
+    "scheme": "CREDIT-003",
+    "q": "ODOP Margin Money me 150.01 lakh project",
+    "expected": [
+      15.001
+    ]
+  },
+  {
+    "id": "B11",
+    "scheme": "CREDIT-003",
+    "q": "ODOP Margin Money me 200 lakh project",
+    "expected": [
+      20
+    ]
+  },
+  {
+    "id": "B12",
+    "scheme": "INFRA-003",
+    "q": "ODOP CFC me 4 crore project",
+    "expected": [
+      0.4,
+      10
+    ]
+  },
+  {
+    "id": "B13",
+    "scheme": "INFRA-003",
+    "q": "ODOP CFC me 4.01 crore project",
+    "expected": [
+      0.802
+    ]
+  },
+  {
+    "id": "B14",
+    "scheme": "INFRA-003",
+    "q": "ODOP CFC me 8 crore project",
+    "expected": [
+      1.6,
+      20
+    ]
+  },
+  {
+    "id": "B15",
+    "scheme": "INFRA-003",
+    "q": "ODOP CFC me 8.01 crore project",
+    "expected": [
+      2.403,
+      30
+    ]
+  },
+  {
+    "id": "B16",
+    "scheme": "INFRA-003",
+    "q": "ODOP CFC me 10 crore project",
+    "expected": [
+      3,
+      30
+    ]
+  },
+  {
+    "id": "B17",
+    "scheme": "INFRA-003",
+    "q": "ODOP CFC me 12 crore special project",
+    "expected": [
+      7.2,
+      4.8
+    ]
+  },
+  {
+    "id": "B18",
+    "scheme": "INFRA-004",
+    "q": "MSE-CDP me 10 crore CFC general project",
+    "expected": [
+      7,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "B19",
+    "scheme": "INFRA-004",
+    "q": "MSE-CDP me 10.01 crore CFC general project",
+    "expected": [
+      6.006,
+      2.002,
+      2.002
+    ]
+  },
+  {
+    "id": "B20",
+    "scheme": "INFRA-004",
+    "q": "MSE-CDP me 30 crore CFC general project",
+    "expected": [
+      18,
+      6,
+      6
+    ]
+  },
+  {
+    "id": "B21",
+    "scheme": "INFRA-004",
+    "q": "MSE-CDP me 15 crore ID_NEW special project",
+    "expected": [
+      10.5,
+      4.5,
+      0
+    ]
+  },
+  {
+    "id": "B22",
+    "scheme": "INFRA-004",
+    "q": "MSE-CDP me 10 crore ID_UPGRADE special project",
+    "expected": [
+      6,
+      4,
+      0
+    ]
+  },
+  {
+    "id": "M01",
+    "scheme": "MKT-007",
+    "q": "MICE scheme me 99 participants",
+    "expected": [
+      0
+    ]
+  },
+  {
+    "id": "M02",
+    "scheme": "MKT-007",
+    "q": "MICE scheme me 100 participants",
+    "expected": [
+      7,
+      6
+    ]
+  },
+  {
+    "id": "M03",
+    "scheme": "MKT-007",
+    "q": "MICE scheme me 101 participants",
+    "expected": [
+      7.07,
+      6
+    ]
+  },
+  {
+    "id": "M04",
+    "scheme": "MKT-007",
+    "q": "MICE scheme me 250 participants",
+    "expected": [
+      17.5,
+      6
+    ]
+  },
+  {
+    "id": "C01",
+    "scheme": "CREDIT-004",
+    "q": "PMEGP me 20 lakh rural general manufacturing",
+    "expected": [
+      5,
+      2,
+      13
+    ]
+  },
+  {
+    "id": "C02",
+    "scheme": "CREDIT-004",
+    "q": "PMEGP me 20 lakh rural special manufacturing",
+    "expected": [
+      7,
+      1,
+      12
+    ]
+  }
+]

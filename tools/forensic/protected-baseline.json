@@ -1,0 +1,197 @@
+{
+  "version": 5,
+  "date": "2026-08-31",
+  "entries": [
+    {
+      "file": "public/schemes.json",
+      "sha256": "9299041448fbd36e876a0d1ac7c633556d78621566fce553035120d6112bd42d",
+      "role": "Canonical scheme policy, source, and verified exact-process data; SOCIAL-004 age metadata corrected"
+    },
+    {
+      "file": "services/dynamicCalculator.js",
+      "sha256": "a927b428cc756443271304b11c4fa4a09115de3dc65ee9c55ca23afc05b7fef3",
+      "role": "LOCK generic calculator engine"
+    },
+    {
+      "file": "services/mainHandler.js",
+      "sha256": "550b2bbec39ec4aafd6b135ecfa3567403e918fbf9104661913f58e3c55ccfcf",
+      "role": "CONTROLLED current orchestration baseline — F4B age/context regression correction; V12 approved portal-scope/release-gate update"
+    },
+    {
+      "file": "services/queryParser.js",
+      "sha256": "08ea5a220c63b519683574075ecb263a61a2f5d69cbfb564f8351c0c61f84973",
+      "role": "HIGH_RISK entity/intent resolution"
+    },
+    {
+      "file": "services/followUpHandler.js",
+      "sha256": "d7a497caf63264abe2a6c6dcfa53ad63cb9c923ff636aaaff304a77b9f319131",
+      "role": "HIGH_RISK context continuation"
+    },
+    {
+      "file": "services/questionUnderstanding.js",
+      "sha256": "64b73f55cc1d2477f9ea93834a6006f7afb73e8a9037f6c5feecddf3601d2155",
+      "role": "CONTROLLED understanding extension"
+    },
+    {
+      "file": "services/processTemplateService.js",
+      "sha256": "1daca03e6e39d89e1e78c514f88273b399bcb22cffb6aea1942ae5a4a51f90f3",
+      "role": "PRESERVE process resolver"
+    },
+    {
+      "file": "services/sourceAuthorityGate.js",
+      "sha256": "b00cace3a470313def2c3fb0425d2c9c8757b033c507175f369810a2b957f82a",
+      "role": "Source grounding + canonical source traceability footer + process-source preference"
+    },
+    {
+      "file": "services/aiGate.js",
+      "sha256": "5761ba2326cab3834e52e75504df5b057bbf375c982ba8408ea8aa3947a78b6c",
+      "role": "PROTECT AI control"
+    },
+    {
+      "file": "services/schemeData.js",
+      "sha256": "70e2e299c33ee9c54baec39c6d4cb46f2d0944e1bcc679404ca7a1ee448cacb0",
+      "role": "PRESERVE canonical data loader"
+    },
+    {
+      "file": "services/districtHandler.js",
+      "sha256": "68dfa1ab2db9c4b79ff0534ce0094d7bf206f40f5cc11242d34e91dd8dbb3868",
+      "role": "CONTROLLED — District directory data-driven resolution; no fixed service ID"
+    },
+    {
+      "file": "tools/test_exact_process_coverage.js",
+      "sha256": "12d713f790cf33bac5f2e679e822832932f240baea159e39d7f38972b5a49b37",
+      "role": "REGRESSION_CONTRACT — Canonical exact-process regression contract"
+    },
+    {
+      "file": "tools/test_district_directory_resolution.js",
+      "sha256": "cfad2fdb2d5716c34fc84ebb88d49dfb458ba2e3a73db1e3992eab5bae6768ae",
+      "role": "REGRESSION_CONTRACT — District directory data-driven lookup regression"
+    },
+    {
+      "file": "tools/release_gate.js",
+      "sha256": "eb402687ac1037b44f8adfb4c5d5c32d45bed85c26451c79b47c4ea29d44b906",
+      "role": "F6 RELEASE_CONTRACT — mandatory F6 upload security regression added; V12 approved portal-scope/release-gate update"
+    },
+    {
+      "file": "package.json",
+      "sha256": "8ae8998e5eab6bf8d344cafede59509a3e7e51443e6c89f99213a2f5c2a47f87",
+      "role": "BUILD_CONTRACT — Test/release script registry; release scripts added for UP-wide production candidate"
+    },
+    {
+      "file": "test/ageRecommendation.test.js",
+      "sha256": "f7f0846b60050a6dafaa62d47be3019fac9f4785ad377b793e1f0853917a0445",
+      "role": "REGRESSION_CONTRACT — Age safety"
+    },
+    {
+      "file": "test/processFlow.test.js",
+      "sha256": "e5a9ac2ab1ca77ece4ebf6cd8b450362e97f54584d55137f045acc4b7b010ea5",
+      "role": "REGRESSION_CONTRACT — Canonical process resolver exact/guided status"
+    },
+    {
+      "file": "test/conversation_regression.test.js",
+      "sha256": "f5d6ef6cfe8aa277fa5b9094f2fbdda12c0a89f3c6181dfa75275c39545c16cb",
+      "role": "REGRESSION_CONTRACT — Follow-up context continuity; V12 approved portal-scope/release-gate update"
+    },
+    {
+      "file": "test/new_calculator.test.js",
+      "sha256": "061c2b81b645e5fbc10b4dd499bc2864880d01793477ca9cd77d31b522114aea",
+      "role": "REGRESSION_CONTRACT — Current canonical calculation outputs"
+    },
+    {
+      "file": "tools/f4b_targeted_regression.js",
+      "sha256": "a88ba269c80c56177ce38a2ac0d02ad5ee7ec8168b8d23f48dd35478a2df519c",
+      "role": "REGRESSION_CONTRACT — F4B targeted age/context/calculation regression"
+    },
+    {
+      "file": "server-improved.js",
+      "sha256": "9d8fc23b56b04fb73b4ea58b91ba35f9bb6efe3106b6375dd69eef94a475ba56",
+      "role": "F6 CONTROLLED — upload authentication-before-parsing, MIME allowlist, magic-byte validation, Multer error normalization"
+    },
+    {
+      "file": "tools/f6_upload_security_test.js",
+      "sha256": "55b509e68726313edc767aa9ef991dda4ab9f241d0834b223ebe36465272113f",
+      "role": "F6 REGRESSION_CONTRACT — upload type/auth-order/magic-byte security checks"
+    }
+  ],
+  "last_verified": "2026-08-28",
+  "files": [
+    {
+      "file": "public/schemes.json",
+      "sha256": "15ad5247bd1881d0d044c31668572276ca45213626a4efb1cdeb04d4a080b022",
+      "role": "Canonical scheme policy, source, and verified exact-process data"
+    },
+    {
+      "file": "services/dynamicCalculator.js",
+      "sha256": "ca16291088bacfd4eba2f0387af6b68d509ea87da718c2b3d4d372aa3585fde5",
+      "role": "LOCK generic calculator engine"
+    },
+    {
+      "file": "services/mainHandler.js",
+      "sha256": "16c9f439397c0b67b3d80c837a9cdaf955fcaeee1055cf287d22c53abe42c741",
+      "role": "CONTROLLED current orchestration baseline — Phase 2S knowledge-boundary + process-source visibility"
+    },
+    {
+      "file": "services/queryParser.js",
+      "sha256": "e1a6ff5631d7ea0cedf11ba83b03cf255594c5a5cb41110fa495316cf7ca2d2e",
+      "role": "HIGH_RISK entity/intent resolution"
+    },
+    {
+      "file": "services/followUpHandler.js",
+      "sha256": "d7a497caf63264abe2a6c6dcfa53ad63cb9c923ff636aaaff304a77b9f319131",
+      "role": "HIGH_RISK context continuation"
+    },
+    {
+      "file": "services/questionUnderstanding.js",
+      "sha256": "7422d5efed77f6b2efd87db738d9350ecb296d3859f33d28d0cb07cc44b9e643",
+      "role": "CONTROLLED understanding extension"
+    },
+    {
+      "file": "services/processTemplateService.js",
+      "sha256": "fa0b9b1979e0a9ba781a42415768c874b25060fc67bc342f813de53bf0ed2205",
+      "role": "PRESERVE process resolver"
+    },
+    {
+      "file": "services/sourceAuthorityGate.js",
+      "sha256": "b00cace3a470313def2c3fb0425d2c9c8757b033c507175f369810a2b957f82a",
+      "role": "Source grounding + canonical source traceability footer + process-source preference"
+    },
+    {
+      "file": "services/aiGate.js",
+      "sha256": "878e2900ec045142a209dba6066d4e12ed74599c98df29652bdc210e08533756",
+      "role": "PROTECT AI control"
+    },
+    {
+      "file": "services/schemeData.js",
+      "sha256": "70e2e299c33ee9c54baec39c6d4cb46f2d0944e1bcc679404ca7a1ee448cacb0",
+      "role": "PRESERVE canonical data loader"
+    },
+    {
+      "file": "services/districtHandler.js",
+      "sha256": "5ff709ff7604427c57475c3ca459845ae2e539ab947dd2863368b5e4fc350be8",
+      "role": "CONTROLLED — District directory data-driven resolution; no fixed service ID"
+    },
+    {
+      "file": "tools/test_exact_process_coverage.js",
+      "sha256": "12d713f790cf33bac5f2e679e822832932f240baea159e39d7f38972b5a49b37",
+      "role": "REGRESSION_CONTRACT — Canonical exact-process regression contract"
+    },
+    {
+      "file": "tools/test_district_directory_resolution.js",
+      "sha256": "a61354ee293936d05a4079af70bd41f09635e5153a584fe174f173f57c7753dd",
+      "role": "REGRESSION_CONTRACT — District directory data-driven lookup regression"
+    },
+    {
+      "file": "tools/release_gate.js",
+      "sha256": "0f1a132f9301183216183c4eea3467384af231484946ececdc2496826df24976",
+      "role": "RELEASE_CONTRACT — Mandatory release invariants and regression checks"
+    },
+    {
+      "file": "package.json",
+      "sha256": "b01c472abb4b5ab1b45d0ba5b78350e5697e682adc53a0f8aa0bcdef1d1f28d3",
+      "role": "BUILD_CONTRACT — Test/release script registry"
+    }
+  ],
+  "freeze_note": "Approved Phase-Next V2 release freeze after 192/192, 714/714, semantic/calculation stress PASS, static/live security PASS, and 10/25/50/100 concurrency PASS. Fixture-only test changes are included only where their regression contracts were explicitly revalidated.",
+  "baseline_note": "V12 production baseline plus V13 MasterPage admin integration. V12 original remains untouched in its separate frozen folder.",
+  "release_note": "Rebaselined for 31-Aug-2026 UP-wide production candidate after controlled merge, district/ODOP routing, official resource registry, department directory and classification hardening. Future changes require intentional rebaseline."
+}

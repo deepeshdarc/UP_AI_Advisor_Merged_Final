@@ -1,0 +1,15 @@
+const assert = require('assert');
+const fs = require('fs');
+const data = JSON.parse(fs.readFileSync(require.resolve('../public/schemes.json'), 'utf8'));
+const record = (data.schemes || data).find(x => x.id === 'AWARD-001');
+assert(record, 'AWARD-001 not found');
+assert.strictEqual(record.data_status, 'VERIFIED_PARTIAL');
+assert.strictEqual(record.official_portal, 'https://msme.up.gov.in');
+assert.ok(Array.isArray(record.required_documents) && record.required_documents.length >= 5);
+assert.strictEqual(record.application_process, null, 'Award should retain guided/template process rather than become an exact process definition');
+assert.ok(String(record.eligibility_hi).includes('14 विनिर्माण') && String(record.eligibility_hi).includes('12 सेवा'));
+assert.strictEqual(record.subsidy_percentage, null);
+assert.strictEqual(record.max_limit, null);
+assert.ok(/category-wise cash award amounts/i.test(record.verification_note));
+console.log('✅ AWARD-001 source reconciliation: 1/1 PASS');
+console.log(`   status=${record.data_status} documents=${record.required_documents.length} process_mode=guided_template`);

@@ -1,0 +1,333 @@
+{
+  "generated_on": "2026-08-31",
+  "purpose": "Current official source registry for answer grounding. Direct GO/PDF links are stored only when an official PDF URL was verified; otherwise the official scheme page is used as document hub.",
+  "official_hubs": [
+    {
+      "name": "UP ODOP Portal",
+      "url": "https://odopup.in/"
+    },
+    {
+      "name": "UP MSME 1-Connect",
+      "url": "https://msme1connect.up.gov.in/"
+    },
+    {
+      "name": "UPMSME Directorate Portal",
+      "url": "https://www.diupmsme.upsdc.gov.in/"
+    },
+    {
+      "name": "DFS PMMY",
+      "url": "https://financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy"
+    },
+    {
+      "name": "UP MSME 1-Connect Departments Directory",
+      "url": "https://msme1connect.up.gov.in/departments"
+    },
+    {
+      "name": "UP ODOP Common Facility Centre List",
+      "url": "https://odopup.in/en/article/common-facility-centre-list"
+    },
+    {
+      "name": "UP ODOP Training & Toolkit source PDF",
+      "url": "https://msme1connect.up.gov.in/GovernmentScheme/GovernmentScheme638769666097415675.pdf"
+    },
+    {
+      "name": "Udyam Registration Portal",
+      "url": "https://udyamregistration.gov.in/",
+      "type": "official_government_portal",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "Udyam Classification – Important",
+      "url": "https://udyamregistration.gov.in/Important.aspx",
+      "type": "official_government_portal",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "Udyam 24.10.2025 Reverse-Graduation Clarification",
+      "url": "https://udyamregistration.gov.in/docs/Circular_reverse_24102025.pdf",
+      "type": "official_circular",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP MSME 1-Connect Department Directory",
+      "url": "https://msme1connect.up.gov.in/department-directory",
+      "type": "official_directory",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP ODOP District-wise Products",
+      "url": "https://odopup.in/en/districts",
+      "type": "official_district_product_directory",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP ODOP CFC List",
+      "url": "https://odopup.in/en/resources/cfc-list",
+      "type": "official_cfc_directory",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP ODOP QCI Compendium",
+      "url": "https://odopup.in/en/resources/qci-compendium",
+      "type": "official_compendium",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP ODOP Product Videos",
+      "url": "https://odopup.in/en/knowledge-base/project-video",
+      "type": "official_media_index",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP ODOP GI Products",
+      "url": "https://odopup.in/gi-products",
+      "type": "official_product_reference",
+      "verified": "2026-08-31"
+    }
+  ],
+  "scheme_pages": [
+    {
+      "id": "CREDIT-002-GO",
+      "name": "Mukhyamantri Yuva Swarojgar Yojana Government Order / Details & Documents",
+      "aliases": [
+        "MYSY",
+        "MYSY GO",
+        "MYSY government order",
+        "MYSY government order pdf",
+        "MYSY ka GO",
+        "MYSY ka government order",
+        "Mukhyamantri Yuva Swarojgar Yojana GO",
+        "Mukhyamantri Yuva Swarojgar Yojana Government order"
+      ],
+      "official_portal": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+      "source_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+      "go_or_document_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+      "verified": "2026-08-31",
+      "document_type": "official_scheme_document_hub",
+      "note": "The current official scheme page lists a Government order PDF under Details & Documents; the crawler does not expose the file-action URL, so the verified scheme page is used as the document hub rather than inventing a direct PDF URL."
+    },
+    {
+      "id": "CREDIT-002",
+      "official_portal": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+      "source_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+      "go_or_document_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+      "verified": "2026-08-31"
+    },
+    {
+      "id": "CAP-001",
+      "official_portal": "https://msme1connect.up.gov.in/scheme-list/vishwakarma-shram-samman-yojana",
+      "source_url": "https://msme1connect.up.gov.in/scheme-list/vishwakarma-shram-samman-yojana",
+      "go_or_document_url": "https://msme1connect.up.gov.in/scheme-list/vishwakarma-shram-samman-yojana",
+      "verified": "2026-08-31"
+    },
+    {
+      "id": "CAP-002",
+      "official_portal": "https://www.diupmsme.upsdc.gov.in/",
+      "source_url": "https://msme1connect.up.gov.in/GovernmentScheme/GovernmentScheme638769666097415675.pdf",
+      "go_or_document_url": "https://msme1connect.up.gov.in/GovernmentScheme/GovernmentScheme638769666097415675.pdf",
+      "verified": "2026-08-31"
+    },
+    {
+      "id": "CREDIT-003",
+      "official_portal": "https://msme1connect.up.gov.in/scheme-list/financial-assistance-scheme-for-one-district-one-product-%28odop-margin-money-scheme%29",
+      "source_url": "https://msme1connect.up.gov.in/scheme-list/financial-assistance-scheme-for-one-district-one-product-%28odop-margin-money-scheme%29",
+      "go_or_document_url": "https://msme1connect.up.gov.in/scheme-list/financial-assistance-scheme-for-one-district-one-product-%28odop-margin-money-scheme%29",
+      "verified": "2026-08-31"
+    },
+    {
+      "id": "CREDIT-004",
+      "official_portal": "https://msme1connect.up.gov.in/scheme-list/pmegp%28prime-minister-employment-generation-programme%29",
+      "source_url": "https://msme1connect.up.gov.in/scheme-list/pmegp%28prime-minister-employment-generation-programme%29",
+      "go_or_document_url": "https://msme1connect.up.gov.in/scheme-list/pmegp%28prime-minister-employment-generation-programme%29",
+      "verified": "2026-08-31"
+    },
+    {
+      "id": "INFRA-003",
+      "official_portal": "https://msme1connect.up.gov.in/scheme-list/odop-common-facility-center-promotion",
+      "source_url": "https://msme1connect.up.gov.in/scheme-list/odop-common-facility-center-promotion",
+      "go_or_document_url": "https://msme1connect.up.gov.in/GovernmentScheme/GovernmentScheme638740901043892779.pdf",
+      "verified": "2026-08-31"
+    },
+    {
+      "id": "MKT-003",
+      "official_portal": "https://msme1connect.up.gov.in/scheme-list/odop-marketing-development-assistance-%28mda%29-scheme",
+      "source_url": "https://msme1connect.up.gov.in/scheme-list/odop-marketing-development-assistance-%28mda%29-scheme",
+      "go_or_document_url": "https://msme1connect.up.gov.in/scheme-list/odop-marketing-development-assistance-%28mda%29-scheme",
+      "verified": "2026-08-31"
+    },
+    {
+      "id": "CREDIT-005",
+      "official_portal": "https://financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy",
+      "source_url": "https://financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy",
+      "go_or_document_url": "https://financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy",
+      "verified": "2026-08-31"
+    },
+    {
+      "id": "TECH-002",
+      "official_portal": null,
+      "source_url": "https://msme1connect.up.gov.in/scheme-list/uttar-pradesh-micro-and-small-industries-technical-upgradation-scheme",
+      "go_or_document_url": null,
+      "verified": "2026-08-31"
+    },
+    {
+      "id": "CREDIT-001",
+      "official_portal": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+      "source_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+      "go_or_document_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-udyami-vikas-abhiyan",
+      "verified": "2026-08-31"
+    }
+  ],
+  "note": "GO/document field is populated only with a directly verified official PDF when available; otherwise it points to the official scheme page/document hub rather than inventing a GO URL.",
+  "policy_catalog": [
+    {
+      "name": "Mukhyamantri Yuva Swarojgar Yojana Government Order / Details & Documents",
+      "aliases": [
+        "MYSY",
+        "MYSY GO",
+        "MYSY government order",
+        "MYSY government order pdf",
+        "MYSY ka GO",
+        "MYSY ka government order"
+      ],
+      "document_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+      "source_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+      "type": "official_scheme_document_hub",
+      "verified": "2026-08-31",
+      "note": "The current official scheme page lists the Government order under Details & Documents. A direct PDF action URL is not exposed by the fetched page, so the verified scheme page is used as the document hub rather than inventing a direct PDF URL."
+    },
+    {
+      "name": "UP MSME Promotion Policy 2022",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_MSME_Policy_2022.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP Textile and Garmenting Policy 2022",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Textile_Policy_2022.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP Food Processing Industry Policy 2023",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Food_Processing_Industry_Policy_2023.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP Dairy Development and Milk Products Promotion Policy 2022",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Dairy_Development_and_Milk_products_Promotion_Policy_2022.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP State Bio-Energy Policy 2022",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_State_BioEnergy_Policy_2022.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP Electric Vehicle Manufacturing and Mobility Policy 2022",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Electric_Vehicle_Manufacturing_and_Mobility_Policy_2022.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP Poultry Establishment Policy 2022",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Poultry_Establishment_Policy_2022.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP Semiconductor Policy 2024",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Semiconductor_Policy_2024.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP Agriculture Export Policy 2021",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Agriculture_Export_Policy_2021.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP Industrial Investment & Employment Promotion Policy 2022",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_Industrial_Investment_Employment_Promotion_Policy_2022.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "Leather and Footwear Policy 2025",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Leather_and_Footwear_Policy_2025.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP Aerospace and Defence Unit and Employment Promotion Policy 2024",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Aerospace_and_Defence_Unit_and_Employment_Promotion_Policy_2024.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "Bioplastic Industry Policy 2024 in Uttar Pradesh",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Bioplastic_Industry_Policy_2024_in_UttarPradesh.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP Green Hydrogen Policy 2024",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Green_Hydrogen_Policy.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "UP Pharmaceutical and Medical Device Policy 2023",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Pharmaceutical_and_Medical_Device_Policy_2023.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "Tourism Policy 2022",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Tourism_Policy_2022.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "IT and ITeS Policy of Uttar Pradesh 2022",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/IT_and_ITeS_Policy_of_UP_2022.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "Uttar Pradesh Startup Policy 2020 (First Amendment 2022)",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_Startup_Policy_2020_First_Amendment_2022.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "Uttar Pradesh Defence and Aerospace Unit and Employment Promotion Policy 2022",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_Defence_and_Aerospace_Unit_and_Employment_Promotion_Policy_2022.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "Uttar Pradesh Data Center Policy 2021",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_DataCenter_Policy_2021.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "Uttar Pradesh Pharmaceutical Policy 2018",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_Pharmaceutical_Policy_2018.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31"
+    },
+    {
+      "name": "Uttar Pradesh Export Promotion Policy 2025-30",
+      "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_Export_Promotion_Policy_2025.pdf",
+      "source_directory": "https://msme1connect.up.gov.in/",
+      "verified": "2026-08-31",
+      "document_status": "Draft (as shown on official PDF cover)",
+      "verification_note": "Official PDF was directly checked on 31-Aug-2026; cover explicitly labels the document Draft."
+    }
+  ]
+}

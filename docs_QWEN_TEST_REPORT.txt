@@ -1,0 +1,529 @@
+================================================================================
+🧪 UP AI Advisor - Test Report
+📅 Date: 11/8/2026, 8:03:55 pm
+================================================================================
+
+[1] ❌ FAIL
+  Q: PLEDGE me 10 acre ke liye kitna loan milega?
+  Expected: ₹500 लाख
+  Actual: I didn't understand your question. Could you please ask it in a different way?
+  Mode: fallback
+----------------------------------------
+[2] ❌ FAIL
+  Q: PLEDGE scheme me 15 acre par kitna loan?
+  Expected: ₹750 लाख
+  Actual: **PLEDGE Scheme**
+
+Development of private industrial parks (10-50 acres) on Build Own and Operate model.
+  Mode: scheme_info
+----------------------------------------
+[3] ❌ FAIL
+  Q: PLEDGE me 20 acre industrial park ke liye loan?
+  Expected: ₹1000 लाख
+  Actual: I didn't understand your question. Could you please ask it in a different way?
+  Mode: fallback
+----------------------------------------
+[4] ❌ FAIL
+  Q: PLEDGE me 25 acre ke liye kitna paisa milega?
+  Expected: ₹1250 लाख
+  Actual: I didn't understand your question. Could you please ask it in a different way?
+  Mode: fallback
+----------------------------------------
+[5] ❌ FAIL
+  Q: PLEDGE me 30 acre ke liye loan kitna hoga?
+  Expected: ₹1500 लाख
+  Actual: I didn't understand your question. Could you please ask it in a different way?
+  Mode: fallback
+----------------------------------------
+[6] ❌ FAIL
+  Q: PLEDGE me 40 acre ke liye kitna loan?
+  Expected: ₹2000 लाख
+  Actual: I didn't understand your question. Could you please ask it in a different way?
+  Mode: fallback
+----------------------------------------
+[7] ❌ FAIL
+  Q: PLEDGE me 50 acre ke liye maximum loan?
+  Expected: ₹2500 लाख
+  Actual: 💰 **CM-YUVA Phase 2** maximum project cost is **₹20 Lakh**. You get **50% interest exemption** (3 years), and you need to contribute **10%** (₹2 Lakh). Bank loan can be up to **₹18 Lakh**.
+  Mode: faq
+----------------------------------------
+[8] ❌ FAIL
+  Q: PLEDGE me 12 acre ke liye kitni funding?
+  Expected: ₹600 लाख
+  Actual: I didn't understand your question. Could you please ask it in a different way?
+  Mode: fallback
+----------------------------------------
+[9] ❌ FAIL
+  Q: PLEDGE scheme me 18 acre par kitna loan?
+  Expected: ₹900 लाख
+  Actual: **PLEDGE Scheme**
+
+Development of private industrial parks (10-50 acres) on Build Own and Operate model.
+  Mode: scheme_info
+----------------------------------------
+[10] ❌ FAIL
+  Q: PLEDGE me 35 acre ke liye kitna dena hoga?
+  Expected: ₹1750 लाख
+  Actual: I didn't understand your question. Could you please ask it in a different way?
+  Mode: fallback
+----------------------------------------
+[11] ❌ FAIL
+  Q: ODOP CFC me 10 crore project me SPV ka kitna dena hoga?
+  Expected: SPV 30% = ₹3 करोड़
+  Actual: I need two scheme names to compare. Please clarify (e.g., "Difference between PMEGP and ODOP").
+  Mode: fallback
+----------------------------------------
+[12] ❌ FAIL
+  Q: ODOP CFC me 5 crore project me SPV ka kitna share?
+  Expected: SPV 20% = ₹1 करोड़
+  Actual: I need two scheme names to compare. Please clarify (e.g., "Difference between PMEGP and ODOP").
+  Mode: fallback
+----------------------------------------
+[13] ❌ FAIL
+  Q: ODOP CFC me 3 crore project me SPV contribution?
+  Expected: SPV 10% = ₹0.3 करोड़
+  Actual: I need two scheme names to compare. Please clarify (e.g., "Difference between PMEGP and ODOP").
+  Mode: fallback
+----------------------------------------
+[14] ❌ FAIL
+  Q: ODOP CFC me 8 crore project me SPV ka kitna dena hoga?
+  Expected: SPV 20% = ₹1.6 करोड़
+  Actual: I need two scheme names to compare. Please clarify (e.g., "Difference between PMEGP and ODOP").
+  Mode: fallback
+----------------------------------------
+[15] ❌ FAIL
+  Q: ODOP CFC me 4 crore project me SPV ka hissa?
+  Expected: SPV 10% = ₹0.4 करोड़
+  Actual: I need two scheme names to compare. Please clarify (e.g., "Difference between PMEGP and ODOP").
+  Mode: fallback
+----------------------------------------
+[16] ❌ FAIL
+  Q: ODOP CFC me 6 crore project me SPV ka kitna?
+  Expected: SPV 20% = ₹1.2 करोड़
+  Actual: I need two scheme names to compare. Please clarify (e.g., "Difference between PMEGP and ODOP").
+  Mode: fallback
+----------------------------------------
+[17] ❌ FAIL
+  Q: ODOP CFC me 2 crore project me SPV contribution?
+  Expected: SPV 10% = ₹0.2 करोड़
+  Actual: I need two scheme names to compare. Please clarify (e.g., "Difference between PMEGP and ODOP").
+  Mode: fallback
+----------------------------------------
+[18] ❌ FAIL
+  Q: ODOP CFC me 9 crore project me SPV ka kitna dena hoga?
+  Expected: SPV 30% = ₹2.7 करोड़
+  Actual: I need two scheme names to compare. Please clarify (e.g., "Difference between PMEGP and ODOP").
+  Mode: fallback
+----------------------------------------
+[19] ❌ FAIL
+  Q: ODOP CFC me 7 crore project me SPV ka share?
+  Expected: SPV 20% = ₹1.4 करोड़
+  Actual: I need two scheme names to compare. Please clarify (e.g., "Difference between PMEGP and ODOP").
+  Mode: fallback
+----------------------------------------
+[20] ❌ FAIL
+  Q: ODOP CFC me 1 crore project me SPV ka kitna?
+  Expected: SPV 10% = ₹0.1 करोड़
+  Actual: I need two scheme names to compare. Please clarify (e.g., "Difference between PMEGP and ODOP").
+  Mode: fallback
+----------------------------------------
+[21] ❌ FAIL
+  Q: MSE-CDP me 10 crore project me SPV ka kitna dena hoga?
+  Expected: SPV 10% = ₹1 करोड़
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[22] ❌ FAIL
+  Q: MSE-CDP me 5 crore project me SPV ka kitna share?
+  Expected: SPV 10% = ₹0.5 करोड़
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[23] ❌ FAIL
+  Q: MSE-CDP me 15 crore project me SPV contribution?
+  Expected: SPV 20% = ₹3 करोड़
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[24] ❌ FAIL
+  Q: MSE-CDP me 8 crore project me SPV ka kitna?
+  Expected: SPV 10% = ₹0.8 करोड़
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[25] ❌ FAIL
+  Q: MSE-CDP me 20 crore project me SPV ka hissa?
+  Expected: SPV 20% = ₹4 करोड़
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[26] ❌ FAIL
+  Q: MSE-CDP me 6 crore project me SPV ka kitna dena hoga?
+  Expected: SPV 10% = ₹0.6 करोड़
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[27] ❌ FAIL
+  Q: MSE-CDP me 25 crore project me SPV contribution?
+  Expected: SPV 20% = ₹5 करोड़
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[28] ❌ FAIL
+  Q: MSE-CDP me 12 crore project me SPV ka share?
+  Expected: SPV 20% = ₹2.4 करोड़
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[29] ❌ FAIL
+  Q: MSE-CDP me 30 crore project me SPV ka kitna?
+  Expected: SPV 20% = ₹6 करोड़
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[30] ❌ FAIL
+  Q: MSE-CDP me 7 crore project me SPV ka kitna dena hoga?
+  Expected: SPV 10% = ₹0.7 करोड़
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[31] ❌ FAIL
+  Q: PMEGP me 10 lakh project me kitni subsidy milegi?
+  Expected: सब्सिडी: ₹1.5 लाख (15%)
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[32] ❌ FAIL
+  Q: PMEGP me 20 lakh project me kitni subsidy?
+  Expected: सब्सिडी: ₹3 लाख (15%)
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[33] ❌ FAIL
+  Q: PMEGP me 5 lakh project me subsidy kitni?
+  Expected: सब्सिडी: ₹0.75 लाख (15%)
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[34] ❌ FAIL
+  Q: PMEGP me 50 lakh project me kitni subsidy milegi?
+  Expected: सब्सिडी: ₹7.5 लाख (15%)
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[35] ❌ FAIL
+  Q: PMEGP me 30 lakh project me kitni assistance?
+  Expected: सब्सिडी: ₹4.5 लाख (15%)
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[36] ❌ FAIL
+  Q: PMEGP me 15 lakh project me subsidy kitni hogi?
+  Expected: सब्सिडी: ₹2.25 लाख (15%)
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[37] ❌ FAIL
+  Q: PMEGP me 8 lakh manufacturing project me subsidy?
+  Expected: सब्सिडी: ₹1.2 लाख (15%)
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[38] ❌ FAIL
+  Q: PMEGP me 25 lakh service project me subsidy?
+  Expected: सब्सिडी: ₹3 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[39] ❌ FAIL
+  Q: PMEGP me 12 lakh project me kitni grant milegi?
+  Expected: सब्सिडी: ₹1.8 लाख (15%)
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[40] ❌ FAIL
+  Q: PMEGP me 40 lakh project me subsidy kitni?
+  Expected: सब्सिडी: ₹6 लाख (15%)
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[41] ❌ FAIL
+  Q: CM-YUVA me 15 lakh project me kitna loan milega?
+  Expected: बैंक लोन: ₹13.5 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[42] ❌ FAIL
+  Q: CM-YUVA me 10 lakh project me kitna loan?
+  Expected: बैंक लोन: ₹9 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[43] ❌ FAIL
+  Q: CM-YUVA me 20 lakh project me kitna loan milega?
+  Expected: बैंक लोन: ₹18 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[44] ❌ FAIL
+  Q: CM-YUVA me 8 lakh project me margin money kitni?
+  Expected: मार्जिन मनी: ₹0.5 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[45] ❌ FAIL
+  Q: CM-YUVA me 12 lakh project me bank loan kitna?
+  Expected: बैंक लोन: ₹10.8 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[46] ❌ FAIL
+  Q: CM-YUVA Phase 1 me 10 lakh par interest exemption?
+  Expected: ब्याज छूट: 4 वर्ष 100%
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[47] ❌ FAIL
+  Q: CM-YUVA Phase 2 me 20 lakh par interest exemption?
+  Expected: ब्याज छूट: 3 वर्ष 50%
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[48] ❌ FAIL
+  Q: CM-YUVA me 18 lakh project me kitna loan?
+  Expected: बैंक लोन: ₹16.2 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[49] ❌ FAIL
+  Q: CM-YUVA me 5 lakh project me margin money?
+  Expected: मार्जिन मनी: ₹0.5 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[50] ❌ FAIL
+  Q: CM-YUVA me 14 lakh project me bank loan kitna?
+  Expected: बैंक लोन: ₹12.6 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[51] ❌ FAIL
+  Q: MYSY me 10 lakh manufacturing project me kitna loan?
+  Expected: ₹7.5 लाख तक का बैंक ऋण
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[52] ❌ FAIL
+  Q: MYSY me 5 lakh service project me kitna loan?
+  Expected: बैंक ऋण: ₹3.75 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[53] ❌ FAIL
+  Q: MYSY me 20 lakh manufacturing me margin money?
+  Expected: मार्जिन मनी (₹5 लाख)
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[54] ❌ FAIL
+  Q: MYSY me 25 lakh manufacturing project me loan?
+  Expected: बैंक ऋण: ₹18.75 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[55] ❌ FAIL
+  Q: MYSY me 8 lakh service project me kitna loan?
+  Expected: बैंक ऋण: ₹6 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[56] ❌ FAIL
+  Q: MYSY me 15 lakh manufacturing me bank loan?
+  Expected: बैंक ऋण: ₹11.25 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[57] ❌ FAIL
+  Q: MYSY me 10 lakh service project me loan?
+  Expected: बैंक ऋण: ₹7.5 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[58] ❌ FAIL
+  Q: ODOP Margin Money me 20 lakh project me subsidy kitni?
+  Expected: सब्सिडी: ₹5 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[59] ❌ FAIL
+  Q: ODOP Margin Money me 30 lakh project me subsidy?
+  Expected: सब्सिडी: ₹6.25 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[60] ❌ FAIL
+  Q: ODOP Margin Money me 60 lakh project me margin money?
+  Expected: आपका योगदान: ₹6 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[61] ❌ FAIL
+  Q: ODOP Margin Money me 100 lakh project me subsidy?
+  Expected: सब्सिडी: ₹10 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[62] ❌ FAIL
+  Q: ODOP Margin Money me 200 lakh project me subsidy?
+  Expected: सब्सिडी: ₹20 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[63] ❌ FAIL
+  Q: ODOP Margin Money me 25 lakh project me subsidy?
+  Expected: सब्सिडी: ₹6.25 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[64] ❌ FAIL
+  Q: ODOP Margin Money me 50 lakh project me subsidy?
+  Expected: सब्सिडी: ₹10 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[65] ❌ FAIL
+  Q: ODOP Margin Money me 150 lakh project me subsidy?
+  Expected: सब्सिडी: ₹15 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[66] ❌ FAIL
+  Q: MSME Policy me 2 crore investment me kitni subsidy milegi?
+  Expected: ₹40 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[67] ❌ FAIL
+  Q: MSME Policy me 5 crore investment me kitni subsidy?
+  Expected: ₹100 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[68] ❌ FAIL
+  Q: MSME Policy me 1 crore investment me subsidy?
+  Expected: ₹20 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[69] ❌ FAIL
+  Q: MSME Policy Bundelkhand me 3 crore par subsidy?
+  Expected: ₹75 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[70] ❌ FAIL
+  Q: MSME Policy me 4 crore investment me kitni subsidy?
+  Expected: ₹80 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[71] ❌ FAIL
+  Q: Textile Policy me 5 crore investment me kitni subsidy?
+  Expected: ₹125 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[72] ❌ FAIL
+  Q: Textile Policy me 10 crore investment me subsidy?
+  Expected: ₹250 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[73] ❌ FAIL
+  Q: Textile Policy Poorvanchal me 2 crore par subsidy?
+  Expected: ₹70 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[74] ❌ FAIL
+  Q: Textile Policy me 8 crore investment me kitni subsidy?
+  Expected: ₹200 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[75] ❌ FAIL
+  Q: Technology Upgradation me 5 lakh machine par subsidy?
+  Expected: ₹2.5 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[76] ❌ FAIL
+  Q: Technology Upgradation me 10 lakh machine par subsidy?
+  Expected: ₹5 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[77] ❌ FAIL
+  Q: Technology Upgradation me 20 lakh generator par subsidy?
+  Expected: ₹4 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[78] ❌ FAIL
+  Q: Saur Urja me 2 lakh project par SC category me subsidy?
+  Expected: ₹1.5 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[79] ❌ FAIL
+  Q: Saur Urja me 3 lakh project par general category me subsidy?
+  Expected: ₹1.5 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[80] ❌ FAIL
+  Q: Saur Urja me 1 lakh project par SC category me subsidy?
+  Expected: ₹0.75 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[81] ❌ FAIL
+  Q: MDA international fair me 4 lakh stall par subsidy?
+  Expected: स्टॉल ₹3 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[82] ❌ FAIL
+  Q: MDA domestic fair me 1 lakh stall par subsidy?
+  Expected: स्टॉल ₹0.75 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[83] ❌ FAIL
+  Q: MDA international fair me 2 lakh airfare par subsidy?
+  Expected: हवाई ₹1.25 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[84] ❌ FAIL
+  Q: Gateway Port me 20ft container transport 1 lakh par incentive?
+  Expected: Final ₹0.2 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+[85] ❌ FAIL
+  Q: Air Freight me 100kg cargo freight 50000 par subsidy?
+  Expected: Final ₹0.15 लाख
+  Actual: I didn't understand your question. Could you please ask it in a different way?
+  Mode: fallback
+----------------------------------------
+[86] ❌ FAIL
+  Q: Export Performance me 10 lakh incremental turnover par incentive?
+  Expected: ₹0.1 लाख
+  Actual: I couldn't find a calculable scheme for this query.
+  Mode: info_get
+----------------------------------------
+
+================================================================================
+📊 SUMMARY: Passed: 0, Failed: 86, Total: 86, Pass Rate: 0.00%
+================================================================================

@@ -1,0 +1,190 @@
+{
+  "passed": 34,
+  "total": 35,
+  "failed": 1,
+  "passRate": 97.14,
+  "checks": [
+    {
+      "name": "server security module imports crypto",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rate limiter active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rate limit configurable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "request body limit configurable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "trust proxy configurable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "HSTS configurable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Permissions-Policy configurable",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "admin authentication timing-safe and header-only",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "admin query/body secrets removed from server",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "admin query/body secrets removed from current UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "AI OFF understanding gate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "AI presentation gate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "AI provider gate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "context guard before dispatch",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "output-formula-only enum cannot become implicit input",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "calculation requires declared inputs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "formula enum inference supported",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "frontend Markdown fallback renderer present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Markdown response builder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Hindi mojibake removed from parser",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Hindi mojibake removed from follow-up",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "schemes schema valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "services schema valid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "synonyms valid JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "faqs valid JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scheme IDs unique",
+      "ok": true,
+      "detail": "41 ids"
+    },
+    {
+      "name": "eligibility intent guard protects generic loan wording",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PMEGP no unsafe default inputs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "PMEGP rule matrix present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "MUDRA Tarun Plus qualification recorded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "legacy files handled by clean-release packaging",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mandatory regression: tools/test_exact_process_coverage.js",
+      "ok": true,
+      "detail": "tools/test_exact_process_coverage.js exit=0"
+    },
+    {
+      "name": "mandatory regression: tools/test_district_directory_resolution.js",
+      "ok": true,
+      "detail": "tools/test_district_directory_resolution.js exit=0"
+    },
+    {
+      "name": "mandatory regression: tools/f6_upload_security_test.js",
+      "ok": true,
+      "detail": "tools/f6_upload_security_test.js exit=0"
+    },
+    {
+      "name": "mandatory regression: npm test -- --runInBand",
+      "ok": false,
+      "detail": "Jest CLI not found at /mnt/data/merge_work/AI_Test/node_modules/jest/bin/jest.js"
+    }
+  ],
+  "failures": [
+    {
+      "name": "mandatory regression: npm test -- --runInBand",
+      "detail": "Jest CLI not found at /mnt/data/merge_work/AI_Test/node_modules/jest/bin/jest.js"
+    }
+  ],
+  "note": "Release invariants only; full npm/Jest/live HTTP/AI-provider execution must still be run in the deployment environment."
+}

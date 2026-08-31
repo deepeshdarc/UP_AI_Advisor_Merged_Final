@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="admin-auth.js"></script>
+    <link rel="stylesheet" href="admin-modern.css" />
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scheme Editor</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1400px; margin: 0 auto; padding: 20px; background-color: #f4f7f9; }
+        h1, h2 { color: #2c3e50; border-bottom: 2px solid #e74c3c; padding-bottom: 10px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; background: #fff; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        th, td { text-align: left; padding: 12px 15px; border-bottom: 1px solid #ddd; }
+        th { background-color: #34495e; color: white; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        tr:hover { background-color: #ecf0f1; }
+        .auth-container, .modal-content { text-align: center; margin: 50px auto; padding: 30px; background: #fff; border-radius: 8px; max-width: 400px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        input, textarea { padding: 10px; width: 95%; border: 1px solid #ccc; border-radius: 4px; margin-bottom: 15px; font-size: 16px; }
+        textarea { height: 100px; resize: vertical; }
+        button { padding: 10px 20px; background-color: #3498db; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; transition: background-color 0.3s; }
+        button:hover { background-color: #2980b9; }
+        .btn-delete { background-color: #e74c3c; }
+        .btn-delete:hover { background-color: #c0392b; }
+        .btn-edit { background-color: #f39c12; }
+        .btn-edit:hover { background-color: #e67e22; }
+        #dashboard { display: none; }
+        .modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.5); }
+        .modal-content { max-width: 700px; margin: 5% auto; }
+        .close-btn { color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <div id="authContainer" class="auth-container">
+        <h1>Admin Editor</h1>
+        <input type="password" id="adminKey" placeholder="Enter Admin Key">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <div id="dashboard">
+        <h1>📝 Scheme & Service Editor</h1>
+        <button onclick="openAddModal()">+ Add New Scheme/Service</button>
+
+        <table id="schemesTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Type</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle">Edit Scheme</h2>
+            <form id="editForm">
+                <input type="hidden" id="editId">
+                <label for="editName">Name:</label>
+                <input type="text" id="editName">
+                <label for="editDescription">Description:</label>
+                <textarea id="editDescription"></textarea>
+                <label for="editBenefits">Benefits (one per line):</label>
+                <textarea id="editBenefits"></textarea>
+                <button type="submit">Save Changes</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add Modal -->
+    <div id="addModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2>Add New Scheme/Service</h2>
+            <form id="addForm">
+                <label for="addId">ID (e.g., CREDIT-006):</label>
+                <input type="text" id="addId" required>
+                <label for="addName">Name:</label>
+                <input type="text" id="addName" required>
+                <label for="addType">Type:</label>
+                <select id="addType" style="width: 98%; padding: 10px; margin-bottom: 15px;">
+                    <option value="Scheme">Scheme</option>
+                    <option value="Service">Service</option>
+                </select>
+                <button type="submit">Save New Item</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        let ADMIN_KEY = '';
+
+        async function login() {
+            ADMIN_KEY = document.getElementById('adminKey').value;
+            if (!ADMIN_KEY) {
+                alert('Please enter the admin key.');
+                return;
+            }
+            await fetchSchemes();
+        }
+
+        async function fetchSchemes() {
+            try {
+                const response = await fetch('/api/admin/schemes/list', {
+                    headers: { 'x-admin-key': ADMIN_KEY }
+                });
+
+                if (!response.ok) {
+                    if (response.status === 401) alert('Unauthorized. Invalid admin key.');
+                    else alert('Failed to fetch schemes.');
+                    return;
+                }
+
+                const data = await response.json();
+                if (data.success) {
+                    document.getElementById('authContainer').style.display = 'none';
+                    document.getElementById('dashboard').style.display = 'block';
+                    populateTable(data.schemes);
+                } else {
+                    alert('Error: ' + data.error);
+                }
+            } catch (error) {
+                console.error('Error fetching schemes:', error);
+                alert('An error occurred.');
+            }
+        }
+
+        function populateTable(schemes) {
+            const tableBody = document.querySelector('#schemesTable tbody');
+            tableBody.innerHTML = '';
+            schemes.forEach(scheme => {
+                const row = `
+                    <tr>
+                        <td>${scheme.id}</td>
+                        <td>${scheme.name}</td>
+                        <td>${scheme.record_type}</td>
+                        <td>
+                            <button class="btn-edit" onclick="openEditModal('${scheme.id}')">Edit</button>
+                            <button class="btn-delete" onclick="deleteScheme('${scheme.id}', '${scheme.name}')">Delete</button>
+                        </td>
+                    </tr>`;
+                tableBody.innerHTML += row;
+            });
+        }
+
+        async function openEditModal(id) {
+            try {
+                const response = await fetch(`/api/admin/scheme/${id}/full`, {
+                    headers: { 'x-admin-key': ADMIN_KEY }
+                });
+                const data = await response.json();
+                if (!data.success) {
+                    alert('Error fetching scheme details: ' + data.error);
+                    return;
+                }
+                const item = data.item;
+                document.getElementById('editId').value = item.id;
+                document.getElementById('modalTitle').innerText = `Edit: ${item.name}`;
+                document.getElementById('editName').value = item.name || '';
+                document.getElementById('editDescription').value = item.description || '';
+                document.getElementById('editBenefits').value = Array.isArray(item.benefits) ? item.benefits.join('\n') : (item.benefits || '');
+                document.getElementById('editModal').style.display = 'block';
+            } catch (error) {
+                alert('Failed to load scheme details.');
+            }
+        }
+
+        function closeModal() {
+            document.getElementById('editModal').style.display = 'none';
+        }
+
+        function openAddModal() {
+            document.getElementById('addForm').reset();
+            document.getElementById('addModal').style.display = 'block';
+        }
+
+        document.getElementById('addForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const newItem = {
+                id: document.getElementById('addId').value,
+                name: document.getElementById('addName').value,
+                record_type: document.getElementById('addType').value,
+                description: "Default description.",
+                benefits: ["Default benefit."]
+            };
+
+            if (!newItem.id || !newItem.name) {
+                alert('ID and Name are required.');
+                return;
+            }
+
+            try {
+                const response = await fetch('/api/admin/schemes', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'x-admin-key': ADMIN_KEY
+                    },
+                    body: JSON.stringify({ schemeData: newItem })
+                });
+
+                const result = await response.json();
+                if (result.success) {
+                    alert('New item added successfully!');
+                    closeModal();
+                    fetchSchemes();
+                } else {
+                    alert('Error adding item: ' + result.error);
+                }
+            } catch (error) {
+                alert('An error occurred while saving the new item.');
+            }
+        });
+
+        document.getElementById('editForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const id = document.getElementById('editId').value;
+            const updatedData = {
+                name: document.getElementById('editName').value,
+                description: document.getElementById('editDescription').value,
+                benefits: document.getElementById('editBenefits').value.split('\n').filter(line => line.trim() !== '')
+            };
+
+            try {
+                const response = await fetch(`/api/admin/schemes/${id}`, {
+                    method: 'PUT',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'x-admin-key': ADMIN_KEY
+                    },
+                    body: JSON.stringify({ schemeData: updatedData })
+                });
+
+                const result = await response.json();
+                if (result.success) {
+                    alert('Scheme updated successfully!');
+                    closeModal();
+                    fetchSchemes();
+                } else {
+                    alert('Error updating scheme: ' + result.error);
+                }
+            } catch (error) {
+                alert('An error occurred while saving.');
+            }
+        });
+
+        async function deleteScheme(id, name) {
+            if (!confirm(`Are you sure you want to delete "${name}" (ID: ${id})? This action cannot be undone.`)) {
+                return;
+            }
+
+            try {
+                const response = await fetch(`/api/admin/schemes/${id}`, {
+                    method: 'DELETE',
+                    headers: { 'x-admin-key': ADMIN_KEY }
+                });
+
+                const result = await response.json();
+                if (result.success) {
+                    alert('Scheme deleted successfully!');
+                    fetchSchemes();
+                } else {
+                    alert('Error deleting scheme: ' + result.error);
+                }
+            } catch (error) {
+                alert('An error occurred during deletion.');
+            }
+        }
+
+        window.onclick = function(event) {
+            if (event.target == document.getElementById('editModal') || event.target == document.getElementById('addModal')) {
+                closeModal();
+            }
+        }
+    </script>
+
+<script src="admin-easy-editor.js"></script>
+</body>
+</html>

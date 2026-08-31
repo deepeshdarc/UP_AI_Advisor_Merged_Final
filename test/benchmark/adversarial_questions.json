@@ -1,0 +1,6428 @@
+[
+  {
+    "id": "A0001",
+    "category": "core",
+    "question": "PMEGP",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "scheme_detail_full",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0002",
+    "category": "core",
+    "question": "PMEGP kya hai",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "scheme_detail_full",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0003",
+    "category": "core",
+    "question": "pmegp yojana batao",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "scheme_detail_full",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0004",
+    "category": "core",
+    "question": "PMEGP loan",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "scheme_detail_full",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0005",
+    "category": "core",
+    "question": "mudra",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "CREDIT-005",
+    "expectedMode": "scheme_detail_full",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0006",
+    "category": "core",
+    "question": "mudra loan kya hota hai",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "",
+    "expectedMode": "info_get",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0007",
+    "category": "core",
+    "question": "MYSY",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "scheme_detail_full",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0008",
+    "category": "core",
+    "question": "CM YUVA",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "scheme_detail_full",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0009",
+    "category": "core",
+    "question": "ODOP Margin Money",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "scheme_detail_full",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0010",
+    "category": "core",
+    "question": "ODOP margin money scheme kya hai",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "scheme_detail_full",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0011",
+    "category": "core",
+    "question": "ODOP CFC",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "INFRA-003",
+    "expectedMode": "scheme_detail_full",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0012",
+    "category": "core",
+    "question": "MSE-CDP",
+    "expectedIntent": "INFO_GET",
+    "expectedSchemeId": "INFRA-004",
+    "expectedMode": "scheme_detail_full",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0013",
+    "category": "core",
+    "question": "Udyam Registration online",
+    "expectedIntent": "ASK_PROCESS",
+    "expectedSchemeId": "FORM-002",
+    "expectedMode": "process",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0014",
+    "category": "core",
+    "question": "handloom scheme",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0015",
+    "category": "core",
+    "question": "powerloom subsidy",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0016",
+    "category": "hinglish",
+    "question": "pmegp me kitna loan milta he",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0017",
+    "category": "hinglish",
+    "question": "pmegp mein subsidy kitni milegi",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0018",
+    "category": "hinglish",
+    "question": "pmegp ka fayda kya he",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0019",
+    "category": "hinglish",
+    "question": "mudra me kitna loan milta he",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0020",
+    "category": "hinglish",
+    "question": "mudra bina guarantee ka loan he kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0021",
+    "category": "hinglish",
+    "question": "mudra kaise apply kare",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0022",
+    "category": "hinglish",
+    "question": "mysy me loan kitna",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0023",
+    "category": "hinglish",
+    "question": "cm yuva me paisa kitna milta",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0024",
+    "category": "hinglish",
+    "question": "cm-yuva ka maximum loan kya he",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0025",
+    "category": "hinglish",
+    "question": "odop margin money me kitni subsidy",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0026",
+    "category": "hinglish",
+    "question": "odop me margin money kaise milega",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0027",
+    "category": "hinglish",
+    "question": "odop cfc ka paisa kaise milta",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0028",
+    "category": "hinglish",
+    "question": "mse cdp me government kitna deti he",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0029",
+    "category": "hinglish",
+    "question": "udyam online kaise kare",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0030",
+    "category": "hinglish",
+    "question": "udyam ka official portal kya he",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0031",
+    "category": "hinglish",
+    "question": "handloom pe kitni subsidy",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0032",
+    "category": "hinglish",
+    "question": "powerloom pe kitni subsidy",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0033",
+    "category": "hinglish",
+    "question": "powerloom ki bijli me chhoot hai kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0034",
+    "category": "hinglish",
+    "question": "solar powerloom subsidy kitni hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0035",
+    "category": "hinglish",
+    "question": "skill certificate cm yuva ka kaha se milega",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0036",
+    "category": "typo_noisy",
+    "question": "pmegp subcidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0037",
+    "category": "typo_noisy",
+    "question": "pmeegp kya he",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0038",
+    "category": "typo_noisy",
+    "question": "pmegp loan kase milega",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0039",
+    "category": "typo_noisy",
+    "question": "pmg ep me kitna",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0040",
+    "category": "typo_noisy",
+    "question": "mudra lon kitna",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0041",
+    "category": "typo_noisy",
+    "question": "mudrra loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0042",
+    "category": "typo_noisy",
+    "question": "muda yojna",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0043",
+    "category": "typo_noisy",
+    "question": "mudyra me loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0044",
+    "category": "typo_noisy",
+    "question": "mysy yojna",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0045",
+    "category": "typo_noisy",
+    "question": "mysy loaaan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0046",
+    "category": "typo_noisy",
+    "question": "cm yuvaa",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0047",
+    "category": "typo_noisy",
+    "question": "cm yua me kitna",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0048",
+    "category": "typo_noisy",
+    "question": "odop margn money",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0049",
+    "category": "typo_noisy",
+    "question": "odop margin moni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0050",
+    "category": "typo_noisy",
+    "question": "odop marjin money",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0051",
+    "category": "typo_noisy",
+    "question": "odop cfc fundng",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0052",
+    "category": "typo_noisy",
+    "question": "mse cdp cfc",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0053",
+    "category": "typo_noisy",
+    "question": "udyum registration",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0054",
+    "category": "typo_noisy",
+    "question": "udyam registation online",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0055",
+    "category": "typo_noisy",
+    "question": "handlom subsidy",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0056",
+    "category": "typo_noisy",
+    "question": "powerlom subsidy",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0057",
+    "category": "typo_noisy",
+    "question": "mujhe 20 lakh chaiye pmegp",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0058",
+    "category": "typo_noisy",
+    "question": "20 lakh pmegp",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0059",
+    "category": "typo_noisy",
+    "question": "20 lakh loan pmegp subsidy",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0060",
+    "category": "typo_noisy",
+    "question": "subsidy pmegp 20",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0061",
+    "category": "typo_noisy",
+    "question": "loan mudra 20 lakh",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0062",
+    "category": "typo_noisy",
+    "question": "odop 40 lakh calc",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0063",
+    "category": "typo_noisy",
+    "question": "mysy 10 lakh manufacturing loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0064",
+    "category": "typo_noisy",
+    "question": "cm yuva 15 lakh",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0065",
+    "category": "fragment",
+    "question": "subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0066",
+    "category": "fragment",
+    "question": "loan kitna",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0067",
+    "category": "fragment",
+    "question": "documents?",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0068",
+    "category": "fragment",
+    "question": "portal?",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0069",
+    "category": "fragment",
+    "question": "eligibility?",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0070",
+    "category": "fragment",
+    "question": "process?",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0071",
+    "category": "fragment",
+    "question": "interest?",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0072",
+    "category": "fragment",
+    "question": "isme kitna",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0073",
+    "category": "fragment",
+    "question": "iske documents",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0074",
+    "category": "fragment",
+    "question": "iska portal",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0075",
+    "category": "fragment",
+    "question": "isme subsidy",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0076",
+    "category": "fragment",
+    "question": "iske liye eligible?",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0077",
+    "category": "fragment",
+    "question": "paisa kitna",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0078",
+    "category": "fragment",
+    "question": "20 lakh par?",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0079",
+    "category": "fragment",
+    "question": "40 lakh calc",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0080",
+    "category": "fragment",
+    "question": "50 lakh subsidy",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0081",
+    "category": "fragment",
+    "question": "rural special",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0082",
+    "category": "fragment",
+    "question": "urban general",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0083",
+    "category": "fragment",
+    "question": "SC category?",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0084",
+    "category": "fragment",
+    "question": "women ke liye?",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0085",
+    "category": "fragment",
+    "question": "OBC ka kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0086",
+    "category": "fragment",
+    "question": "age limit?",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0087",
+    "category": "fragment",
+    "question": "18 saal",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0088",
+    "category": "fragment",
+    "question": "55 years pmegp",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0089",
+    "category": "fragment",
+    "question": "GST nahi",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0090",
+    "category": "fragment",
+    "question": "udyam nahi",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0091",
+    "category": "fragment",
+    "question": "bank loan kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0092",
+    "category": "fragment",
+    "question": "kaun dega loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0093",
+    "category": "fragment",
+    "question": "kaha apply",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0094",
+    "category": "fragment",
+    "question": "DIC kaha hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0095",
+    "category": "fragment",
+    "question": "margin money meaning",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0096",
+    "category": "fragment",
+    "question": "CFC full form",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0097",
+    "category": "fragment",
+    "question": "SPV kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0098",
+    "category": "fragment",
+    "question": "ZED kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0099",
+    "category": "fragment",
+    "question": "TReDS kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0100",
+    "category": "fragment",
+    "question": "Udyam Assist kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0101",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 1 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0102",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 1 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0103",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 1 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0104",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 1 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0105",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 2.5 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0106",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 2.5 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0107",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 2.5 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0108",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 2.5 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0109",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 5 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0110",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 5 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0111",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 5 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0112",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 5 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0113",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 8 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0114",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 8 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0115",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 8 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0116",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 8 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0117",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 10 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0118",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 10 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0119",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 10 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0120",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 10 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0121",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 12 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0122",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 12 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0123",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 12 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0124",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 12 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0125",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 15 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0126",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 15 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0127",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 15 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0128",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 15 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0129",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 18 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0130",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 18 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0131",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 18 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0132",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 18 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0133",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 20 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0134",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 20 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0135",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 20 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0136",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 20 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0137",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 22 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0138",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 22 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0139",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 22 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0140",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 22 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0141",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 25 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0142",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 25 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0143",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 25 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0144",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 25 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0145",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 28 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0146",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 28 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0147",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 28 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0148",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 28 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0149",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 30 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0150",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 30 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0151",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 30 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0152",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 30 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0153",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 32 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0154",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 32 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0155",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 32 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0156",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 32 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0157",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 35 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0158",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 35 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0159",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 35 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0160",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 35 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0161",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 38 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0162",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 38 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0163",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 38 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0164",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 38 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0165",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 40 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0166",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 40 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0167",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 40 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0168",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 40 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0169",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 42 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0170",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 42 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0171",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 42 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0172",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 42 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0173",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 45 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0174",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 45 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0175",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 45 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0176",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 45 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0177",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 48 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0178",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 48 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0179",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 48 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0180",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 48 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0181",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP me 50 lakh project par subsidy kitni milegi",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0182",
+    "category": "calc_pmegp_general",
+    "question": "PMEGP 50 lakh project subsidy",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0183",
+    "category": "calc_pmegp_special",
+    "question": "PMEGP me 50 lakh urban special project subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0184",
+    "category": "calc_pmegp_rural",
+    "question": "PMEGP me rural area 50 lakh special category kitna milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0185",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 2 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0186",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 2 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0187",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 5 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0188",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 5 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0189",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 6 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0190",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 6 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0191",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 7 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0192",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 7 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0193",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 8 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0194",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 8 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0195",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 9 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0196",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 9 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0197",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 9.5 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0198",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 9.5 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0199",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 10 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0200",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 10 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0201",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 12 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0202",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 12 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0203",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 13 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0204",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 13 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0205",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 14 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0206",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 14 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0207",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 15 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0208",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 15 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0209",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 16 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0210",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 16 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0211",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 18 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0212",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 18 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0213",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 19 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0214",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 19 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0215",
+    "category": "calc_cmyuva",
+    "question": "CM-YUVA me 20 lakh project me kitna loan milega",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0216",
+    "category": "calc_cmyuva",
+    "question": "CM YUVA 20 lakh margin money",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0217",
+    "category": "calc_cmyuva_phase",
+    "question": "CM-YUVA Phase 1 me 5 lakh par interest exemption kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0218",
+    "category": "calc_cmyuva_phase",
+    "question": "CM-YUVA Phase 1 me 10 lakh par interest exemption kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0219",
+    "category": "calc_cmyuva_phase",
+    "question": "CM-YUVA Phase 1 me 15 lakh par interest exemption kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0220",
+    "category": "calc_cmyuva_phase",
+    "question": "CM-YUVA Phase 1 me 20 lakh par interest exemption kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0221",
+    "category": "calc_cmyuva_phase",
+    "question": "CM-YUVA Phase 2 me 5 lakh par interest exemption kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0222",
+    "category": "calc_cmyuva_phase",
+    "question": "CM-YUVA Phase 2 me 10 lakh par interest exemption kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0223",
+    "category": "calc_cmyuva_phase",
+    "question": "CM-YUVA Phase 2 me 15 lakh par interest exemption kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0224",
+    "category": "calc_cmyuva_phase",
+    "question": "CM-YUVA Phase 2 me 20 lakh par interest exemption kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-001",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0225",
+    "category": "calc_mysy",
+    "question": "MYSY me 5 lakh manufacturing project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0226",
+    "category": "calc_mysy",
+    "question": "MYSY me 5 lakh service project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0227",
+    "category": "calc_mysy",
+    "question": "MYSY 5 lakh margin money kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0228",
+    "category": "calc_mysy",
+    "question": "MYSY me 8 lakh manufacturing project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0229",
+    "category": "calc_mysy",
+    "question": "MYSY me 8 lakh service project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0230",
+    "category": "calc_mysy",
+    "question": "MYSY 8 lakh margin money kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0231",
+    "category": "calc_mysy",
+    "question": "MYSY me 10 lakh manufacturing project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0232",
+    "category": "calc_mysy",
+    "question": "MYSY me 10 lakh service project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0233",
+    "category": "calc_mysy",
+    "question": "MYSY 10 lakh margin money kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0234",
+    "category": "calc_mysy",
+    "question": "MYSY me 12 lakh manufacturing project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0235",
+    "category": "calc_mysy",
+    "question": "MYSY me 12 lakh service project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0236",
+    "category": "calc_mysy",
+    "question": "MYSY 12 lakh margin money kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0237",
+    "category": "calc_mysy",
+    "question": "MYSY me 15 lakh manufacturing project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0238",
+    "category": "calc_mysy",
+    "question": "MYSY me 15 lakh service project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0239",
+    "category": "calc_mysy",
+    "question": "MYSY 15 lakh margin money kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0240",
+    "category": "calc_mysy",
+    "question": "MYSY me 20 lakh manufacturing project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0241",
+    "category": "calc_mysy",
+    "question": "MYSY me 20 lakh service project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0242",
+    "category": "calc_mysy",
+    "question": "MYSY 20 lakh margin money kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0243",
+    "category": "calc_mysy",
+    "question": "MYSY me 25 lakh manufacturing project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0244",
+    "category": "calc_mysy",
+    "question": "MYSY me 25 lakh service project me kitna loan",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0245",
+    "category": "calc_mysy",
+    "question": "MYSY 25 lakh margin money kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-002",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0246",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 1 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0247",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 1 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0248",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 2 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0249",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 2 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0250",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 5 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0251",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 5 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0252",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 10 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0253",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 10 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0254",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 20 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0255",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 20 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0256",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 25 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0257",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 25 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0258",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 26 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0259",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 26 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0260",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 30 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0261",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 30 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0262",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 35 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0263",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 35 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0264",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 40 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0265",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 40 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0266",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 49 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0267",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 49 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0268",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 50 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0269",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 50 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0270",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 51 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0271",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 51 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0272",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 60 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0273",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 60 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0274",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 75 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0275",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 75 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0276",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 95 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0277",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 95 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0278",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 100 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0279",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 100 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0280",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 110 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0281",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 110 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0282",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 120 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0283",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 120 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0284",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 145 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0285",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 145 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0286",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 150 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0287",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 150 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0288",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 151 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0289",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 151 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0290",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 180 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0291",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 180 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0292",
+    "category": "calc_odop_margin",
+    "question": "ODOP Margin Money me 200 lakh project par subsidy kitni",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0293",
+    "category": "calc_odop_margin",
+    "question": "ODOP margin money 200 lakh calculation batao",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "CREDIT-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0294",
+    "category": "calc_infra",
+    "question": "ODOP CFC funding for 15 crore special project",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "INFRA-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0295",
+    "category": "calc_infra",
+    "question": "ODOP CFC 15 crore special",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "INFRA-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0296",
+    "category": "calc_infra",
+    "question": "ODOP CFC me 10 crore project ka state share",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "INFRA-003",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0297",
+    "category": "calc_infra",
+    "question": "MSE-CDP CFC me 10 crore project me SC ST category ka kitna share",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "INFRA-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0298",
+    "category": "calc_infra",
+    "question": "MSE CDP 5 crore project share",
+    "expectedIntent": "CALCULATE",
+    "expectedSchemeId": "INFRA-004",
+    "expectedMode": "calculation",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0299",
+    "category": "calc_infra",
+    "question": "MSE-CDP 10 crore special category",
+    "expectedIntent": "UNKNOWN",
+    "expectedSchemeId": "",
+    "expectedMode": "data_unavailable",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0300",
+    "category": "calc_weaver",
+    "question": "Handloom scheme mein 0.8 lakh ke handloom par kitni subsidy milegi",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0301",
+    "category": "calc_weaver",
+    "question": "Powerloom scheme mein 0.8 lakh ke powerloom par kitni subsidy hai",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0302",
+    "category": "calc_weaver",
+    "question": "Automatic powerloom 0.8 lakh subsidy",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0303",
+    "category": "calc_weaver",
+    "question": "Handloom scheme mein 1 lakh ke handloom par kitni subsidy milegi",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0304",
+    "category": "calc_weaver",
+    "question": "Powerloom scheme mein 1 lakh ke powerloom par kitni subsidy hai",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0305",
+    "category": "calc_weaver",
+    "question": "Automatic powerloom 1 lakh subsidy",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0306",
+    "category": "calc_weaver",
+    "question": "Handloom scheme mein 1.5 lakh ke handloom par kitni subsidy milegi",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0307",
+    "category": "calc_weaver",
+    "question": "Powerloom scheme mein 1.5 lakh ke powerloom par kitni subsidy hai",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0308",
+    "category": "calc_weaver",
+    "question": "Automatic powerloom 1.5 lakh subsidy",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0309",
+    "category": "calc_weaver",
+    "question": "Handloom scheme mein 2 lakh ke handloom par kitni subsidy milegi",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0310",
+    "category": "calc_weaver",
+    "question": "Powerloom scheme mein 2 lakh ke powerloom par kitni subsidy hai",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0311",
+    "category": "calc_weaver",
+    "question": "Automatic powerloom 2 lakh subsidy",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0312",
+    "category": "calc_weaver",
+    "question": "Handloom scheme mein 4.5 lakh ke handloom par kitni subsidy milegi",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0313",
+    "category": "calc_weaver",
+    "question": "Powerloom scheme mein 4.5 lakh ke powerloom par kitni subsidy hai",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0314",
+    "category": "calc_weaver",
+    "question": "Automatic powerloom 4.5 lakh subsidy",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0315",
+    "category": "calc_weaver",
+    "question": "Handloom scheme mein 5 lakh ke handloom par kitni subsidy milegi",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0316",
+    "category": "calc_weaver",
+    "question": "Powerloom scheme mein 5 lakh ke powerloom par kitni subsidy hai",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0317",
+    "category": "calc_weaver",
+    "question": "Automatic powerloom 5 lakh subsidy",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0318",
+    "category": "calc_weaver",
+    "question": "Handloom scheme mein 8 lakh ke handloom par kitni subsidy milegi",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0319",
+    "category": "calc_weaver",
+    "question": "Powerloom scheme mein 8 lakh ke powerloom par kitni subsidy hai",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0320",
+    "category": "calc_weaver",
+    "question": "Automatic powerloom 8 lakh subsidy",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0321",
+    "category": "calc_weaver",
+    "question": "Handloom scheme mein 10 lakh ke handloom par kitni subsidy milegi",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0322",
+    "category": "calc_weaver",
+    "question": "Powerloom scheme mein 10 lakh ke powerloom par kitni subsidy hai",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0323",
+    "category": "calc_weaver",
+    "question": "Automatic powerloom 10 lakh subsidy",
+    "expectedIntent": "AMBIGUOUS_SCHEME_MATCH",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0324",
+    "category": "eligibility",
+    "question": "PMEGP ke liye kaun eligible hai",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_info",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0325",
+    "category": "eligibility",
+    "question": "PMEGP mein kitni umr chahiye",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_info",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0326",
+    "category": "eligibility",
+    "question": "kya 18 saal ka vyakti PMEGP le sakta hai",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_check",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0327",
+    "category": "eligibility",
+    "question": "kya 55 saal ka vyakti PMEGP le sakta hai",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_check",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0328",
+    "category": "eligibility",
+    "question": "MUDRA loan kaun le sakta hai",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_info",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0329",
+    "category": "eligibility",
+    "question": "CM-YUVA ke liye age limit kya hai",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_info",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0330",
+    "category": "eligibility",
+    "question": "CM-YUVA me 45 saal eligible hai",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_check",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0331",
+    "category": "eligibility",
+    "question": "MYSY eligibility kya hai",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_info",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0332",
+    "category": "eligibility",
+    "question": "ODOP Margin Money ke liye age kitni hai",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_info",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0333",
+    "category": "eligibility",
+    "question": "ODOP Margin Money ke liye skill certificate chahiye",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_info",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0334",
+    "category": "eligibility",
+    "question": "kya OBC ko special benefit milega",
+    "expectedIntent": "LOW_CONFIDENCE_CATEGORY_QUERY",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0335",
+    "category": "eligibility",
+    "question": "women entrepreneur ko kya extra milega",
+    "expectedIntent": "LOW_CONFIDENCE_CATEGORY_QUERY",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0336",
+    "category": "eligibility",
+    "question": "SC ko extra subsidy milegi kya",
+    "expectedIntent": "LOW_CONFIDENCE_CATEGORY_QUERY",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0337",
+    "category": "eligibility",
+    "question": "GST nahi hai to PMEGP?",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_info",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0338",
+    "category": "eligibility",
+    "question": "Udyam nahi hai to PMEGP?",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_info",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0339",
+    "category": "eligibility",
+    "question": "bank default hai to loan?",
+    "expectedIntent": "LOW_CONFIDENCE_CATEGORY_QUERY",
+    "expectedSchemeId": "",
+    "expectedMode": "clarification_needed",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0340",
+    "category": "eligibility",
+    "question": "without degree PMEGP",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_info",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0341",
+    "category": "eligibility",
+    "question": "12th pass CM-YUVA eligible?",
+    "expectedIntent": "CHECK_ELIGIBILITY",
+    "expectedSchemeId": "",
+    "expectedMode": "eligibility_info",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0342",
+    "category": "process_docs_portal",
+    "question": "PMEGP loan kaise lein",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0343",
+    "category": "process_docs_portal",
+    "question": "PMEGP official portal kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0344",
+    "category": "process_docs_portal",
+    "question": "PMEGP ke documents kya chahiye",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0345",
+    "category": "process_docs_portal",
+    "question": "PMEGP me apply kaha karna hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0346",
+    "category": "process_docs_portal",
+    "question": "MUDRA ka official portal",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0347",
+    "category": "process_docs_portal",
+    "question": "MUDRA apply kaise karein",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0348",
+    "category": "process_docs_portal",
+    "question": "MUDRA ke documents",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0349",
+    "category": "process_docs_portal",
+    "question": "CM-YUVA ka process kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0350",
+    "category": "process_docs_portal",
+    "question": "CM-YUVA portal",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0351",
+    "category": "process_docs_portal",
+    "question": "MYSY kaise apply karein",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0352",
+    "category": "process_docs_portal",
+    "question": "MYSY documents kya hain",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0353",
+    "category": "process_docs_portal",
+    "question": "ODOP Margin Money apply kaise karein",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0354",
+    "category": "process_docs_portal",
+    "question": "ODOP Margin Money official portal",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0355",
+    "category": "process_docs_portal",
+    "question": "ODOP CFC application process",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0356",
+    "category": "process_docs_portal",
+    "question": "MSE-CDP ka process",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0357",
+    "category": "process_docs_portal",
+    "question": "Udyam Registration online",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0358",
+    "category": "process_docs_portal",
+    "question": "Udyam registration ka portal",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0359",
+    "category": "process_docs_portal",
+    "question": "Udyam ke documents kya chahiye",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0360",
+    "category": "process_docs_portal",
+    "question": "Powerloom scheme ka portal",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0361",
+    "category": "process_docs_portal",
+    "question": "Handloom scheme apply kaise karein",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0362",
+    "category": "comparison",
+    "question": "PMEGP aur MUDRA mein kya antar hai",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0363",
+    "category": "comparison",
+    "question": "PMEGP vs MUDRA",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0364",
+    "category": "comparison",
+    "question": "PMEGP versus MYSY",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0365",
+    "category": "comparison",
+    "question": "MYSY vs CM-YUVA",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0366",
+    "category": "comparison",
+    "question": "CM-YUVA aur PMEGP comparison",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0367",
+    "category": "comparison",
+    "question": "ODOP aur PMEGP difference",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0368",
+    "category": "comparison",
+    "question": "ODOP Margin Money vs PMEGP",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0369",
+    "category": "comparison",
+    "question": "CM-YUVA vs MYSY kaun better",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0370",
+    "category": "comparison",
+    "question": "Handloom vs Powerloom",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0371",
+    "category": "comparison",
+    "question": "ODOP CFC vs MSE-CDP",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0372",
+    "category": "comparison",
+    "question": "MUDRA ya PMEGP kaunsa better",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0373",
+    "category": "comparison",
+    "question": "PMEGP aur ODOP mein difference batao",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0374",
+    "category": "comparison",
+    "question": "difference between MYSY and PMEGP",
+    "expectedIntent": "COMPARE_SCHEMES",
+    "expectedSchemeId": "",
+    "expectedMode": "comparison",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0375",
+    "category": "concept",
+    "question": "ZED certification scheme kya hai",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0376",
+    "category": "concept",
+    "question": "What is ZED certification?",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0377",
+    "category": "concept",
+    "question": "TReDS kya hai",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0378",
+    "category": "concept",
+    "question": "TReDS ka benefit kya hai",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0379",
+    "category": "concept",
+    "question": "Margin money ka kya matlab hai",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0380",
+    "category": "concept",
+    "question": "SPV ka full form kya hai",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0381",
+    "category": "concept",
+    "question": "CFC ka full form kya hai",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0382",
+    "category": "concept",
+    "question": "Udyam Assist Platform kya hai",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0383",
+    "category": "concept",
+    "question": "Zero Defect Zero Effect kya hai",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0384",
+    "category": "concept",
+    "question": "working capital kya hota hai",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0385",
+    "category": "concept",
+    "question": "CFC kya hota hai",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0386",
+    "category": "concept",
+    "question": "margin money kya hota hai",
+    "expectedIntent": "DEFINE_CONCEPT",
+    "expectedSchemeId": "",
+    "expectedMode": "concept",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0387",
+    "category": "human_faq",
+    "question": "bhai pehle kya karu",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0388",
+    "category": "human_faq",
+    "question": "mere paas GST nahi hai ab kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0389",
+    "category": "human_faq",
+    "question": "mere paas Udyam bhi nahi hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0390",
+    "category": "human_faq",
+    "question": "agent lagana padega kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0391",
+    "category": "human_faq",
+    "question": "bank account nahi hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0392",
+    "category": "human_faq",
+    "question": "pehle PMEGP liya tha dobara milega",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0393",
+    "category": "human_faq",
+    "question": "ek se zyada scheme le sakte hain kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0394",
+    "category": "human_faq",
+    "question": "training me paisa milta hai kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0395",
+    "category": "human_faq",
+    "question": "training kaha hoti hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0396",
+    "category": "human_faq",
+    "question": "skill certificate kaha se milega",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0397",
+    "category": "human_faq",
+    "question": "mere liye kaunsi scheme sahi hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0398",
+    "category": "human_faq",
+    "question": "business chhota hai kaunsi scheme",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0399",
+    "category": "human_faq",
+    "question": "mere paas 20 lakh hai kya karu",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0400",
+    "category": "human_faq",
+    "question": "10 lakh ka business start karna hai best loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0401",
+    "category": "human_faq",
+    "question": "main weaver hoon kya milega",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0402",
+    "category": "human_faq",
+    "question": "main carpenter hoon kya milega",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0403",
+    "category": "human_faq",
+    "question": "main woman entrepreneur hoon kya benefit",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0404",
+    "category": "human_faq",
+    "question": "main SC hoon kya extra milega",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0405",
+    "category": "multi_intent",
+    "question": "PMEGP kya hai aur usme 20 lakh par subsidy kitni milegi aur documents kya hain",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0406",
+    "category": "multi_intent",
+    "question": "MUDRA kya hai aur 20 lakh ka loan milega kya aur interest kitna",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0407",
+    "category": "multi_intent",
+    "question": "ODOP margin money ka portal aur 40 lakh ki calculation dono batao",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0408",
+    "category": "multi_intent",
+    "question": "PMEGP ya MUDRA ya MYSY sab me se kaunsa loan lu",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0409",
+    "category": "multi_intent",
+    "question": "loan chahiye 20 lakh subsidy bhi chahiye kya scheme hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0410",
+    "category": "multi_intent",
+    "question": "pmegp documents portal eligibility subsidy all",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0411",
+    "category": "multi_intent",
+    "question": "mujhe bas paisa chahiye",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0412",
+    "category": "multi_intent",
+    "question": "business ke liye sarkari help",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0413",
+    "category": "multi_intent",
+    "question": "meri age 22 hai 15 lakh chahiye",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0414",
+    "category": "multi_intent",
+    "question": "varanasi me business loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0415",
+    "category": "multi_intent",
+    "question": "I need 20 lakh for manufacturing in UP",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0416",
+    "category": "multi_intent",
+    "question": "what can I get for my business",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0417",
+    "category": "session_chain",
+    "question": "PMEGP kya hai?",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_pmegp_01"
+  },
+  {
+    "id": "A0418",
+    "category": "session_chain",
+    "question": "iske liye kaun eligible hai?",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_pmegp_01"
+  },
+  {
+    "id": "A0419",
+    "category": "session_chain",
+    "question": "isme 20 lakh par subsidy kitni milegi?",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_pmegp_01"
+  },
+  {
+    "id": "A0420",
+    "category": "session_chain",
+    "question": "iska process kya hai?",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_pmegp_01"
+  },
+  {
+    "id": "A0421",
+    "category": "session_chain",
+    "question": "MUDRA",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_mudra_01"
+  },
+  {
+    "id": "A0422",
+    "category": "session_chain",
+    "question": "isme kitna loan milta hai?",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_mudra_01"
+  },
+  {
+    "id": "A0423",
+    "category": "session_chain",
+    "question": "iske documents kya hain?",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_mudra_01"
+  },
+  {
+    "id": "A0424",
+    "category": "session_chain",
+    "question": "iska official portal kya hai?",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_mudra_01"
+  },
+  {
+    "id": "A0425",
+    "category": "session_chain",
+    "question": "ODOP Margin Money",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_odop_01"
+  },
+  {
+    "id": "A0426",
+    "category": "session_chain",
+    "question": "isme 40 lakh par subsidy?",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_odop_01"
+  },
+  {
+    "id": "A0428",
+    "category": "session_chain",
+    "question": "iska portal kya hai?",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_odop_01"
+  },
+  {
+    "id": "A0429",
+    "category": "session_chain",
+    "question": "PMEGP",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_switch_01"
+  },
+  {
+    "id": "A0430",
+    "category": "session_chain",
+    "question": "isme subsidy kitni?",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_switch_01"
+  },
+  {
+    "id": "A0433",
+    "category": "session_chain",
+    "question": "Mera naam Deepesh hai",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_profile_01"
+  },
+  {
+    "id": "A0434",
+    "category": "session_chain",
+    "question": "Main Varanasi se hu",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_profile_01"
+  },
+  {
+    "id": "A0436",
+    "category": "session_chain",
+    "question": "mere profile me kya saved hai",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_profile_01"
+  },
+  {
+    "id": "A0437",
+    "category": "session_chain",
+    "question": "Udyam registration online",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_service_01"
+  },
+  {
+    "id": "A0439",
+    "category": "session_chain",
+    "question": "documents kya chahiye?",
+    "expectedIntent": "SESSION",
+    "expectedSchemeId": "",
+    "expectedMode": "SESSION",
+    "sessionId": "chain_service_01"
+  },
+  {
+    "id": "A0440",
+    "category": "generated_mixed",
+    "question": "bhai PMEGP kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0441",
+    "category": "generated_mixed",
+    "question": "pls PMEGP kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0442",
+    "category": "generated_mixed",
+    "question": "please PMEGP kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0443",
+    "category": "generated_mixed",
+    "question": "batao PMEGP kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0444",
+    "category": "generated_mixed",
+    "question": "zara batao PMEGP kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0445",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao PMEGP kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0446",
+    "category": "generated_mixed",
+    "question": "sirf ye batao PMEGP kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0447",
+    "category": "generated_mixed",
+    "question": "ek cheez PMEGP kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0448",
+    "category": "generated_mixed",
+    "question": "bhai PMEGP kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0449",
+    "category": "generated_mixed",
+    "question": "pls PMEGP kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0450",
+    "category": "generated_mixed",
+    "question": "please PMEGP kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0451",
+    "category": "generated_mixed",
+    "question": "batao PMEGP kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0452",
+    "category": "generated_mixed",
+    "question": "zara batao PMEGP kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0453",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao PMEGP kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0454",
+    "category": "generated_mixed",
+    "question": "sirf ye batao PMEGP kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0455",
+    "category": "generated_mixed",
+    "question": "ek cheez PMEGP kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0456",
+    "category": "generated_mixed",
+    "question": "bhai PMEGP subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0457",
+    "category": "generated_mixed",
+    "question": "pls PMEGP subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0458",
+    "category": "generated_mixed",
+    "question": "please PMEGP subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0459",
+    "category": "generated_mixed",
+    "question": "batao PMEGP subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0460",
+    "category": "generated_mixed",
+    "question": "zara batao PMEGP subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0461",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao PMEGP subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0462",
+    "category": "generated_mixed",
+    "question": "sirf ye batao PMEGP subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0463",
+    "category": "generated_mixed",
+    "question": "ek cheez PMEGP subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0464",
+    "category": "generated_mixed",
+    "question": "bhai PMEGP eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0465",
+    "category": "generated_mixed",
+    "question": "pls PMEGP eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0466",
+    "category": "generated_mixed",
+    "question": "please PMEGP eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0467",
+    "category": "generated_mixed",
+    "question": "batao PMEGP eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0468",
+    "category": "generated_mixed",
+    "question": "zara batao PMEGP eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0469",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao PMEGP eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0470",
+    "category": "generated_mixed",
+    "question": "sirf ye batao PMEGP eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0471",
+    "category": "generated_mixed",
+    "question": "ek cheez PMEGP eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0472",
+    "category": "generated_mixed",
+    "question": "bhai PMEGP documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0473",
+    "category": "generated_mixed",
+    "question": "pls PMEGP documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0474",
+    "category": "generated_mixed",
+    "question": "please PMEGP documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0475",
+    "category": "generated_mixed",
+    "question": "batao PMEGP documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0476",
+    "category": "generated_mixed",
+    "question": "zara batao PMEGP documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0477",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao PMEGP documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0478",
+    "category": "generated_mixed",
+    "question": "sirf ye batao PMEGP documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0479",
+    "category": "generated_mixed",
+    "question": "ek cheez PMEGP documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0480",
+    "category": "generated_mixed",
+    "question": "bhai PMEGP portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0481",
+    "category": "generated_mixed",
+    "question": "pls PMEGP portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0482",
+    "category": "generated_mixed",
+    "question": "please PMEGP portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0483",
+    "category": "generated_mixed",
+    "question": "batao PMEGP portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0484",
+    "category": "generated_mixed",
+    "question": "zara batao PMEGP portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0485",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao PMEGP portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0486",
+    "category": "generated_mixed",
+    "question": "sirf ye batao PMEGP portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0487",
+    "category": "generated_mixed",
+    "question": "ek cheez PMEGP portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0488",
+    "category": "generated_mixed",
+    "question": "bhai PMEGP apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0489",
+    "category": "generated_mixed",
+    "question": "pls PMEGP apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0490",
+    "category": "generated_mixed",
+    "question": "please PMEGP apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0491",
+    "category": "generated_mixed",
+    "question": "batao PMEGP apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0492",
+    "category": "generated_mixed",
+    "question": "zara batao PMEGP apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0493",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao PMEGP apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0494",
+    "category": "generated_mixed",
+    "question": "sirf ye batao PMEGP apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0495",
+    "category": "generated_mixed",
+    "question": "ek cheez PMEGP apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0496",
+    "category": "generated_mixed",
+    "question": "bhai MUDRA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0497",
+    "category": "generated_mixed",
+    "question": "pls MUDRA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0498",
+    "category": "generated_mixed",
+    "question": "please MUDRA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0499",
+    "category": "generated_mixed",
+    "question": "batao MUDRA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0500",
+    "category": "generated_mixed",
+    "question": "zara batao MUDRA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0501",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MUDRA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0502",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MUDRA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0503",
+    "category": "generated_mixed",
+    "question": "ek cheez MUDRA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0504",
+    "category": "generated_mixed",
+    "question": "bhai MUDRA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0505",
+    "category": "generated_mixed",
+    "question": "pls MUDRA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0506",
+    "category": "generated_mixed",
+    "question": "please MUDRA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0507",
+    "category": "generated_mixed",
+    "question": "batao MUDRA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0508",
+    "category": "generated_mixed",
+    "question": "zara batao MUDRA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0509",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MUDRA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0510",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MUDRA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0511",
+    "category": "generated_mixed",
+    "question": "ek cheez MUDRA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0512",
+    "category": "generated_mixed",
+    "question": "bhai MUDRA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0513",
+    "category": "generated_mixed",
+    "question": "pls MUDRA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0514",
+    "category": "generated_mixed",
+    "question": "please MUDRA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0515",
+    "category": "generated_mixed",
+    "question": "batao MUDRA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0516",
+    "category": "generated_mixed",
+    "question": "zara batao MUDRA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0517",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MUDRA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0518",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MUDRA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0519",
+    "category": "generated_mixed",
+    "question": "ek cheez MUDRA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0520",
+    "category": "generated_mixed",
+    "question": "bhai MUDRA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0521",
+    "category": "generated_mixed",
+    "question": "pls MUDRA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0522",
+    "category": "generated_mixed",
+    "question": "please MUDRA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0523",
+    "category": "generated_mixed",
+    "question": "batao MUDRA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0524",
+    "category": "generated_mixed",
+    "question": "zara batao MUDRA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0525",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MUDRA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0526",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MUDRA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0527",
+    "category": "generated_mixed",
+    "question": "ek cheez MUDRA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0528",
+    "category": "generated_mixed",
+    "question": "bhai MUDRA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0529",
+    "category": "generated_mixed",
+    "question": "pls MUDRA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0530",
+    "category": "generated_mixed",
+    "question": "please MUDRA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0531",
+    "category": "generated_mixed",
+    "question": "batao MUDRA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0532",
+    "category": "generated_mixed",
+    "question": "zara batao MUDRA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0533",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MUDRA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0534",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MUDRA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0535",
+    "category": "generated_mixed",
+    "question": "ek cheez MUDRA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0536",
+    "category": "generated_mixed",
+    "question": "bhai MUDRA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0537",
+    "category": "generated_mixed",
+    "question": "pls MUDRA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0538",
+    "category": "generated_mixed",
+    "question": "please MUDRA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0539",
+    "category": "generated_mixed",
+    "question": "batao MUDRA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0540",
+    "category": "generated_mixed",
+    "question": "zara batao MUDRA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0541",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MUDRA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0542",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MUDRA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0543",
+    "category": "generated_mixed",
+    "question": "ek cheez MUDRA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0544",
+    "category": "generated_mixed",
+    "question": "bhai MUDRA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0545",
+    "category": "generated_mixed",
+    "question": "pls MUDRA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0546",
+    "category": "generated_mixed",
+    "question": "please MUDRA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0547",
+    "category": "generated_mixed",
+    "question": "batao MUDRA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0548",
+    "category": "generated_mixed",
+    "question": "zara batao MUDRA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0549",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MUDRA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0550",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MUDRA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0551",
+    "category": "generated_mixed",
+    "question": "ek cheez MUDRA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0552",
+    "category": "generated_mixed",
+    "question": "bhai MYSY kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0553",
+    "category": "generated_mixed",
+    "question": "pls MYSY kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0554",
+    "category": "generated_mixed",
+    "question": "please MYSY kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0555",
+    "category": "generated_mixed",
+    "question": "batao MYSY kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0556",
+    "category": "generated_mixed",
+    "question": "zara batao MYSY kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0557",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MYSY kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0558",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MYSY kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0559",
+    "category": "generated_mixed",
+    "question": "ek cheez MYSY kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0560",
+    "category": "generated_mixed",
+    "question": "bhai MYSY kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0561",
+    "category": "generated_mixed",
+    "question": "pls MYSY kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0562",
+    "category": "generated_mixed",
+    "question": "please MYSY kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0563",
+    "category": "generated_mixed",
+    "question": "batao MYSY kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0564",
+    "category": "generated_mixed",
+    "question": "zara batao MYSY kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0565",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MYSY kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0566",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MYSY kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0567",
+    "category": "generated_mixed",
+    "question": "ek cheez MYSY kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0568",
+    "category": "generated_mixed",
+    "question": "bhai MYSY subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0569",
+    "category": "generated_mixed",
+    "question": "pls MYSY subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0570",
+    "category": "generated_mixed",
+    "question": "please MYSY subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0571",
+    "category": "generated_mixed",
+    "question": "batao MYSY subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0572",
+    "category": "generated_mixed",
+    "question": "zara batao MYSY subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0573",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MYSY subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0574",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MYSY subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0575",
+    "category": "generated_mixed",
+    "question": "ek cheez MYSY subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0576",
+    "category": "generated_mixed",
+    "question": "bhai MYSY eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0577",
+    "category": "generated_mixed",
+    "question": "pls MYSY eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0578",
+    "category": "generated_mixed",
+    "question": "please MYSY eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0579",
+    "category": "generated_mixed",
+    "question": "batao MYSY eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0580",
+    "category": "generated_mixed",
+    "question": "zara batao MYSY eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0581",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MYSY eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0582",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MYSY eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0583",
+    "category": "generated_mixed",
+    "question": "ek cheez MYSY eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0584",
+    "category": "generated_mixed",
+    "question": "bhai MYSY documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0585",
+    "category": "generated_mixed",
+    "question": "pls MYSY documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0586",
+    "category": "generated_mixed",
+    "question": "please MYSY documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0587",
+    "category": "generated_mixed",
+    "question": "batao MYSY documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0588",
+    "category": "generated_mixed",
+    "question": "zara batao MYSY documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0589",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MYSY documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0590",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MYSY documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0591",
+    "category": "generated_mixed",
+    "question": "ek cheez MYSY documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0592",
+    "category": "generated_mixed",
+    "question": "bhai MYSY portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0593",
+    "category": "generated_mixed",
+    "question": "pls MYSY portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0594",
+    "category": "generated_mixed",
+    "question": "please MYSY portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0595",
+    "category": "generated_mixed",
+    "question": "batao MYSY portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0596",
+    "category": "generated_mixed",
+    "question": "zara batao MYSY portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0597",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MYSY portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0598",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MYSY portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0599",
+    "category": "generated_mixed",
+    "question": "ek cheez MYSY portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0600",
+    "category": "generated_mixed",
+    "question": "bhai MYSY apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0601",
+    "category": "generated_mixed",
+    "question": "pls MYSY apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0602",
+    "category": "generated_mixed",
+    "question": "please MYSY apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0603",
+    "category": "generated_mixed",
+    "question": "batao MYSY apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0604",
+    "category": "generated_mixed",
+    "question": "zara batao MYSY apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0605",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao MYSY apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0606",
+    "category": "generated_mixed",
+    "question": "sirf ye batao MYSY apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0607",
+    "category": "generated_mixed",
+    "question": "ek cheez MYSY apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0608",
+    "category": "generated_mixed",
+    "question": "bhai CM-YUVA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0609",
+    "category": "generated_mixed",
+    "question": "pls CM-YUVA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0610",
+    "category": "generated_mixed",
+    "question": "please CM-YUVA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0611",
+    "category": "generated_mixed",
+    "question": "batao CM-YUVA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0612",
+    "category": "generated_mixed",
+    "question": "zara batao CM-YUVA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0613",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao CM-YUVA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0614",
+    "category": "generated_mixed",
+    "question": "sirf ye batao CM-YUVA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0615",
+    "category": "generated_mixed",
+    "question": "ek cheez CM-YUVA kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0616",
+    "category": "generated_mixed",
+    "question": "bhai CM-YUVA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0617",
+    "category": "generated_mixed",
+    "question": "pls CM-YUVA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0618",
+    "category": "generated_mixed",
+    "question": "please CM-YUVA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0619",
+    "category": "generated_mixed",
+    "question": "batao CM-YUVA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0620",
+    "category": "generated_mixed",
+    "question": "zara batao CM-YUVA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0621",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao CM-YUVA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0622",
+    "category": "generated_mixed",
+    "question": "sirf ye batao CM-YUVA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0623",
+    "category": "generated_mixed",
+    "question": "ek cheez CM-YUVA kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0624",
+    "category": "generated_mixed",
+    "question": "bhai CM-YUVA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0625",
+    "category": "generated_mixed",
+    "question": "pls CM-YUVA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0626",
+    "category": "generated_mixed",
+    "question": "please CM-YUVA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0627",
+    "category": "generated_mixed",
+    "question": "batao CM-YUVA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0628",
+    "category": "generated_mixed",
+    "question": "zara batao CM-YUVA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0629",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao CM-YUVA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0630",
+    "category": "generated_mixed",
+    "question": "sirf ye batao CM-YUVA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0631",
+    "category": "generated_mixed",
+    "question": "ek cheez CM-YUVA subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0632",
+    "category": "generated_mixed",
+    "question": "bhai CM-YUVA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0633",
+    "category": "generated_mixed",
+    "question": "pls CM-YUVA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0634",
+    "category": "generated_mixed",
+    "question": "please CM-YUVA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0635",
+    "category": "generated_mixed",
+    "question": "batao CM-YUVA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0636",
+    "category": "generated_mixed",
+    "question": "zara batao CM-YUVA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0637",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao CM-YUVA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0638",
+    "category": "generated_mixed",
+    "question": "sirf ye batao CM-YUVA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0639",
+    "category": "generated_mixed",
+    "question": "ek cheez CM-YUVA eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0640",
+    "category": "generated_mixed",
+    "question": "bhai CM-YUVA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0641",
+    "category": "generated_mixed",
+    "question": "pls CM-YUVA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0642",
+    "category": "generated_mixed",
+    "question": "please CM-YUVA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0643",
+    "category": "generated_mixed",
+    "question": "batao CM-YUVA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0644",
+    "category": "generated_mixed",
+    "question": "zara batao CM-YUVA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0645",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao CM-YUVA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0646",
+    "category": "generated_mixed",
+    "question": "sirf ye batao CM-YUVA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0647",
+    "category": "generated_mixed",
+    "question": "ek cheez CM-YUVA documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0648",
+    "category": "generated_mixed",
+    "question": "bhai CM-YUVA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0649",
+    "category": "generated_mixed",
+    "question": "pls CM-YUVA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0650",
+    "category": "generated_mixed",
+    "question": "please CM-YUVA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0651",
+    "category": "generated_mixed",
+    "question": "batao CM-YUVA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0652",
+    "category": "generated_mixed",
+    "question": "zara batao CM-YUVA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0653",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao CM-YUVA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0654",
+    "category": "generated_mixed",
+    "question": "sirf ye batao CM-YUVA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0655",
+    "category": "generated_mixed",
+    "question": "ek cheez CM-YUVA portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0656",
+    "category": "generated_mixed",
+    "question": "bhai CM-YUVA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0657",
+    "category": "generated_mixed",
+    "question": "pls CM-YUVA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0658",
+    "category": "generated_mixed",
+    "question": "please CM-YUVA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0659",
+    "category": "generated_mixed",
+    "question": "batao CM-YUVA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0660",
+    "category": "generated_mixed",
+    "question": "zara batao CM-YUVA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0661",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao CM-YUVA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0662",
+    "category": "generated_mixed",
+    "question": "sirf ye batao CM-YUVA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0663",
+    "category": "generated_mixed",
+    "question": "ek cheez CM-YUVA apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0664",
+    "category": "generated_mixed",
+    "question": "bhai ODOP Margin Money kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0665",
+    "category": "generated_mixed",
+    "question": "pls ODOP Margin Money kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0666",
+    "category": "generated_mixed",
+    "question": "please ODOP Margin Money kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0667",
+    "category": "generated_mixed",
+    "question": "batao ODOP Margin Money kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0668",
+    "category": "generated_mixed",
+    "question": "zara batao ODOP Margin Money kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0669",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao ODOP Margin Money kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0670",
+    "category": "generated_mixed",
+    "question": "sirf ye batao ODOP Margin Money kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0671",
+    "category": "generated_mixed",
+    "question": "ek cheez ODOP Margin Money kya hai",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0672",
+    "category": "generated_mixed",
+    "question": "bhai ODOP Margin Money kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0673",
+    "category": "generated_mixed",
+    "question": "pls ODOP Margin Money kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0674",
+    "category": "generated_mixed",
+    "question": "please ODOP Margin Money kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0675",
+    "category": "generated_mixed",
+    "question": "batao ODOP Margin Money kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0676",
+    "category": "generated_mixed",
+    "question": "zara batao ODOP Margin Money kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0677",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao ODOP Margin Money kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0678",
+    "category": "generated_mixed",
+    "question": "sirf ye batao ODOP Margin Money kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0679",
+    "category": "generated_mixed",
+    "question": "ek cheez ODOP Margin Money kitna loan",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0680",
+    "category": "generated_mixed",
+    "question": "bhai ODOP Margin Money subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0681",
+    "category": "generated_mixed",
+    "question": "pls ODOP Margin Money subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0682",
+    "category": "generated_mixed",
+    "question": "please ODOP Margin Money subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0683",
+    "category": "generated_mixed",
+    "question": "batao ODOP Margin Money subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0684",
+    "category": "generated_mixed",
+    "question": "zara batao ODOP Margin Money subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0685",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao ODOP Margin Money subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0686",
+    "category": "generated_mixed",
+    "question": "sirf ye batao ODOP Margin Money subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0687",
+    "category": "generated_mixed",
+    "question": "ek cheez ODOP Margin Money subsidy kitni",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0688",
+    "category": "generated_mixed",
+    "question": "bhai ODOP Margin Money eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0689",
+    "category": "generated_mixed",
+    "question": "pls ODOP Margin Money eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0690",
+    "category": "generated_mixed",
+    "question": "please ODOP Margin Money eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0691",
+    "category": "generated_mixed",
+    "question": "batao ODOP Margin Money eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0692",
+    "category": "generated_mixed",
+    "question": "zara batao ODOP Margin Money eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0693",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao ODOP Margin Money eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0694",
+    "category": "generated_mixed",
+    "question": "sirf ye batao ODOP Margin Money eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0695",
+    "category": "generated_mixed",
+    "question": "ek cheez ODOP Margin Money eligibility kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0696",
+    "category": "generated_mixed",
+    "question": "bhai ODOP Margin Money documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0697",
+    "category": "generated_mixed",
+    "question": "pls ODOP Margin Money documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0698",
+    "category": "generated_mixed",
+    "question": "please ODOP Margin Money documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0699",
+    "category": "generated_mixed",
+    "question": "batao ODOP Margin Money documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0700",
+    "category": "generated_mixed",
+    "question": "zara batao ODOP Margin Money documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0701",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao ODOP Margin Money documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0702",
+    "category": "generated_mixed",
+    "question": "sirf ye batao ODOP Margin Money documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0703",
+    "category": "generated_mixed",
+    "question": "ek cheez ODOP Margin Money documents kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0704",
+    "category": "generated_mixed",
+    "question": "bhai ODOP Margin Money portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0705",
+    "category": "generated_mixed",
+    "question": "pls ODOP Margin Money portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0706",
+    "category": "generated_mixed",
+    "question": "please ODOP Margin Money portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0707",
+    "category": "generated_mixed",
+    "question": "batao ODOP Margin Money portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0708",
+    "category": "generated_mixed",
+    "question": "zara batao ODOP Margin Money portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0709",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao ODOP Margin Money portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0710",
+    "category": "generated_mixed",
+    "question": "sirf ye batao ODOP Margin Money portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0711",
+    "category": "generated_mixed",
+    "question": "ek cheez ODOP Margin Money portal kya",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0712",
+    "category": "generated_mixed",
+    "question": "bhai ODOP Margin Money apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0713",
+    "category": "generated_mixed",
+    "question": "pls ODOP Margin Money apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0714",
+    "category": "generated_mixed",
+    "question": "please ODOP Margin Money apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0715",
+    "category": "generated_mixed",
+    "question": "batao ODOP Margin Money apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0716",
+    "category": "generated_mixed",
+    "question": "zara batao ODOP Margin Money apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0717",
+    "category": "generated_mixed",
+    "question": "mujhe samjhao ODOP Margin Money apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0718",
+    "category": "generated_mixed",
+    "question": "sirf ye batao ODOP Margin Money apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  },
+  {
+    "id": "A0719",
+    "category": "generated_mixed",
+    "question": "ek cheez ODOP Margin Money apply kaise",
+    "expectedIntent": "AUTO",
+    "expectedSchemeId": "",
+    "expectedMode": "AUTO",
+    "sessionId": "suite-auto"
+  }
+]

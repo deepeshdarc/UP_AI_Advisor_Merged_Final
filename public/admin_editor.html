@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Easy Data Editor — UP AI Advisor</title>
+  <script src="admin-auth.js"></script>
+  <style>
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:linear-gradient(135deg,#eef4ff,#f8fafc);color:#172033;min-height:100vh}
+    .wrap{width:min(1080px,92vw);margin:48px auto}.card{background:#fff;border:1px solid #e2e8f0;border-radius:24px;padding:34px;box-shadow:0 18px 55px rgba(15,23,42,.08)}
+    h1{margin:0 0 8px;font-size:30px}.sub{color:#64748b;line-height:1.7}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}.step{padding:18px;border:1px solid #e2e8f0;border-radius:16px;background:#f8fafc}.step b{display:block;margin-bottom:6px}.open{margin-top:24px;border:0;border-radius:12px;background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;padding:13px 18px;font-weight:800;cursor:pointer}
+    @media(max-width:700px){.steps{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<div class="wrap"><div class="card">
+  <h1>✨ Easy Data Editor</h1>
+  <p class="sub">JSON या curly brackets की जरूरत नहीं। Scheme या Service चुनिए, field को सीधे पढ़िए, edit कीजिए और value अपने-आप save हो जाएगी। Save होते ही server cache भी refresh होगा।</p>
+  <div class="steps">
+    <div class="step"><b>1. Record चुनें</b><span>Scheme या Service search करके खोलें।</span></div>
+    <div class="step"><b>2. Field बदलें</b><span>Plain-language input में value edit करें।</span></div>
+    <div class="step"><b>3. Auto-save</b><span>Blur/type के बाद update तुरंत server पर जाएगा।</span></div>
+  </div>
+  <button class="open" id="openEasyEditor">✨ Open Easy Data Editor</button>
+</div></div>
+<script src="admin-easy-editor.js"></script>
+<script>
+  document.getElementById('openEasyEditor').addEventListener('click',()=>document.getElementById('odopEasyEditFab')?.click());
+</script>
+</body></html>

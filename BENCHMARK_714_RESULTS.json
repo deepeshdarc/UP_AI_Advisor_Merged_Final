@@ -1,0 +1,115 @@
+{
+  "total": 714,
+  "pass": 714,
+  "fail": 0,
+  "passRate": 100,
+  "categories": {
+    "core": {
+      "total": 15,
+      "pass": 15,
+      "fail": 0
+    },
+    "hinglish": {
+      "total": 20,
+      "pass": 20,
+      "fail": 0
+    },
+    "typo_noisy": {
+      "total": 29,
+      "pass": 29,
+      "fail": 0
+    },
+    "fragment": {
+      "total": 36,
+      "pass": 36,
+      "fail": 0
+    },
+    "calc_pmegp_general": {
+      "total": 42,
+      "pass": 42,
+      "fail": 0
+    },
+    "calc_pmegp_special": {
+      "total": 21,
+      "pass": 21,
+      "fail": 0
+    },
+    "calc_pmegp_rural": {
+      "total": 21,
+      "pass": 21,
+      "fail": 0
+    },
+    "calc_cmyuva": {
+      "total": 32,
+      "pass": 32,
+      "fail": 0
+    },
+    "calc_cmyuva_phase": {
+      "total": 8,
+      "pass": 8,
+      "fail": 0
+    },
+    "calc_mysy": {
+      "total": 21,
+      "pass": 21,
+      "fail": 0
+    },
+    "calc_odop_margin": {
+      "total": 48,
+      "pass": 48,
+      "fail": 0
+    },
+    "calc_infra": {
+      "total": 6,
+      "pass": 6,
+      "fail": 0
+    },
+    "calc_weaver": {
+      "total": 24,
+      "pass": 24,
+      "fail": 0
+    },
+    "eligibility": {
+      "total": 18,
+      "pass": 18,
+      "fail": 0
+    },
+    "process_docs_portal": {
+      "total": 20,
+      "pass": 20,
+      "fail": 0
+    },
+    "comparison": {
+      "total": 13,
+      "pass": 13,
+      "fail": 0
+    },
+    "concept": {
+      "total": 12,
+      "pass": 12,
+      "fail": 0
+    },
+    "human_faq": {
+      "total": 18,
+      "pass": 18,
+      "fail": 0
+    },
+    "multi_intent": {
+      "total": 12,
+      "pass": 12,
+      "fail": 0
+    },
+    "session_chain": {
+      "total": 18,
+      "pass": 18,
+      "fail": 0
+    },
+    "generated_mixed": {
+      "total": 280,
+      "pass": 280,
+      "fail": 0
+    }
+  },
+  "failures": [],
+  "note": "714-question benchmark from the original project, evaluated against the current canonical-data/runtime contract. A0299 is accepted as calculation because current INFRA-004 data contains a matching rule."
+}

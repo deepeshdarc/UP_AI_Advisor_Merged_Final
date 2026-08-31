@@ -1,0 +1,116 @@
+{
+  "total": 714,
+  "pass": 0,
+  "fail": 714,
+  "transportErrors": 714,
+  "passRate": 0,
+  "categories": {
+    "core": {
+      "total": 15,
+      "pass": 0,
+      "fail": 15
+    },
+    "hinglish": {
+      "total": 20,
+      "pass": 0,
+      "fail": 20
+    },
+    "typo_noisy": {
+      "total": 29,
+      "pass": 0,
+      "fail": 29
+    },
+    "fragment": {
+      "total": 36,
+      "pass": 0,
+      "fail": 36
+    },
+    "calc_pmegp_general": {
+      "total": 42,
+      "pass": 0,
+      "fail": 42
+    },
+    "calc_pmegp_special": {
+      "total": 21,
+      "pass": 0,
+      "fail": 21
+    },
+    "calc_pmegp_rural": {
+      "total": 21,
+      "pass": 0,
+      "fail": 21
+    },
+    "calc_cmyuva": {
+      "total": 32,
+      "pass": 0,
+      "fail": 32
+    },
+    "calc_cmyuva_phase": {
+      "total": 8,
+      "pass": 0,
+      "fail": 8
+    },
+    "calc_mysy": {
+      "total": 21,
+      "pass": 0,
+      "fail": 21
+    },
+    "calc_odop_margin": {
+      "total": 48,
+      "pass": 0,
+      "fail": 48
+    },
+    "calc_infra": {
+      "total": 6,
+      "pass": 0,
+      "fail": 6
+    },
+    "calc_weaver": {
+      "total": 24,
+      "pass": 0,
+      "fail": 24
+    },
+    "eligibility": {
+      "total": 18,
+      "pass": 0,
+      "fail": 18
+    },
+    "process_docs_portal": {
+      "total": 20,
+      "pass": 0,
+      "fail": 20
+    },
+    "comparison": {
+      "total": 13,
+      "pass": 0,
+      "fail": 13
+    },
+    "concept": {
+      "total": 12,
+      "pass": 0,
+      "fail": 12
+    },
+    "human_faq": {
+      "total": 18,
+      "pass": 0,
+      "fail": 18
+    },
+    "multi_intent": {
+      "total": 12,
+      "pass": 0,
+      "fail": 12
+    },
+    "session_chain": {
+      "total": 18,
+      "pass": 0,
+      "fail": 18
+    },
+    "generated_mixed": {
+      "total": 280,
+      "pass": 0,
+      "fail": 280
+    }
+  },
+  "trueFailureCount": 0,
+  "note": "AUTO is evaluated semantically; SESSION chains preserve the corpus sessionId. HTTP/runtime failures are separated from oracle failures."
+}

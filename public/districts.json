@@ -1,0 +1,1449 @@
+{
+  "districts": [
+    {
+      "id": "UP-D01",
+      "name": "Agra",
+      "name_hi": "आगरा",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://agra.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Stone/Marble Engraving Handicrafts",
+        "Petha Industry",
+        "Leather Products & Footwear"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D02",
+      "name": "Aligarh",
+      "name_hi": "अलीगढ़",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://aligarh.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Locks & Hardware",
+        "Metal Craft"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D03",
+      "name": "Prayagraj",
+      "name_hi": "प्रयागराज",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Allahabad",
+        "Prayag",
+        "इलाहाबाद",
+        "प्रयागराज"
+      ],
+      "dic": null,
+      "official_district_portal": "https://prayagraj.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Moonj Products",
+        "Food Processing"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D04",
+      "name": "Ambedkar Nagar",
+      "name_hi": "अंबेडकर नगर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://ambedkarnagar.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Textile Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D05",
+      "name": "Amethi",
+      "name_hi": "अमेठी",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://amethi.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Moonj Products",
+        "Food Processing"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D06",
+      "name": "Amroha",
+      "name_hi": "अमरोहा",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://amroha.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Dholak (Musical Instruments)",
+        "Metal & Wooden Handicrafts",
+        "Readymade Garments"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D07",
+      "name": "Auraiya",
+      "name_hi": "औरैया",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://auraiya.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Dairy Processing (Desi Ghee)",
+        "Dairy Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D08",
+      "name": "Azamgarh",
+      "name_hi": "आजमगढ़",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://azamgarh.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Black Pottery",
+        "Silk Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D09",
+      "name": "Baghpat",
+      "name_hi": "बागपत",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Bagpat",
+        "Baghpat",
+        "बागपत"
+      ],
+      "dic": null,
+      "official_district_portal": "https://baghpat.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Home Decor Products",
+        "Agricultural Implements & related accessories"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D10",
+      "name": "Bahraich",
+      "name_hi": "बहराइच",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://bahraich.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Wheat Stalk Handicrafts",
+        "Food Processing"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D11",
+      "name": "Ballia",
+      "name_hi": "बलिया",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://ballia.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Bindi",
+        "Sattu Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D12",
+      "name": "Balrampur",
+      "name_hi": "बलरामपुर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://balrampur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Food Processing (Pulses)"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D13",
+      "name": "Banda",
+      "name_hi": "बांदा",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://banda.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Shazar Stone Craft"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D14",
+      "name": "Barabanki",
+      "name_hi": "बाराबंकी",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://barabanki.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Handloom Products",
+        "Textile Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D15",
+      "name": "Bareilly",
+      "name_hi": "बरेली",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://bareilly.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Zari Zardozi",
+        "Bamboo Products",
+        "Wooden Products",
+        "Goldsmith Work"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D16",
+      "name": "Basti",
+      "name_hi": "बस्ती",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://basti.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Wood Craft",
+        "Vinegar Products (sirka)"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D17",
+      "name": "Bijnor",
+      "name_hi": "बिजनौर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://bijnor.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Wood Craft",
+        "Brushes & Related Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D18",
+      "name": "Budaun",
+      "name_hi": "बदायूं",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Badaun",
+        "Budaun",
+        "बदायूं"
+      ],
+      "dic": null,
+      "official_district_portal": "https://budaun.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Zari Zardozi"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D19",
+      "name": "Bulandshahr",
+      "name_hi": "बुलंदशहर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://bulandshahr.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Ceramic Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-CHA",
+      "name": "Chandauli",
+      "name_hi": "चंदौली",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "chandauli"
+      ],
+      "dic": {
+        "office_name": "District Industries Centre, Chandauli",
+        "address": "Gautam Nagar, Chandauli, Uttar Pradesh 232104",
+        "phone": "05412-262820",
+        "email": null,
+        "gmaps_link": "https://www.google.com/maps/search/?api=1&query=District%20Industries%20Centre%20Gautam%20Nagar%20Chandauli%2C%20Uttar%20Pradesh",
+        "data_status": "legacy_directory_plus_current_listing",
+        "verification_note": "Address supported by current public listing; phone comes from older DIC directory evidence. Confirm by phone before travel."
+      },
+      "official_district_portal": "https://chandauli.nic.in/",
+      "coverage_status": "dic_detail_available",
+      "odop_products": [
+        "Zari Zardozi",
+        "Black Rice"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D21",
+      "name": "Chitrakoot",
+      "name_hi": "चित्रकूट",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://chitrakoot.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Wooden Toys",
+        "Woodcraft Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D22",
+      "name": "Deoria",
+      "name_hi": "देवरिया",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://deoria.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Decorative Products",
+        "Embroidery Weaving Related Products",
+        "Readymade Garments"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D23",
+      "name": "Etah",
+      "name_hi": "एटा",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://etah.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Ghungroo Bells",
+        "Brass Products",
+        "Chicory Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D24",
+      "name": "Etawah",
+      "name_hi": "इटावा",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Etawah",
+        "इटावा"
+      ],
+      "dic": null,
+      "official_district_portal": "https://etawah.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Textile Embroidery",
+        "Tailoring",
+        "Textile Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D25",
+      "name": "Ayodhya",
+      "name_hi": "अयोध्या",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Faizabad",
+        "Ayodhya Dham",
+        "फैजाबाद",
+        "अयोध्या"
+      ],
+      "dic": null,
+      "official_district_portal": "https://ayodhya.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Jaggery Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D26",
+      "name": "Farrukhabad",
+      "name_hi": "फर्रुखाबाद",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://farrukhabad.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Textile Printing",
+        "Zari Zardozi"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D27",
+      "name": "Fatehpur",
+      "name_hi": "फतेहपुर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://fatehpur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Bed Sheet",
+        "Iron Fabrication"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D28",
+      "name": "Firozabad",
+      "name_hi": "फिरोजाबाद",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://firozabad.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Glass Products",
+        "Food Processing"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D29",
+      "name": "Gautam Buddha Nagar",
+      "name_hi": "गौतम बुद्ध नगर",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Noida",
+        "Gautam Budh Nagar",
+        "गौतम बुद्ध नगर"
+      ],
+      "dic": null,
+      "official_district_portal": "https://gbnagar.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Readymade Garments",
+        "Textile Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D30",
+      "name": "Ghaziabad",
+      "name_hi": "गाजियाबाद",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://ghaziabad.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Engineering Products",
+        "Metal Products",
+        "Textile & Apparel"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-GHA",
+      "name": "Ghazipur",
+      "name_hi": "गाज़ीपुर",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "ghazipur",
+        "gazipur"
+      ],
+      "dic": {
+        "office_name": "District Industries Centre, Ghazipur",
+        "address": "Ghazipur Ho, Ghazipur, Uttar Pradesh 233001",
+        "phone": "0548-2221210",
+        "email": null,
+        "gmaps_link": "https://www.google.com/maps/search/?api=1&query=District%20Industries%20Centre%20Ghazipur%2C%20Uttar%20Pradesh",
+        "data_status": "legacy_directory_plus_current_listing",
+        "verification_note": "Phone/address cross-checked against available current directory/listing evidence on 2026-08-31; confirm by phone before travel."
+      },
+      "official_district_portal": "https://ghazipur.nic.in/",
+      "coverage_status": "dic_detail_available",
+      "odop_products": [
+        "Jute Wall Hangings"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D32",
+      "name": "Gonda",
+      "name_hi": "गोंडा",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://gonda.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Food Processing (Pulses)"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D33",
+      "name": "Gorakhpur",
+      "name_hi": "गोरखपुर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://gorakhpur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Terracotta",
+        "Readymade Garments"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D34",
+      "name": "Hamirpur",
+      "name_hi": "हमीरपुर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://hamirpur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Footwear",
+        "Metal Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D35",
+      "name": "Hapur",
+      "name_hi": "हापुड़",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://hapur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Home Decor Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D36",
+      "name": "Hardoi",
+      "name_hi": "हरदोई",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://hardoi.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Handloom Products",
+        "Textile Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D37",
+      "name": "Hathras",
+      "name_hi": "हाथरस",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://hathras.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Heeng Processing",
+        "Readymade Garments"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D38",
+      "name": "Jalaun",
+      "name_hi": "जालौन",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://jalaun.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Handmade Paper",
+        "Pea Processing"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-JAU",
+      "name": "Jaunpur",
+      "name_hi": "जौनपुर",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "jaun pur"
+      ],
+      "dic": {
+        "office_name": "District Industries Center, Jaunpur",
+        "address": "Industrial Area, Sipah, Line Bazar, Jaunpur, UP 222002",
+        "phone": "05452-261445",
+        "email": "dicjaunpur@up.gov.in",
+        "gmaps_link": "https://www.google.com/maps/search/?api=1&query=District%20Industries%20Center%2C%20Jaunpur%2C%20Jaunpur%2C%20Uttar%20Pradesh",
+        "data_status": "existing_record"
+      },
+      "official_district_portal": "https://jaunpur.nic.in/",
+      "coverage_status": "dic_detail_available",
+      "odop_products": [
+        "Woolen Durrie"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D40",
+      "name": "Jhansi",
+      "name_hi": "झांसी",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://jhansi.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Soft Toys",
+        "Textile Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D41",
+      "name": "Kannauj",
+      "name_hi": "कन्नौज",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://kannauj.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Itra (Scents), Perfume Products",
+        "Incense Sticks & Dhoopbatti Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D42",
+      "name": "Kanpur Dehat",
+      "name_hi": "कानपुर देहात",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://kanpurdehat.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Aluminium utensils",
+        "Plastic Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D43",
+      "name": "Kanpur Nagar",
+      "name_hi": "कानपुर नगर",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Kanpur",
+        "कानपुर नगर"
+      ],
+      "dic": null,
+      "official_district_portal": "https://kanpurnagar.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Leather Products",
+        "Textile Products",
+        "Hosiery & Textile products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D44",
+      "name": "Kasganj",
+      "name_hi": "कासगंज",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://kasganj.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Zari Zardozi"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D45",
+      "name": "Kaushambi",
+      "name_hi": "कौशांबी",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://kaushambi.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Food Processing (Guava)",
+        "Food Processing (Banana)"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D46",
+      "name": "Kushi Nagar",
+      "name_hi": "कुशीनगर",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Kushinagar",
+        "कुशीनगर",
+        "Kushi Nagar"
+      ],
+      "dic": null,
+      "official_district_portal": "https://kushinagar.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Banana Fibre Products",
+        "Banana Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D47",
+      "name": "Lakhimpur Kheri",
+      "name_hi": "लखीमपुर खीरी",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Lakhimpur",
+        "Lakhimpur Kheri",
+        "लखीमपुर खीरी"
+      ],
+      "dic": null,
+      "official_district_portal": "https://kheri.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Tribal Craft",
+        "Jaggery"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D48",
+      "name": "Lalitpur",
+      "name_hi": "ललितपुर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://lalitpur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Zari-Silk Saree",
+        "Hosiery Products",
+        "Readymade Garments",
+        "Food Processing"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D49",
+      "name": "Lucknow",
+      "name_hi": "लखनऊ",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://lucknow.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Chikankari",
+        "Zari Zardozi"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D50",
+      "name": "Maharajganj",
+      "name_hi": "महाराजगंज",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://maharajganj.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Furniture"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D51",
+      "name": "Mahoba",
+      "name_hi": "महोबा",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://mahoba.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Gaura Stone Craft",
+        "Metal Craft"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D52",
+      "name": "Mainpuri",
+      "name_hi": "मैनपुरी",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://mainpuri.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Tarakashi Art",
+        "Textile Products, Tailoring & Cloth Embroidery"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D53",
+      "name": "Mathura",
+      "name_hi": "मथुरा",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://mathura.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Sanitation Related Equipment",
+        "Thakur Ji Attire",
+        "Decorative Idols & Kanthi Mala Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D54",
+      "name": "Mau",
+      "name_hi": "मऊ",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Maunath Bhanjan",
+        "Mau",
+        "मऊ"
+      ],
+      "dic": null,
+      "official_district_portal": "https://mau.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Textile Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D55",
+      "name": "Meerut",
+      "name_hi": "मेरठ",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://meerut.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Sports Goods"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D56",
+      "name": "Mirzapur",
+      "name_hi": "मिर्जापुर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://mirzapur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Carpets",
+        "Metal Udyog Brass"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D57",
+      "name": "Moradabad",
+      "name_hi": "मुरादाबाद",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://moradabad.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Metal Craft"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D58",
+      "name": "Muzaffar Nagar",
+      "name_hi": "मुजफ्फर नगर",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Muzaffarnagar",
+        "मुजफ्फरनगर",
+        "Muzaffar Nagar"
+      ],
+      "dic": null,
+      "official_district_portal": "https://muzaffarnagar.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Jaggery"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D59",
+      "name": "Pilibhit",
+      "name_hi": "पीलीभीत",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://pilibhit.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Flutes",
+        "Wooden Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D60",
+      "name": "Pratapgarh",
+      "name_hi": "प्रतापगढ़",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://pratapgarh.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Amla Products",
+        "Food Processing"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D61",
+      "name": "Raebareli",
+      "name_hi": "रायबरेली",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Rae Bareli",
+        "रायबरेली",
+        "Raebareli"
+      ],
+      "dic": null,
+      "official_district_portal": "https://raebareli.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Woodcraft (Woodwork)"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D62",
+      "name": "Rampur",
+      "name_hi": "रामपुर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://rampur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Zari Patchwork",
+        "Mentha",
+        "Patchwork With Applique Work"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D63",
+      "name": "Saharanpur",
+      "name_hi": "सहारनपुर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://saharanpur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Wood Craft (Wood Carving)",
+        "Hosiery Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D64",
+      "name": "Sambhal",
+      "name_hi": "संभल",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://sambhal.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Horn & Bone Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D65",
+      "name": "Sant Kabir Nagar",
+      "name_hi": "संत कबीर नगर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://sknagar.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Brass Utensils",
+        "Hosiery Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D66",
+      "name": "Sant Ravidas Nagar",
+      "name_hi": "संत रविदास नगर",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Bhadohi",
+        "Sant Ravidas Nagar Bhadohi",
+        "भदोही"
+      ],
+      "dic": null,
+      "official_district_portal": "https://bhadohi.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Carpets"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D67",
+      "name": "Shahjahanpur",
+      "name_hi": "शाहजहांपुर",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Shahjahanpur",
+        "शाहजहांपुर"
+      ],
+      "dic": null,
+      "official_district_portal": "https://shahjahanpur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Zari Zardozi"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D68",
+      "name": "Shamali",
+      "name_hi": "शामली",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Shamli",
+        "शामली"
+      ],
+      "dic": null,
+      "official_district_portal": "https://shamli.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Iron Fabrication",
+        "Rim & Axle"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D69",
+      "name": "Shravasti",
+      "name_hi": "श्रावस्ती",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://shravasti.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Tribal Craft",
+        "Furniture"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D70",
+      "name": "Siddharth Nagar",
+      "name_hi": "सिद्धार्थनगर",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "Siddharthnagar",
+        "सिद्धार्थनगर",
+        "Siddharth Nagar"
+      ],
+      "dic": null,
+      "official_district_portal": "https://siddharthnagar.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Kala Namak Chawal"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D71",
+      "name": "Sitapur",
+      "name_hi": "सीतापुर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://sitapur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Durrie"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D72",
+      "name": "Sonbhadra",
+      "name_hi": "सोनभद्र",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://sonbhadra.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Carpets"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D73",
+      "name": "Sultanpur",
+      "name_hi": "सुल्तानपुर",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://sultanpur.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Moonj Products",
+        "Iron & Steel Fabrication"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-D74",
+      "name": "Unnao",
+      "name_hi": "उन्नाव",
+      "state": "Uttar Pradesh",
+      "aliases": [],
+      "dic": null,
+      "official_district_portal": "https://unnao.nic.in/",
+      "coverage_status": "district_profile_only",
+      "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+      "odop_products": [
+        "Zari Zardozi",
+        "Leather Products"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    },
+    {
+      "id": "UP-VAR",
+      "name": "Varanasi",
+      "name_hi": "वाराणसी",
+      "state": "Uttar Pradesh",
+      "aliases": [
+        "banaras",
+        "kashi"
+      ],
+      "dic": {
+        "office_name": "District Industries Center, Varanasi",
+        "address": "Lahartara, Varanasi, Uttar Pradesh 221002",
+        "phone": "0542-2372125",
+        "email": "dicvaranasi@up.gov.in",
+        "gmaps_link": "https://www.google.com/maps/search/?api=1&query=District%20Industries%20Center%2C%20Varanasi%2C%20Varanasi%2C%20Uttar%20Pradesh",
+        "data_status": "government_listing_current_address",
+        "verification_note": "Address cross-checked against a Government e-Marketplace bid document identifying the District Industries Promotion and Entrepreneurship Development Centre, Varanasi, Lahartara, 221002; confirm office details by phone before travel.",
+        "source_url": "https://bidplus.gem.gov.in/showbidDocument/7004316",
+        "verified_on": "2026-08-31"
+      },
+      "official_district_portal": "https://varanasi.nic.in/",
+      "coverage_status": "dic_detail_available",
+      "odop_products": [
+        "Silk Products",
+        "Gulabi Meenakari",
+        "Wooden Toys"
+      ],
+      "odop_source_url": "https://odopup.in/en/districts",
+      "odop_verified_on": "2026-08-31",
+      "odop_data_status": "official_current_portal"
+    }
+  ],
+  "source_url": "https://odopup.in/en/districts",
+  "district_directory_source": "https://nri.up.gov.in/en/page/district-profiles",
+  "verified_on": "2026-08-31"
+}

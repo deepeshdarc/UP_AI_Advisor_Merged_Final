@@ -1,0 +1,5 @@
+37538c821d14e52114e806d4baf562d004d82cfac1163496512d068b8f64f518  /mnt/data/v36build/services/aiProviderManager.js
+136110b51e7b60b14bb3b68f731653f304140aef3e7294d359cb2614ebd21dab  /mnt/data/v36build/services/localLlamaService.js
+4b47a0bbb1d58d81e9fecb1cd8efea97f47e118852eff470d926b3c6c2ed6fc6  /mnt/data/v36build/package.json
+b316af167bedfc69737b461d42415d9531b6bfc4591180fe7220fc0c2ed5226a  /mnt/data/v36build/test/ai_v33_local_gguf_provider.test.js
+c1ab27939fe6d15c3645f8773eccc34ee631e73a42fb246dbcefbbe682f84360  /mnt/data/v36build/test/ai_v36_legacy_local_gguf_compatibility.test.js

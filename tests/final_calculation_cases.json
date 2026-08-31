@@ -1,0 +1,233 @@
+[
+  {
+    "id": "CALC-001",
+    "question": "PMEGP me 20 lakh project, urban, general, manufacturing — subsidy, contribution aur bank loan batao.",
+    "expectedNumbers": [
+      3,
+      2,
+      15
+    ]
+  },
+  {
+    "id": "CALC-002",
+    "question": "PMEGP me 20 lakh project, rural, general, manufacturing.",
+    "expectedNumbers": [
+      5,
+      2,
+      13
+    ]
+  },
+  {
+    "id": "CALC-003",
+    "question": "PMEGP me 20 lakh project, urban, special, manufacturing.",
+    "expectedNumbers": [
+      5,
+      1,
+      14
+    ]
+  },
+  {
+    "id": "CALC-004",
+    "question": "PMEGP me 20 lakh project, rural, special, manufacturing.",
+    "expectedNumbers": [
+      7,
+      1,
+      12
+    ]
+  },
+  {
+    "id": "CALC-005",
+    "question": "PMEGP me 10 lakh service project, urban general.",
+    "expectedNumbers": [
+      1.5,
+      1,
+      7.5
+    ]
+  },
+  {
+    "id": "CALC-006",
+    "question": "PMEGP me 10 lakh service project, rural special.",
+    "expectedNumbers": [
+      3.5,
+      0.5,
+      6
+    ]
+  },
+  {
+    "id": "CALC-007",
+    "question": "PMEGP me 15 lakh project hai, general rural manufacturing.",
+    "expectedNumbers": [
+      3.75,
+      1.5,
+      9.75
+    ]
+  },
+  {
+    "id": "CALC-008",
+    "question": "CM-YUVA me 8 lakh project me margin money kitni?",
+    "expectedNumbers": [
+      0.8
+    ]
+  },
+  {
+    "id": "CALC-009",
+    "question": "CM-YUVA me 15 lakh project me bank loan kitna?",
+    "expectedNumbers": [
+      15
+    ]
+  },
+  {
+    "id": "CALC-010",
+    "question": "CM-YUVA me 20 lakh project ka loan batao.",
+    "expectedNumbers": [
+      20
+    ]
+  },
+  {
+    "id": "CALC-011",
+    "question": "MYSY me 10 lakh manufacturing project.",
+    "expectedNumbers": [
+      7.5
+    ]
+  },
+  {
+    "id": "CALC-012",
+    "question": "MYSY me 10 lakh service project.",
+    "expectedNumbers": [
+      7.5
+    ]
+  },
+  {
+    "id": "CALC-013",
+    "question": "MYSY me 20 lakh manufacturing me margin money?",
+    "expectedNumbers": [
+      5
+    ]
+  },
+  {
+    "id": "CALC-014",
+    "question": "ODOP Margin Money me 20 lakh project me subsidy kitni?",
+    "expectedNumbers": [
+      5
+    ]
+  },
+  {
+    "id": "CALC-015",
+    "question": "ODOP Margin Money me 30 lakh project me subsidy?",
+    "expectedNumbers": [
+      6.25
+    ]
+  },
+  {
+    "id": "CALC-016",
+    "question": "ODOP Margin Money me 60 lakh project me margin money?",
+    "expectedNumbers": [
+      10,
+      10
+    ]
+  },
+  {
+    "id": "CALC-017",
+    "question": "ODOP Margin Money me 200 lakh project me subsidy?",
+    "expectedNumbers": [
+      20
+    ]
+  },
+  {
+    "id": "CALC-018",
+    "question": "ODOP CFC me 4 crore project me SPV share?",
+    "expectedNumbers": [
+      0.4
+    ]
+  },
+  {
+    "id": "CALC-019",
+    "question": "ODOP CFC me 8 crore project me SPV share?",
+    "expectedNumbers": [
+      1.6
+    ]
+  },
+  {
+    "id": "CALC-020",
+    "question": "ODOP CFC me 9 crore project me SPV share?",
+    "expectedNumbers": [
+      2.7
+    ]
+  },
+  {
+    "id": "CALC-021",
+    "question": "ODOP CFC me 10 crore project me state share aur SPV share dono?",
+    "expectedNumbers": [
+      7,
+      3
+    ]
+  },
+  {
+    "id": "CALC-022",
+    "question": "MSE-CDP me 10 crore CFC general project.",
+    "expectedNumbers": [
+      7,
+      2,
+      1
+    ]
+  },
+  {
+    "id": "CALC-023",
+    "question": "MSE-CDP me 30 crore CFC general project.",
+    "expectedNumbers": [
+      18,
+      6,
+      6
+    ]
+  },
+  {
+    "id": "CALC-024",
+    "question": "MSE-CDP me 15 crore ID_NEW special project.",
+    "expectedNumbers": [
+      10.5,
+      4.5
+    ]
+  },
+  {
+    "id": "CALC-025",
+    "question": "Technology Upgradation me 10 lakh machine par subsidy?",
+    "expectedNumbers": [
+      5
+    ]
+  },
+  {
+    "id": "CALC-026",
+    "question": "Technology Upgradation me 20 lakh generator par subsidy?",
+    "expectedNumbers": [
+      4
+    ]
+  },
+  {
+    "id": "CALC-027",
+    "question": "Saur Urja me 2 lakh project par SC category me subsidy?",
+    "expectedNumbers": [
+      1.5
+    ]
+  },
+  {
+    "id": "CALC-028",
+    "question": "MDA international fair me 4 lakh stall par subsidy?",
+    "expectedNumbers": [
+      3
+    ]
+  },
+  {
+    "id": "CALC-029",
+    "question": "Air Freight me 100kg cargo freight 50,000 par subsidy?",
+    "expectedNumbers": [
+      0.15
+    ]
+  },
+  {
+    "id": "CALC-030",
+    "question": "Gateway Port me 20ft container transport 1 lakh par incentive?",
+    "expectedNumbers": [
+      0.06
+    ]
+  }
+]

@@ -1,0 +1,1834 @@
+{
+  "total": 100,
+  "pass": 96,
+  "review": 4,
+  "fail": 0,
+  "passRate": 96,
+  "byGroup": {
+    "Mukhyamantri family": {
+      "total": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0
+    },
+    "ODOP family": {
+      "total": 10,
+      "pass": 8,
+      "review": 2,
+      "fail": 0
+    },
+    "Handloom/Powerloom family": {
+      "total": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0
+    },
+    "Training/Award/Export families": {
+      "total": 10,
+      "pass": 9,
+      "review": 1,
+      "fail": 0
+    },
+    "Exact": {
+      "total": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0
+    },
+    "Comparison": {
+      "total": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0
+    },
+    "Generic": {
+      "total": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0
+    },
+    "Process/Docs/Portal": {
+      "total": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0
+    },
+    "Typos/Variants": {
+      "total": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0
+    },
+    "Human mixed": {
+      "total": 10,
+      "pass": 10,
+      "review": 0,
+      "fail": 0
+    }
+  },
+  "findings": [
+    {
+      "group": "Mukhyamantri family",
+      "question": "mukhyamantri me 10 lakh chahiye kaise milega",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        }
+      ]
+    },
+    {
+      "group": "Mukhyamantri family",
+      "question": "mukhya mantri me 10 lakh loan kaise milega",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        }
+      ]
+    },
+    {
+      "group": "Mukhyamantri family",
+      "question": "mukhmantri wali scheme batao",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-008",
+          "name": "Mulkha Mantri Bunkar Saur Urja Yojana"
+        },
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        },
+        {
+          "id": "SOCIAL-002",
+          "name": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana"
+        },
+        {
+          "id": "SOCIAL-003",
+          "name": "CM Handicrafts Pension Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Mukhyamantri family",
+      "question": "mukhyamantry ki yojana me loan chahiye",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        }
+      ]
+    },
+    {
+      "group": "Mukhyamantri family",
+      "question": "mukhyamantri business scheme",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-008",
+          "name": "Mulkha Mantri Bunkar Saur Urja Yojana"
+        },
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        },
+        {
+          "id": "SOCIAL-002",
+          "name": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana"
+        },
+        {
+          "id": "SOCIAL-003",
+          "name": "CM Handicrafts Pension Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Mukhyamantri family",
+      "question": "mukhya mantri ki loan scheme",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        }
+      ]
+    },
+    {
+      "group": "Mukhyamantri family",
+      "question": "mukhmantri me subsidy milegi kya",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-008",
+          "name": "Mulkha Mantri Bunkar Saur Urja Yojana"
+        },
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        },
+        {
+          "id": "SOCIAL-002",
+          "name": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana"
+        },
+        {
+          "id": "SOCIAL-003",
+          "name": "CM Handicrafts Pension Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Mukhyamantri family",
+      "question": "mukhyamantry me paisa kaise milega",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        }
+      ]
+    },
+    {
+      "group": "Mukhyamantri family",
+      "question": "mukhyamantri wali yojna ka process",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        },
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-008",
+          "name": "Mulkha Mantri Bunkar Saur Urja Yojana"
+        },
+        {
+          "id": "SOCIAL-002",
+          "name": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana"
+        },
+        {
+          "id": "SOCIAL-003",
+          "name": "CM Handicrafts Pension Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Mukhyamantri family",
+      "question": "mukhya mantri scheme ka portal",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-008",
+          "name": "Mulkha Mantri Bunkar Saur Urja Yojana"
+        },
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        },
+        {
+          "id": "SOCIAL-002",
+          "name": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana"
+        },
+        {
+          "id": "SOCIAL-003",
+          "name": "CM Handicrafts Pension Scheme"
+        }
+      ]
+    },
+    {
+      "group": "ODOP family",
+      "question": "ODOP me subsidy kitni hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CREDIT-003",
+          "name": "ODOP Margin Money Scheme"
+        },
+        {
+          "id": "INFRA-003",
+          "name": "ODOP CFC (Common Facility Centres) Scheme"
+        },
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        }
+      ]
+    },
+    {
+      "group": "ODOP family",
+      "question": "ODOP scheme ka loan",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CREDIT-003",
+          "name": "ODOP Margin Money Scheme"
+        },
+        {
+          "id": "INFRA-003",
+          "name": "ODOP CFC (Common Facility Centres) Scheme"
+        },
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        }
+      ]
+    },
+    {
+      "group": "ODOP family",
+      "question": "ODOP me 10 lakh ka fayda",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CREDIT-003",
+          "name": "ODOP Margin Money Scheme"
+        },
+        {
+          "id": "INFRA-003",
+          "name": "ODOP CFC (Common Facility Centres) Scheme"
+        },
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        }
+      ]
+    },
+    {
+      "group": "ODOP family",
+      "question": "ODOP wali yojana kaise milegi",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CREDIT-003",
+          "name": "ODOP Margin Money Scheme"
+        },
+        {
+          "id": "INFRA-003",
+          "name": "ODOP CFC (Common Facility Centres) Scheme"
+        },
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        }
+      ]
+    },
+    {
+      "group": "ODOP family",
+      "question": "ODOP ki scheme batao",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CREDIT-003",
+          "name": "ODOP Margin Money Scheme"
+        },
+        {
+          "id": "INFRA-003",
+          "name": "ODOP CFC (Common Facility Centres) Scheme"
+        },
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        }
+      ]
+    },
+    {
+      "group": "ODOP family",
+      "question": "ODOP me margin money kitni",
+      "status": "REVIEW",
+      "reason": "family phrase resolved without explicit candidate set; intent=CALCULATE; entity=CREDIT-003",
+      "intent": "CALCULATE",
+      "entity": "CREDIT-003",
+      "candidates": []
+    },
+    {
+      "group": "ODOP family",
+      "question": "ODOP CFC kaise milega",
+      "status": "REVIEW",
+      "reason": "family phrase resolved without explicit candidate set; intent=ASK_PROCESS; entity=INFRA-003",
+      "intent": "ASK_PROCESS",
+      "entity": "INFRA-003",
+      "candidates": []
+    },
+    {
+      "group": "ODOP family",
+      "question": "ODOP marketing help chahiye",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "MKT-003",
+          "name": "Marketing Development Assistance (MDA) Scheme"
+        },
+        {
+          "id": "MKT-009",
+          "name": "Financial Assistance for Service Sector Marketing"
+        },
+        {
+          "id": "MKT-010",
+          "name": "Handicraft Marketing Promotion Scheme"
+        }
+      ]
+    },
+    {
+      "group": "ODOP family",
+      "question": "ODOP training scheme kya hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        },
+        {
+          "id": "CAP-003",
+          "name": "Scheme for Training of SC/ST People"
+        },
+        {
+          "id": "CAP-004",
+          "name": "Scheme for Training of OBC People"
+        }
+      ]
+    },
+    {
+      "group": "ODOP family",
+      "question": "ODOP portal kaha hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CREDIT-003",
+          "name": "ODOP Margin Money Scheme"
+        },
+        {
+          "id": "INFRA-003",
+          "name": "ODOP CFC (Common Facility Centres) Scheme"
+        },
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Handloom/Powerloom family",
+      "question": "handloom me subsidy kitni",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "TECH-003",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-007",
+          "name": "Handloom Weavers Electricity Rate Exemption"
+        }
+      ]
+    },
+    {
+      "group": "Handloom/Powerloom family",
+      "question": "handloom ka benefit kya hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "TECH-003",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-007",
+          "name": "Handloom Weavers Electricity Rate Exemption"
+        }
+      ]
+    },
+    {
+      "group": "Handloom/Powerloom family",
+      "question": "handloom ke liye government help",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "TECH-003",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-007",
+          "name": "Handloom Weavers Electricity Rate Exemption"
+        }
+      ]
+    },
+    {
+      "group": "Handloom/Powerloom family",
+      "question": "handloom scheme kaise apply kare",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "TECH-003",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-007",
+          "name": "Handloom Weavers Electricity Rate Exemption"
+        }
+      ]
+    },
+    {
+      "group": "Handloom/Powerloom family",
+      "question": "powerloom me subsidy kitni",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "TECH-003",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-006",
+          "name": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Handloom/Powerloom family",
+      "question": "powerloom ka benefit kya hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "TECH-003",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-006",
+          "name": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Handloom/Powerloom family",
+      "question": "powerloom ke liye loan ya subsidy",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "TECH-003",
+      "candidates": [
+        {
+          "id": "TECH-003",
+          "name": "Textile & Garmenting Policy 2022"
+        },
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-006",
+          "name": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme"
+        },
+        {
+          "id": "TECH-008",
+          "name": "Mulkha Mantri Bunkar Saur Urja Yojana"
+        }
+      ]
+    },
+    {
+      "group": "Handloom/Powerloom family",
+      "question": "powerloom scheme ka portal",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "TECH-003",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-006",
+          "name": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Handloom/Powerloom family",
+      "question": "handloom aur powerloom me help chahiye",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "TECH-003",
+      "candidates": [
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-006",
+          "name": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Handloom/Powerloom family",
+      "question": "bunkar ke liye scheme batao",
+      "status": "REVIEW",
+      "reason": "family phrase resolved without explicit candidate set; intent=INFO_GET; entity=TECH-004",
+      "intent": "INFO_GET",
+      "entity": "TECH-004",
+      "candidates": []
+    },
+    {
+      "group": "Training/Award/Export families",
+      "question": "training scheme me kaise apply kare",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CAP-001",
+      "candidates": [
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        },
+        {
+          "id": "CAP-003",
+          "name": "Scheme for Training of SC/ST People"
+        },
+        {
+          "id": "CAP-004",
+          "name": "Scheme for Training of OBC People"
+        }
+      ]
+    },
+    {
+      "group": "Training/Award/Export families",
+      "question": "training wali yojana batao",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CAP-001",
+      "candidates": [
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        },
+        {
+          "id": "CAP-003",
+          "name": "Scheme for Training of SC/ST People"
+        },
+        {
+          "id": "CAP-004",
+          "name": "Scheme for Training of OBC People"
+        }
+      ]
+    },
+    {
+      "group": "Training/Award/Export families",
+      "question": "training ke liye government scheme",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CAP-001",
+      "candidates": [
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        },
+        {
+          "id": "CAP-003",
+          "name": "Scheme for Training of SC/ST People"
+        },
+        {
+          "id": "CAP-004",
+          "name": "Scheme for Training of OBC People"
+        }
+      ]
+    },
+    {
+      "group": "Training/Award/Export families",
+      "question": "skill training scheme ka process",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CAP-003",
+      "candidates": [
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        },
+        {
+          "id": "CAP-003",
+          "name": "Scheme for Training of SC/ST People"
+        },
+        {
+          "id": "CAP-004",
+          "name": "Scheme for Training of OBC People"
+        }
+      ]
+    },
+    {
+      "group": "Training/Award/Export families",
+      "question": "award ke liye kaise apply kare",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "SOCIAL-004",
+      "candidates": [
+        {
+          "id": "AWARD-001",
+          "name": "U.P. MSME State Award Scheme"
+        },
+        {
+          "id": "AWARD-002",
+          "name": "State Export Award (Uttar Pradesh)"
+        },
+        {
+          "id": "AWARD-003",
+          "name": "Handicrafts Award"
+        },
+        {
+          "id": "AWARD-004",
+          "name": "Sant Kabir Rajya Hathkargha Award"
+        }
+      ]
+    },
+    {
+      "group": "Training/Award/Export families",
+      "question": "award wali scheme batao",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "SOCIAL-004",
+      "candidates": [
+        {
+          "id": "AWARD-001",
+          "name": "U.P. MSME State Award Scheme"
+        },
+        {
+          "id": "AWARD-002",
+          "name": "State Export Award (Uttar Pradesh)"
+        },
+        {
+          "id": "AWARD-003",
+          "name": "Handicrafts Award"
+        },
+        {
+          "id": "AWARD-004",
+          "name": "Sant Kabir Rajya Hathkargha Award"
+        }
+      ]
+    },
+    {
+      "group": "Training/Award/Export families",
+      "question": "state award kaise milega",
+      "status": "REVIEW",
+      "reason": "family phrase resolved without explicit candidate set; intent=ASK_PROCESS; entity=AWARD-001",
+      "intent": "ASK_PROCESS",
+      "entity": "AWARD-001",
+      "candidates": []
+    },
+    {
+      "group": "Training/Award/Export families",
+      "question": "export ke liye government help",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "MKT-001",
+      "candidates": [
+        {
+          "id": "INFRA-005",
+          "name": "Export-Oriented Specific Project Scheme"
+        },
+        {
+          "id": "INFRA-006",
+          "name": "Export Infrastructure Development Scheme (NAVY)"
+        },
+        {
+          "id": "MKT-008",
+          "name": "Export Performance-Based Incentive Scheme"
+        },
+        {
+          "id": "SOCIAL-001",
+          "name": "Export Credit Insurance Support Scheme"
+        },
+        {
+          "id": "AWARD-002",
+          "name": "State Export Award (Uttar Pradesh)"
+        }
+      ]
+    },
+    {
+      "group": "Training/Award/Export families",
+      "question": "export scheme ka benefit",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "MKT-001",
+      "candidates": [
+        {
+          "id": "INFRA-005",
+          "name": "Export-Oriented Specific Project Scheme"
+        },
+        {
+          "id": "INFRA-006",
+          "name": "Export Infrastructure Development Scheme (NAVY)"
+        },
+        {
+          "id": "MKT-008",
+          "name": "Export Performance-Based Incentive Scheme"
+        },
+        {
+          "id": "SOCIAL-001",
+          "name": "Export Credit Insurance Support Scheme"
+        },
+        {
+          "id": "AWARD-002",
+          "name": "State Export Award (Uttar Pradesh)"
+        }
+      ]
+    },
+    {
+      "group": "Training/Award/Export families",
+      "question": "export ke liye subsidy kaise milegi",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "MKT-001",
+      "candidates": [
+        {
+          "id": "INFRA-005",
+          "name": "Export-Oriented Specific Project Scheme"
+        },
+        {
+          "id": "INFRA-006",
+          "name": "Export Infrastructure Development Scheme (NAVY)"
+        },
+        {
+          "id": "MKT-008",
+          "name": "Export Performance-Based Incentive Scheme"
+        },
+        {
+          "id": "SOCIAL-001",
+          "name": "Export Credit Insurance Support Scheme"
+        },
+        {
+          "id": "AWARD-002",
+          "name": "State Export Award (Uttar Pradesh)"
+        }
+      ]
+    },
+    {
+      "group": "Exact",
+      "question": "PMEGP official portal kya hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "ASK_PORTAL",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Exact",
+      "question": "PMEGP me 20 lakh project subsidy kitni milegi?",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Exact",
+      "question": "CM-YUVA me 8 lakh project me margin money kitni?",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "CREDIT-001",
+      "candidates": []
+    },
+    {
+      "group": "Exact",
+      "question": "MYSY me 10 lakh manufacturing project",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "CREDIT-002",
+      "candidates": []
+    },
+    {
+      "group": "Exact",
+      "question": "ODOP Margin Money me 30 lakh project me subsidy",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "CREDIT-003",
+      "candidates": []
+    },
+    {
+      "group": "Exact",
+      "question": "ODOP CFC me 10 crore project ka state share",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "INFRA-003",
+      "candidates": []
+    },
+    {
+      "group": "Exact",
+      "question": "MSE-CDP me 10 crore CFC general project",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "INFRA-004",
+      "candidates": []
+    },
+    {
+      "group": "Exact",
+      "question": "U.P. Technology Upgradation Scheme me subsidy",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "TECH-002",
+      "candidates": []
+    },
+    {
+      "group": "Exact",
+      "question": "Marketing Development Assistance (MDA) Scheme ka process",
+      "status": "PASS",
+      "reason": "",
+      "intent": "ASK_PROCESS",
+      "entity": "MKT-003",
+      "candidates": []
+    },
+    {
+      "group": "Exact",
+      "question": "Udyam Registration documents kya chahiye",
+      "status": "PASS",
+      "reason": "",
+      "intent": "LIST_DOCUMENTS",
+      "entity": "FORM-002",
+      "candidates": []
+    },
+    {
+      "group": "Comparison",
+      "question": "ODOP vs PMEGP",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_COMPARISON_TARGET",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CREDIT-003",
+          "name": "ODOP Margin Money Scheme"
+        },
+        {
+          "id": "INFRA-003",
+          "name": "ODOP CFC (Common Facility Centres) Scheme"
+        },
+        {
+          "id": "MKT-004",
+          "name": "ODPMDA Scheme"
+        },
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Comparison",
+      "question": "ODOP aur PMEGP mein kya antar hai?",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_COMPARISON_TARGET",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CREDIT-003",
+          "name": "ODOP Margin Money Scheme"
+        },
+        {
+          "id": "INFRA-003",
+          "name": "ODOP CFC (Common Facility Centres) Scheme"
+        },
+        {
+          "id": "MKT-004",
+          "name": "ODPMDA Scheme"
+        },
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Comparison",
+      "question": "ODOP vs Mukhmantri",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_COMPARISON_TARGET",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CREDIT-003",
+          "name": "ODOP Margin Money Scheme"
+        },
+        {
+          "id": "INFRA-003",
+          "name": "ODOP CFC (Common Facility Centres) Scheme"
+        },
+        {
+          "id": "MKT-004",
+          "name": "ODPMDA Scheme"
+        },
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Comparison",
+      "question": "ODOP aur Mukhya Mantri mein kya antar hai?",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_COMPARISON_TARGET",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CREDIT-003",
+          "name": "ODOP Margin Money Scheme"
+        },
+        {
+          "id": "INFRA-003",
+          "name": "ODOP CFC (Common Facility Centres) Scheme"
+        },
+        {
+          "id": "MKT-004",
+          "name": "ODPMDA Scheme"
+        },
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Comparison",
+      "question": "PMEGP vs MUDRA",
+      "status": "PASS",
+      "reason": "",
+      "intent": "COMPARE_SCHEMES",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Comparison",
+      "question": "PMEGP aur MYSY mein kya fark hai?",
+      "status": "PASS",
+      "reason": "",
+      "intent": "COMPARE_SCHEMES",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Comparison",
+      "question": "CM-YUVA vs MYSY compare karo",
+      "status": "PASS",
+      "reason": "",
+      "intent": "COMPARE_SCHEMES",
+      "entity": "CREDIT-001",
+      "candidates": []
+    },
+    {
+      "group": "Comparison",
+      "question": "ODOP Margin Money vs PMEGP",
+      "status": "PASS",
+      "reason": "",
+      "intent": "COMPARE_SCHEMES",
+      "entity": "CREDIT-003",
+      "candidates": [
+        {
+          "id": "CREDIT-003",
+          "name": "ODOP Margin Money Scheme"
+        },
+        {
+          "id": "INFRA-003",
+          "name": "ODOP CFC (Common Facility Centres) Scheme"
+        },
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Comparison",
+      "question": "MYSY aur CM-YUVA ki tulna karo",
+      "status": "PASS",
+      "reason": "",
+      "intent": "COMPARE_SCHEMES",
+      "entity": "CREDIT-002",
+      "candidates": []
+    },
+    {
+      "group": "Comparison",
+      "question": "Powerloom vs Handloom scheme",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_COMPARISON_TARGET",
+      "entity": "TECH-003",
+      "candidates": [
+        {
+          "id": "TECH-003",
+          "name": "Textile & Garmenting Policy 2022"
+        },
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-006",
+          "name": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme"
+        },
+        {
+          "id": "TECH-008",
+          "name": "Mulkha Mantri Bunkar Saur Urja Yojana"
+        }
+      ]
+    },
+    {
+      "group": "Generic",
+      "question": "10 lakh ka loan chahiye",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-005",
+          "name": "Pradhan Mantri MUDRA Yojana (MUDRA)"
+        }
+      ]
+    },
+    {
+      "group": "Generic",
+      "question": "business ke liye government help",
+      "status": "PASS",
+      "reason": "",
+      "intent": "LOW_CONFIDENCE_CATEGORY_QUERY",
+      "entity": "",
+      "candidates": []
+    },
+    {
+      "group": "Generic",
+      "question": "mujhe subsidy chahiye",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "FORM-003",
+      "candidates": []
+    },
+    {
+      "group": "Generic",
+      "question": "loan kaise milega",
+      "status": "PASS",
+      "reason": "",
+      "intent": "ASK_PROCESS",
+      "entity": "TECH-004",
+      "candidates": []
+    },
+    {
+      "group": "Generic",
+      "question": "small business ke liye paisa chahiye",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "FORM-001",
+      "candidates": [
+        {
+          "id": "TECH-001",
+          "name": "UP MSME Promotion Policy 2022"
+        },
+        {
+          "id": "INFRA-004",
+          "name": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme)"
+        },
+        {
+          "id": "FORM-001",
+          "name": "MSME Classification"
+        }
+      ]
+    },
+    {
+      "group": "Generic",
+      "question": "mahila ke liye business scheme batao",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "TECH-001",
+          "name": "UP MSME Promotion Policy 2022"
+        },
+        {
+          "id": "TECH-002",
+          "name": "U.P. Technology Upgradation Scheme"
+        },
+        {
+          "id": "TECH-003",
+          "name": "Textile & Garmenting Policy 2022"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-006",
+          "name": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme"
+        },
+        {
+          "id": "TECH-008",
+          "name": "Mulkha Mantri Bunkar Saur Urja Yojana"
+        }
+      ]
+    },
+    {
+      "group": "Generic",
+      "question": "35 saal ki age me loan chahiye",
+      "status": "PASS",
+      "reason": "",
+      "intent": "RECOMMEND_SCHEME",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "TECH-003",
+          "name": "Textile & Garmenting Policy 2022"
+        },
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        },
+        {
+          "id": "CREDIT-004",
+          "name": "Prime Minister's Employment Generation Programme (PMEGP)"
+        },
+        {
+          "id": "CREDIT-005",
+          "name": "Pradhan Mantri MUDRA Yojana (MUDRA)"
+        },
+        {
+          "id": "FORM-003",
+          "name": "Udyam Assist Platform"
+        }
+      ]
+    },
+    {
+      "group": "Generic",
+      "question": "naya business shuru karna hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "LOW_CONFIDENCE_CATEGORY_QUERY",
+      "entity": "",
+      "candidates": []
+    },
+    {
+      "group": "Generic",
+      "question": "government scheme for business",
+      "status": "PASS",
+      "reason": "",
+      "intent": "INFO_GET",
+      "entity": "MKT-011",
+      "candidates": []
+    },
+    {
+      "group": "Generic",
+      "question": "paisa chahiye business ke liye",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "FORM-003",
+      "candidates": []
+    },
+    {
+      "group": "Process/Docs/Portal",
+      "question": "PMEGP ka portal kaha milega",
+      "status": "PASS",
+      "reason": "",
+      "intent": "ASK_PORTAL",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Process/Docs/Portal",
+      "question": "PMEGP pe apply kaise karu",
+      "status": "PASS",
+      "reason": "",
+      "intent": "ASK_PROCESS",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Process/Docs/Portal",
+      "question": "PMEGP ke papers kya lagenge",
+      "status": "PASS",
+      "reason": "",
+      "intent": "LIST_DOCUMENTS",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Process/Docs/Portal",
+      "question": "CM YUVA ka process batao",
+      "status": "PASS",
+      "reason": "",
+      "intent": "ASK_PROCESS",
+      "entity": "CREDIT-001",
+      "candidates": []
+    },
+    {
+      "group": "Process/Docs/Portal",
+      "question": "CM YUVA ka website kya hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "ASK_PORTAL",
+      "entity": "CREDIT-001",
+      "candidates": []
+    },
+    {
+      "group": "Process/Docs/Portal",
+      "question": "MYSY me documents kya chahiye",
+      "status": "PASS",
+      "reason": "",
+      "intent": "LIST_DOCUMENTS",
+      "entity": "CREDIT-002",
+      "candidates": []
+    },
+    {
+      "group": "Process/Docs/Portal",
+      "question": "MYSY apply kaha hota hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "ASK_PROCESS",
+      "entity": "CREDIT-002",
+      "candidates": []
+    },
+    {
+      "group": "Process/Docs/Portal",
+      "question": "ODOP Margin Money ka official portal",
+      "status": "PASS",
+      "reason": "",
+      "intent": "INFO_GET",
+      "entity": "CREDIT-003",
+      "candidates": []
+    },
+    {
+      "group": "Process/Docs/Portal",
+      "question": "ODOP CFC ka process kya hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "DEFINE_CONCEPT",
+      "entity": "INFRA-003",
+      "candidates": []
+    },
+    {
+      "group": "Process/Docs/Portal",
+      "question": "MSE CDP me application kaise kare",
+      "status": "PASS",
+      "reason": "",
+      "intent": "ASK_PROCESS",
+      "entity": "INFRA-004",
+      "candidates": []
+    },
+    {
+      "group": "Typos/Variants",
+      "question": "pmeegp loan",
+      "status": "PASS",
+      "reason": "",
+      "intent": "INFO_GET",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Typos/Variants",
+      "question": "pm egp subsidy",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Typos/Variants",
+      "question": "mudrra loan kitna",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "CREDIT-005",
+      "candidates": []
+    },
+    {
+      "group": "Typos/Variants",
+      "question": "muda yojna kya hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "DEFINE_CONCEPT",
+      "entity": "CREDIT-005",
+      "candidates": []
+    },
+    {
+      "group": "Typos/Variants",
+      "question": "cm yuva 8 lakh margin money",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "CREDIT-001",
+      "candidates": []
+    },
+    {
+      "group": "Typos/Variants",
+      "question": "cmyuva me loan kitna",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        }
+      ]
+    },
+    {
+      "group": "Typos/Variants",
+      "question": "mukhyamantri yuva me loan",
+      "status": "PASS",
+      "reason": "",
+      "intent": "INFO_GET",
+      "entity": "CREDIT-001",
+      "candidates": []
+    },
+    {
+      "group": "Typos/Variants",
+      "question": "mukhya mantri me loan",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        }
+      ]
+    },
+    {
+      "group": "Typos/Variants",
+      "question": "odop margin moni subsidy",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "CREDIT-003",
+      "candidates": []
+    },
+    {
+      "group": "Typos/Variants",
+      "question": "mse cdp cfc funding",
+      "status": "PASS",
+      "reason": "",
+      "intent": "CALCULATE",
+      "entity": "INFRA-004",
+      "candidates": []
+    },
+    {
+      "group": "Human mixed",
+      "question": "bhai pehle kya karu PMEGP lena hai",
+      "status": "PASS",
+      "reason": "",
+      "intent": "INFO_GET",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Human mixed",
+      "question": "mujhe 20 lakh chahiye subsidy bhi chahiye",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "TECH-002",
+          "name": "U.P. Technology Upgradation Scheme"
+        },
+        {
+          "id": "TECH-003",
+          "name": "Textile & Garmenting Policy 2022"
+        },
+        {
+          "id": "TECH-004",
+          "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana"
+        },
+        {
+          "id": "TECH-008",
+          "name": "Mulkha Mantri Bunkar Saur Urja Yojana"
+        },
+        {
+          "id": "MKT-001",
+          "name": "Gateway Port Scheme"
+        },
+        {
+          "id": "MKT-002",
+          "name": "Air Freight Rationalization Scheme"
+        }
+      ]
+    },
+    {
+      "group": "Human mixed",
+      "question": "mere paas GST nahi hai loan kaise milega",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "TECH-003",
+          "name": "Textile & Garmenting Policy 2022"
+        },
+        {
+          "id": "CREDIT-001",
+          "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)"
+        },
+        {
+          "id": "CREDIT-002",
+          "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)"
+        },
+        {
+          "id": "CREDIT-004",
+          "name": "Prime Minister's Employment Generation Programme (PMEGP)"
+        },
+        {
+          "id": "CREDIT-005",
+          "name": "Pradhan Mantri MUDRA Yojana (MUDRA)"
+        },
+        {
+          "id": "FORM-003",
+          "name": "Udyam Assist Platform"
+        }
+      ]
+    },
+    {
+      "group": "Human mixed",
+      "question": "Udyam nahi hai to business loan milega?",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "FORM-002",
+      "candidates": [
+        {
+          "id": "FORM-003",
+          "name": "Udyam Assist Platform"
+        },
+        {
+          "id": "FORM-002",
+          "name": "Udyam Registration"
+        }
+      ]
+    },
+    {
+      "group": "Human mixed",
+      "question": "agent lagana padega kya PMEGP me",
+      "status": "PASS",
+      "reason": "",
+      "intent": "INFO_GET",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Human mixed",
+      "question": "bank account nahi hai ab kya karu",
+      "status": "PASS",
+      "reason": "",
+      "intent": "UNKNOWN",
+      "entity": "",
+      "candidates": []
+    },
+    {
+      "group": "Human mixed",
+      "question": "pehle PMEGP liya tha dobara milega?",
+      "status": "PASS",
+      "reason": "",
+      "intent": "INFO_GET",
+      "entity": "CREDIT-004",
+      "candidates": []
+    },
+    {
+      "group": "Human mixed",
+      "question": "ek se zyada scheme le sakte hain kya",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "TECH-001",
+          "name": "UP MSME Promotion Policy 2022"
+        },
+        {
+          "id": "TECH-002",
+          "name": "U.P. Technology Upgradation Scheme"
+        },
+        {
+          "id": "TECH-003",
+          "name": "Textile & Garmenting Policy 2022"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-006",
+          "name": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme"
+        },
+        {
+          "id": "TECH-008",
+          "name": "Mulkha Mantri Bunkar Saur Urja Yojana"
+        }
+      ]
+    },
+    {
+      "group": "Human mixed",
+      "question": "training me paisa milta hai kya",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "CAP-001",
+      "candidates": [
+        {
+          "id": "CAP-002",
+          "name": "ODOP Training and Toolkit Scheme"
+        },
+        {
+          "id": "CAP-003",
+          "name": "Scheme for Training of SC/ST People"
+        },
+        {
+          "id": "CAP-004",
+          "name": "Scheme for Training of OBC People"
+        }
+      ]
+    },
+    {
+      "group": "Human mixed",
+      "question": "government scheme ka benefit kaise choose karu",
+      "status": "PASS",
+      "reason": "",
+      "intent": "AMBIGUOUS_SCHEME_MATCH",
+      "entity": "",
+      "candidates": [
+        {
+          "id": "TECH-001",
+          "name": "UP MSME Promotion Policy 2022"
+        },
+        {
+          "id": "TECH-002",
+          "name": "U.P. Technology Upgradation Scheme"
+        },
+        {
+          "id": "TECH-003",
+          "name": "Textile & Garmenting Policy 2022"
+        },
+        {
+          "id": "TECH-005",
+          "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme"
+        },
+        {
+          "id": "TECH-006",
+          "name": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme"
+        },
+        {
+          "id": "TECH-008",
+          "name": "Mulkha Mantri Bunkar Saur Urja Yojana"
+        }
+      ]
+    }
+  ],
+  "note": "Natural-language audit. REVIEW means the phrase routed meaningfully but did not prove a specific ambiguity candidate set; FAIL is reserved for unsafe/error routing."
+}

@@ -1,0 +1,2131 @@
+{
+  "schema_version": "1.0",
+  "record_count": 55,
+  "case_count": 354,
+  "cases": [
+    {
+      "id": "TECH-001-EXACT-INFO",
+      "record_id": "TECH-001",
+      "kind": "exact_info",
+      "query": "UP MSME Promotion Policy 2022 kya hai"
+    },
+    {
+      "id": "TECH-001-PORTAL",
+      "record_id": "TECH-001",
+      "kind": "portal",
+      "query": "UP MSME Promotion Policy 2022 official portal kya hai"
+    },
+    {
+      "id": "TECH-001-PROCESS",
+      "record_id": "TECH-001",
+      "kind": "process",
+      "query": "UP MSME Promotion Policy 2022 apply kaise kare"
+    },
+    {
+      "id": "TECH-001-ELIG",
+      "record_id": "TECH-001",
+      "kind": "eligibility",
+      "query": "UP MSME Promotion Policy 2022 ke liye kaun eligible hai"
+    },
+    {
+      "id": "TECH-001-DOCS",
+      "record_id": "TECH-001",
+      "kind": "documents",
+      "query": "UP MSME Promotion Policy 2022 ke documents kya chahiye"
+    },
+    {
+      "id": "TECH-001-CALC-NEEDS",
+      "record_id": "TECH-001",
+      "kind": "calc_missing",
+      "query": "UP MSME Promotion Policy 2022 calculation batao"
+    },
+    {
+      "id": "TECH-001-CALC-NUM",
+      "record_id": "TECH-001",
+      "kind": "calc_numeric",
+      "query": "UP MSME Promotion Policy 2022 me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "TECH-002-EXACT-INFO",
+      "record_id": "TECH-002",
+      "kind": "exact_info",
+      "query": "U.P. Technology Upgradation Scheme kya hai"
+    },
+    {
+      "id": "TECH-002-PORTAL",
+      "record_id": "TECH-002",
+      "kind": "portal",
+      "query": "U.P. Technology Upgradation Scheme official portal kya hai"
+    },
+    {
+      "id": "TECH-002-PROCESS",
+      "record_id": "TECH-002",
+      "kind": "process",
+      "query": "U.P. Technology Upgradation Scheme apply kaise kare"
+    },
+    {
+      "id": "TECH-002-ELIG",
+      "record_id": "TECH-002",
+      "kind": "eligibility",
+      "query": "U.P. Technology Upgradation Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "TECH-002-DOCS",
+      "record_id": "TECH-002",
+      "kind": "documents",
+      "query": "U.P. Technology Upgradation Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "TECH-002-CALC-NEEDS",
+      "record_id": "TECH-002",
+      "kind": "calc_missing",
+      "query": "U.P. Technology Upgradation Scheme calculation batao"
+    },
+    {
+      "id": "TECH-002-CALC-NUM",
+      "record_id": "TECH-002",
+      "kind": "calc_numeric",
+      "query": "U.P. Technology Upgradation Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "TECH-003-EXACT-INFO",
+      "record_id": "TECH-003",
+      "kind": "exact_info",
+      "query": "Textile & Garmenting Policy 2022 kya hai"
+    },
+    {
+      "id": "TECH-003-PORTAL",
+      "record_id": "TECH-003",
+      "kind": "portal",
+      "query": "Textile & Garmenting Policy 2022 official portal kya hai"
+    },
+    {
+      "id": "TECH-003-PROCESS",
+      "record_id": "TECH-003",
+      "kind": "process",
+      "query": "Textile & Garmenting Policy 2022 apply kaise kare"
+    },
+    {
+      "id": "TECH-003-ELIG",
+      "record_id": "TECH-003",
+      "kind": "eligibility",
+      "query": "Textile & Garmenting Policy 2022 ke liye kaun eligible hai"
+    },
+    {
+      "id": "TECH-003-DOCS",
+      "record_id": "TECH-003",
+      "kind": "documents",
+      "query": "Textile & Garmenting Policy 2022 ke documents kya chahiye"
+    },
+    {
+      "id": "TECH-003-CALC-NEEDS",
+      "record_id": "TECH-003",
+      "kind": "calc_missing",
+      "query": "Textile & Garmenting Policy 2022 calculation batao"
+    },
+    {
+      "id": "TECH-003-CALC-NUM",
+      "record_id": "TECH-003",
+      "kind": "calc_numeric",
+      "query": "Textile & Garmenting Policy 2022 me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "TECH-004-EXACT-INFO",
+      "record_id": "TECH-004",
+      "kind": "exact_info",
+      "query": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana kya hai"
+    },
+    {
+      "id": "TECH-004-PORTAL",
+      "record_id": "TECH-004",
+      "kind": "portal",
+      "query": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana official portal kya hai"
+    },
+    {
+      "id": "TECH-004-PROCESS",
+      "record_id": "TECH-004",
+      "kind": "process",
+      "query": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana apply kaise kare"
+    },
+    {
+      "id": "TECH-004-ELIG",
+      "record_id": "TECH-004",
+      "kind": "eligibility",
+      "query": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana ke liye kaun eligible hai"
+    },
+    {
+      "id": "TECH-004-DOCS",
+      "record_id": "TECH-004",
+      "kind": "documents",
+      "query": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana ke documents kya chahiye"
+    },
+    {
+      "id": "TECH-004-CALC-NEEDS",
+      "record_id": "TECH-004",
+      "kind": "calc_missing",
+      "query": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana calculation batao"
+    },
+    {
+      "id": "TECH-004-CALC-NUM",
+      "record_id": "TECH-004",
+      "kind": "calc_numeric",
+      "query": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "TECH-005-EXACT-INFO",
+      "record_id": "TECH-005",
+      "kind": "exact_info",
+      "query": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme kya hai"
+    },
+    {
+      "id": "TECH-005-PORTAL",
+      "record_id": "TECH-005",
+      "kind": "portal",
+      "query": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme official portal kya hai"
+    },
+    {
+      "id": "TECH-005-PROCESS",
+      "record_id": "TECH-005",
+      "kind": "process",
+      "query": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme apply kaise kare"
+    },
+    {
+      "id": "TECH-005-ELIG",
+      "record_id": "TECH-005",
+      "kind": "eligibility",
+      "query": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "TECH-005-DOCS",
+      "record_id": "TECH-005",
+      "kind": "documents",
+      "query": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "TECH-005-CALC-NEEDS",
+      "record_id": "TECH-005",
+      "kind": "calc_missing",
+      "query": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme calculation batao"
+    },
+    {
+      "id": "TECH-005-CALC-NUM",
+      "record_id": "TECH-005",
+      "kind": "calc_numeric",
+      "query": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "TECH-006-EXACT-INFO",
+      "record_id": "TECH-006",
+      "kind": "exact_info",
+      "query": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme kya hai"
+    },
+    {
+      "id": "TECH-006-PORTAL",
+      "record_id": "TECH-006",
+      "kind": "portal",
+      "query": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme official portal kya hai"
+    },
+    {
+      "id": "TECH-006-PROCESS",
+      "record_id": "TECH-006",
+      "kind": "process",
+      "query": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme apply kaise kare"
+    },
+    {
+      "id": "TECH-006-ELIG",
+      "record_id": "TECH-006",
+      "kind": "eligibility",
+      "query": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "TECH-006-DOCS",
+      "record_id": "TECH-006",
+      "kind": "documents",
+      "query": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "TECH-006-CALC-NEEDS",
+      "record_id": "TECH-006",
+      "kind": "calc_missing",
+      "query": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme calculation batao"
+    },
+    {
+      "id": "TECH-006-CALC-NUM",
+      "record_id": "TECH-006",
+      "kind": "calc_numeric",
+      "query": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "TECH-007-EXACT-INFO",
+      "record_id": "TECH-007",
+      "kind": "exact_info",
+      "query": "Handloom Weavers Electricity Rate Exemption kya hai"
+    },
+    {
+      "id": "TECH-007-PORTAL",
+      "record_id": "TECH-007",
+      "kind": "portal",
+      "query": "Handloom Weavers Electricity Rate Exemption official portal kya hai"
+    },
+    {
+      "id": "TECH-007-PROCESS",
+      "record_id": "TECH-007",
+      "kind": "process",
+      "query": "Handloom Weavers Electricity Rate Exemption apply kaise kare"
+    },
+    {
+      "id": "TECH-007-ELIG",
+      "record_id": "TECH-007",
+      "kind": "eligibility",
+      "query": "Handloom Weavers Electricity Rate Exemption ke liye kaun eligible hai"
+    },
+    {
+      "id": "TECH-007-DOCS",
+      "record_id": "TECH-007",
+      "kind": "documents",
+      "query": "Handloom Weavers Electricity Rate Exemption ke documents kya chahiye"
+    },
+    {
+      "id": "TECH-008-EXACT-INFO",
+      "record_id": "TECH-008",
+      "kind": "exact_info",
+      "query": "Mulkha Mantri Bunkar Saur Urja Yojana kya hai"
+    },
+    {
+      "id": "TECH-008-PORTAL",
+      "record_id": "TECH-008",
+      "kind": "portal",
+      "query": "Mulkha Mantri Bunkar Saur Urja Yojana official portal kya hai"
+    },
+    {
+      "id": "TECH-008-PROCESS",
+      "record_id": "TECH-008",
+      "kind": "process",
+      "query": "Mulkha Mantri Bunkar Saur Urja Yojana apply kaise kare"
+    },
+    {
+      "id": "TECH-008-ELIG",
+      "record_id": "TECH-008",
+      "kind": "eligibility",
+      "query": "Mulkha Mantri Bunkar Saur Urja Yojana ke liye kaun eligible hai"
+    },
+    {
+      "id": "TECH-008-DOCS",
+      "record_id": "TECH-008",
+      "kind": "documents",
+      "query": "Mulkha Mantri Bunkar Saur Urja Yojana ke documents kya chahiye"
+    },
+    {
+      "id": "TECH-008-CALC-NEEDS",
+      "record_id": "TECH-008",
+      "kind": "calc_missing",
+      "query": "Mulkha Mantri Bunkar Saur Urja Yojana calculation batao"
+    },
+    {
+      "id": "TECH-008-CALC-NUM",
+      "record_id": "TECH-008",
+      "kind": "calc_numeric",
+      "query": "Mulkha Mantri Bunkar Saur Urja Yojana me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "CREDIT-001-EXACT-INFO",
+      "record_id": "CREDIT-001",
+      "kind": "exact_info",
+      "query": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) kya hai"
+    },
+    {
+      "id": "CREDIT-001-PORTAL",
+      "record_id": "CREDIT-001",
+      "kind": "portal",
+      "query": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) official portal kya hai"
+    },
+    {
+      "id": "CREDIT-001-PROCESS",
+      "record_id": "CREDIT-001",
+      "kind": "process",
+      "query": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) apply kaise kare"
+    },
+    {
+      "id": "CREDIT-001-ELIG",
+      "record_id": "CREDIT-001",
+      "kind": "eligibility",
+      "query": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) ke liye kaun eligible hai"
+    },
+    {
+      "id": "CREDIT-001-DOCS",
+      "record_id": "CREDIT-001",
+      "kind": "documents",
+      "query": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) ke documents kya chahiye"
+    },
+    {
+      "id": "CREDIT-001-CALC-NEEDS",
+      "record_id": "CREDIT-001",
+      "kind": "calc_missing",
+      "query": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) calculation batao"
+    },
+    {
+      "id": "CREDIT-001-CALC-NUM",
+      "record_id": "CREDIT-001",
+      "kind": "calc_numeric",
+      "query": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA) me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "CREDIT-002-EXACT-INFO",
+      "record_id": "CREDIT-002",
+      "kind": "exact_info",
+      "query": "Mukhyamantri Yuva Swarozgar Yojana (MYSY) kya hai"
+    },
+    {
+      "id": "CREDIT-002-PORTAL",
+      "record_id": "CREDIT-002",
+      "kind": "portal",
+      "query": "Mukhyamantri Yuva Swarozgar Yojana (MYSY) official portal kya hai"
+    },
+    {
+      "id": "CREDIT-002-PROCESS",
+      "record_id": "CREDIT-002",
+      "kind": "process",
+      "query": "Mukhyamantri Yuva Swarozgar Yojana (MYSY) apply kaise kare"
+    },
+    {
+      "id": "CREDIT-002-ELIG",
+      "record_id": "CREDIT-002",
+      "kind": "eligibility",
+      "query": "Mukhyamantri Yuva Swarozgar Yojana (MYSY) ke liye kaun eligible hai"
+    },
+    {
+      "id": "CREDIT-002-DOCS",
+      "record_id": "CREDIT-002",
+      "kind": "documents",
+      "query": "Mukhyamantri Yuva Swarozgar Yojana (MYSY) ke documents kya chahiye"
+    },
+    {
+      "id": "CREDIT-002-CALC-NEEDS",
+      "record_id": "CREDIT-002",
+      "kind": "calc_missing",
+      "query": "Mukhyamantri Yuva Swarozgar Yojana (MYSY) calculation batao"
+    },
+    {
+      "id": "CREDIT-002-CALC-NUM",
+      "record_id": "CREDIT-002",
+      "kind": "calc_numeric",
+      "query": "Mukhyamantri Yuva Swarozgar Yojana (MYSY) me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "CREDIT-003-EXACT-INFO",
+      "record_id": "CREDIT-003",
+      "kind": "exact_info",
+      "query": "ODOP Margin Money Scheme kya hai"
+    },
+    {
+      "id": "CREDIT-003-PORTAL",
+      "record_id": "CREDIT-003",
+      "kind": "portal",
+      "query": "ODOP Margin Money Scheme official portal kya hai"
+    },
+    {
+      "id": "CREDIT-003-PROCESS",
+      "record_id": "CREDIT-003",
+      "kind": "process",
+      "query": "ODOP Margin Money Scheme apply kaise kare"
+    },
+    {
+      "id": "CREDIT-003-ELIG",
+      "record_id": "CREDIT-003",
+      "kind": "eligibility",
+      "query": "ODOP Margin Money Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "CREDIT-003-DOCS",
+      "record_id": "CREDIT-003",
+      "kind": "documents",
+      "query": "ODOP Margin Money Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "CREDIT-003-CALC-NEEDS",
+      "record_id": "CREDIT-003",
+      "kind": "calc_missing",
+      "query": "ODOP Margin Money Scheme calculation batao"
+    },
+    {
+      "id": "CREDIT-003-CALC-NUM",
+      "record_id": "CREDIT-003",
+      "kind": "calc_numeric",
+      "query": "ODOP Margin Money Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "CREDIT-004-EXACT-INFO",
+      "record_id": "CREDIT-004",
+      "kind": "exact_info",
+      "query": "Prime Minister's Employment Generation Programme (PMEGP) kya hai"
+    },
+    {
+      "id": "CREDIT-004-PORTAL",
+      "record_id": "CREDIT-004",
+      "kind": "portal",
+      "query": "Prime Minister's Employment Generation Programme (PMEGP) official portal kya hai"
+    },
+    {
+      "id": "CREDIT-004-PROCESS",
+      "record_id": "CREDIT-004",
+      "kind": "process",
+      "query": "Prime Minister's Employment Generation Programme (PMEGP) apply kaise kare"
+    },
+    {
+      "id": "CREDIT-004-ELIG",
+      "record_id": "CREDIT-004",
+      "kind": "eligibility",
+      "query": "Prime Minister's Employment Generation Programme (PMEGP) ke liye kaun eligible hai"
+    },
+    {
+      "id": "CREDIT-004-DOCS",
+      "record_id": "CREDIT-004",
+      "kind": "documents",
+      "query": "Prime Minister's Employment Generation Programme (PMEGP) ke documents kya chahiye"
+    },
+    {
+      "id": "CREDIT-004-CALC-NEEDS",
+      "record_id": "CREDIT-004",
+      "kind": "calc_missing",
+      "query": "Prime Minister's Employment Generation Programme (PMEGP) calculation batao"
+    },
+    {
+      "id": "CREDIT-004-CALC-NUM",
+      "record_id": "CREDIT-004",
+      "kind": "calc_numeric",
+      "query": "Prime Minister's Employment Generation Programme (PMEGP) me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "INFRA-001-EXACT-INFO",
+      "record_id": "INFRA-001",
+      "kind": "exact_info",
+      "query": "PLEDGE Scheme kya hai"
+    },
+    {
+      "id": "INFRA-001-PORTAL",
+      "record_id": "INFRA-001",
+      "kind": "portal",
+      "query": "PLEDGE Scheme official portal kya hai"
+    },
+    {
+      "id": "INFRA-001-PROCESS",
+      "record_id": "INFRA-001",
+      "kind": "process",
+      "query": "PLEDGE Scheme apply kaise kare"
+    },
+    {
+      "id": "INFRA-001-ELIG",
+      "record_id": "INFRA-001",
+      "kind": "eligibility",
+      "query": "PLEDGE Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "INFRA-001-DOCS",
+      "record_id": "INFRA-001",
+      "kind": "documents",
+      "query": "PLEDGE Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "INFRA-001-CALC-NEEDS",
+      "record_id": "INFRA-001",
+      "kind": "calc_missing",
+      "query": "PLEDGE Scheme calculation batao"
+    },
+    {
+      "id": "INFRA-001-CALC-NUM",
+      "record_id": "INFRA-001",
+      "kind": "calc_numeric",
+      "query": "PLEDGE Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "INFRA-002-EXACT-INFO",
+      "record_id": "INFRA-002",
+      "kind": "exact_info",
+      "query": "Industrial Estate Management Policy kya hai"
+    },
+    {
+      "id": "INFRA-002-PORTAL",
+      "record_id": "INFRA-002",
+      "kind": "portal",
+      "query": "Industrial Estate Management Policy official portal kya hai"
+    },
+    {
+      "id": "INFRA-002-PROCESS",
+      "record_id": "INFRA-002",
+      "kind": "process",
+      "query": "Industrial Estate Management Policy apply kaise kare"
+    },
+    {
+      "id": "INFRA-002-ELIG",
+      "record_id": "INFRA-002",
+      "kind": "eligibility",
+      "query": "Industrial Estate Management Policy ke liye kaun eligible hai"
+    },
+    {
+      "id": "INFRA-002-DOCS",
+      "record_id": "INFRA-002",
+      "kind": "documents",
+      "query": "Industrial Estate Management Policy ke documents kya chahiye"
+    },
+    {
+      "id": "INFRA-003-EXACT-INFO",
+      "record_id": "INFRA-003",
+      "kind": "exact_info",
+      "query": "ODOP CFC (Common Facility Centres) Scheme kya hai"
+    },
+    {
+      "id": "INFRA-003-PORTAL",
+      "record_id": "INFRA-003",
+      "kind": "portal",
+      "query": "ODOP CFC (Common Facility Centres) Scheme official portal kya hai"
+    },
+    {
+      "id": "INFRA-003-PROCESS",
+      "record_id": "INFRA-003",
+      "kind": "process",
+      "query": "ODOP CFC (Common Facility Centres) Scheme apply kaise kare"
+    },
+    {
+      "id": "INFRA-003-ELIG",
+      "record_id": "INFRA-003",
+      "kind": "eligibility",
+      "query": "ODOP CFC (Common Facility Centres) Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "INFRA-003-DOCS",
+      "record_id": "INFRA-003",
+      "kind": "documents",
+      "query": "ODOP CFC (Common Facility Centres) Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "INFRA-003-CALC-NEEDS",
+      "record_id": "INFRA-003",
+      "kind": "calc_missing",
+      "query": "ODOP CFC (Common Facility Centres) Scheme calculation batao"
+    },
+    {
+      "id": "INFRA-003-CALC-NUM",
+      "record_id": "INFRA-003",
+      "kind": "calc_numeric",
+      "query": "ODOP CFC (Common Facility Centres) Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "INFRA-004-EXACT-INFO",
+      "record_id": "INFRA-004",
+      "kind": "exact_info",
+      "query": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme) kya hai"
+    },
+    {
+      "id": "INFRA-004-PORTAL",
+      "record_id": "INFRA-004",
+      "kind": "portal",
+      "query": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme) official portal kya hai"
+    },
+    {
+      "id": "INFRA-004-PROCESS",
+      "record_id": "INFRA-004",
+      "kind": "process",
+      "query": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme) apply kaise kare"
+    },
+    {
+      "id": "INFRA-004-ELIG",
+      "record_id": "INFRA-004",
+      "kind": "eligibility",
+      "query": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme) ke liye kaun eligible hai"
+    },
+    {
+      "id": "INFRA-004-DOCS",
+      "record_id": "INFRA-004",
+      "kind": "documents",
+      "query": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme) ke documents kya chahiye"
+    },
+    {
+      "id": "INFRA-004-CALC-NEEDS",
+      "record_id": "INFRA-004",
+      "kind": "calc_missing",
+      "query": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme) calculation batao"
+    },
+    {
+      "id": "INFRA-004-CALC-NUM",
+      "record_id": "INFRA-004",
+      "kind": "calc_numeric",
+      "query": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme) me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "INFRA-005-EXACT-INFO",
+      "record_id": "INFRA-005",
+      "kind": "exact_info",
+      "query": "Export-Oriented Specific Project Scheme kya hai"
+    },
+    {
+      "id": "INFRA-005-PORTAL",
+      "record_id": "INFRA-005",
+      "kind": "portal",
+      "query": "Export-Oriented Specific Project Scheme official portal kya hai"
+    },
+    {
+      "id": "INFRA-005-PROCESS",
+      "record_id": "INFRA-005",
+      "kind": "process",
+      "query": "Export-Oriented Specific Project Scheme apply kaise kare"
+    },
+    {
+      "id": "INFRA-005-ELIG",
+      "record_id": "INFRA-005",
+      "kind": "eligibility",
+      "query": "Export-Oriented Specific Project Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "INFRA-005-DOCS",
+      "record_id": "INFRA-005",
+      "kind": "documents",
+      "query": "Export-Oriented Specific Project Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "INFRA-005-CALC-NEEDS",
+      "record_id": "INFRA-005",
+      "kind": "calc_missing",
+      "query": "Export-Oriented Specific Project Scheme calculation batao"
+    },
+    {
+      "id": "INFRA-005-CALC-NUM",
+      "record_id": "INFRA-005",
+      "kind": "calc_numeric",
+      "query": "Export-Oriented Specific Project Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "INFRA-006-EXACT-INFO",
+      "record_id": "INFRA-006",
+      "kind": "exact_info",
+      "query": "Export Infrastructure Development Scheme (NAVY) kya hai"
+    },
+    {
+      "id": "INFRA-006-PORTAL",
+      "record_id": "INFRA-006",
+      "kind": "portal",
+      "query": "Export Infrastructure Development Scheme (NAVY) official portal kya hai"
+    },
+    {
+      "id": "INFRA-006-PROCESS",
+      "record_id": "INFRA-006",
+      "kind": "process",
+      "query": "Export Infrastructure Development Scheme (NAVY) apply kaise kare"
+    },
+    {
+      "id": "INFRA-006-ELIG",
+      "record_id": "INFRA-006",
+      "kind": "eligibility",
+      "query": "Export Infrastructure Development Scheme (NAVY) ke liye kaun eligible hai"
+    },
+    {
+      "id": "INFRA-006-DOCS",
+      "record_id": "INFRA-006",
+      "kind": "documents",
+      "query": "Export Infrastructure Development Scheme (NAVY) ke documents kya chahiye"
+    },
+    {
+      "id": "INFRA-006-CALC-NEEDS",
+      "record_id": "INFRA-006",
+      "kind": "calc_missing",
+      "query": "Export Infrastructure Development Scheme (NAVY) calculation batao"
+    },
+    {
+      "id": "INFRA-006-CALC-NUM",
+      "record_id": "INFRA-006",
+      "kind": "calc_numeric",
+      "query": "Export Infrastructure Development Scheme (NAVY) me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "MKT-001-EXACT-INFO",
+      "record_id": "MKT-001",
+      "kind": "exact_info",
+      "query": "Gateway Port Scheme kya hai"
+    },
+    {
+      "id": "MKT-001-PORTAL",
+      "record_id": "MKT-001",
+      "kind": "portal",
+      "query": "Gateway Port Scheme official portal kya hai"
+    },
+    {
+      "id": "MKT-001-PROCESS",
+      "record_id": "MKT-001",
+      "kind": "process",
+      "query": "Gateway Port Scheme apply kaise kare"
+    },
+    {
+      "id": "MKT-001-ELIG",
+      "record_id": "MKT-001",
+      "kind": "eligibility",
+      "query": "Gateway Port Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "MKT-001-DOCS",
+      "record_id": "MKT-001",
+      "kind": "documents",
+      "query": "Gateway Port Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "MKT-001-CALC-NEEDS",
+      "record_id": "MKT-001",
+      "kind": "calc_missing",
+      "query": "Gateway Port Scheme calculation batao"
+    },
+    {
+      "id": "MKT-001-CALC-NUM",
+      "record_id": "MKT-001",
+      "kind": "calc_numeric",
+      "query": "Gateway Port Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "MKT-002-EXACT-INFO",
+      "record_id": "MKT-002",
+      "kind": "exact_info",
+      "query": "Air Freight Rationalization Scheme kya hai"
+    },
+    {
+      "id": "MKT-002-PORTAL",
+      "record_id": "MKT-002",
+      "kind": "portal",
+      "query": "Air Freight Rationalization Scheme official portal kya hai"
+    },
+    {
+      "id": "MKT-002-PROCESS",
+      "record_id": "MKT-002",
+      "kind": "process",
+      "query": "Air Freight Rationalization Scheme apply kaise kare"
+    },
+    {
+      "id": "MKT-002-ELIG",
+      "record_id": "MKT-002",
+      "kind": "eligibility",
+      "query": "Air Freight Rationalization Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "MKT-002-DOCS",
+      "record_id": "MKT-002",
+      "kind": "documents",
+      "query": "Air Freight Rationalization Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "MKT-002-CALC-NEEDS",
+      "record_id": "MKT-002",
+      "kind": "calc_missing",
+      "query": "Air Freight Rationalization Scheme calculation batao"
+    },
+    {
+      "id": "MKT-002-CALC-NUM",
+      "record_id": "MKT-002",
+      "kind": "calc_numeric",
+      "query": "Air Freight Rationalization Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "MKT-003-EXACT-INFO",
+      "record_id": "MKT-003",
+      "kind": "exact_info",
+      "query": "Marketing Development Assistance (MDA) Scheme kya hai"
+    },
+    {
+      "id": "MKT-003-PORTAL",
+      "record_id": "MKT-003",
+      "kind": "portal",
+      "query": "Marketing Development Assistance (MDA) Scheme official portal kya hai"
+    },
+    {
+      "id": "MKT-003-PROCESS",
+      "record_id": "MKT-003",
+      "kind": "process",
+      "query": "Marketing Development Assistance (MDA) Scheme apply kaise kare"
+    },
+    {
+      "id": "MKT-003-ELIG",
+      "record_id": "MKT-003",
+      "kind": "eligibility",
+      "query": "Marketing Development Assistance (MDA) Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "MKT-003-DOCS",
+      "record_id": "MKT-003",
+      "kind": "documents",
+      "query": "Marketing Development Assistance (MDA) Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "MKT-003-CALC-NEEDS",
+      "record_id": "MKT-003",
+      "kind": "calc_missing",
+      "query": "Marketing Development Assistance (MDA) Scheme calculation batao"
+    },
+    {
+      "id": "MKT-003-CALC-NUM",
+      "record_id": "MKT-003",
+      "kind": "calc_numeric",
+      "query": "Marketing Development Assistance (MDA) Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "MKT-004-EXACT-INFO",
+      "record_id": "MKT-004",
+      "kind": "exact_info",
+      "query": "ODPMDA Scheme kya hai"
+    },
+    {
+      "id": "MKT-004-PORTAL",
+      "record_id": "MKT-004",
+      "kind": "portal",
+      "query": "ODPMDA Scheme official portal kya hai"
+    },
+    {
+      "id": "MKT-004-PROCESS",
+      "record_id": "MKT-004",
+      "kind": "process",
+      "query": "ODPMDA Scheme apply kaise kare"
+    },
+    {
+      "id": "MKT-004-ELIG",
+      "record_id": "MKT-004",
+      "kind": "eligibility",
+      "query": "ODPMDA Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "MKT-004-DOCS",
+      "record_id": "MKT-004",
+      "kind": "documents",
+      "query": "ODPMDA Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "MKT-004-CALC-NEEDS",
+      "record_id": "MKT-004",
+      "kind": "calc_missing",
+      "query": "ODPMDA Scheme calculation batao"
+    },
+    {
+      "id": "MKT-004-CALC-NUM",
+      "record_id": "MKT-004",
+      "kind": "calc_numeric",
+      "query": "ODPMDA Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "MKT-005-EXACT-INFO",
+      "record_id": "MKT-005",
+      "kind": "exact_info",
+      "query": "E-Commerce Onboarding Assistance Scheme kya hai"
+    },
+    {
+      "id": "MKT-005-PORTAL",
+      "record_id": "MKT-005",
+      "kind": "portal",
+      "query": "E-Commerce Onboarding Assistance Scheme official portal kya hai"
+    },
+    {
+      "id": "MKT-005-PROCESS",
+      "record_id": "MKT-005",
+      "kind": "process",
+      "query": "E-Commerce Onboarding Assistance Scheme apply kaise kare"
+    },
+    {
+      "id": "MKT-005-ELIG",
+      "record_id": "MKT-005",
+      "kind": "eligibility",
+      "query": "E-Commerce Onboarding Assistance Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "MKT-005-DOCS",
+      "record_id": "MKT-005",
+      "kind": "documents",
+      "query": "E-Commerce Onboarding Assistance Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "MKT-005-CALC-NEEDS",
+      "record_id": "MKT-005",
+      "kind": "calc_missing",
+      "query": "E-Commerce Onboarding Assistance Scheme calculation batao"
+    },
+    {
+      "id": "MKT-005-CALC-NUM",
+      "record_id": "MKT-005",
+      "kind": "calc_numeric",
+      "query": "E-Commerce Onboarding Assistance Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "MKT-006-EXACT-INFO",
+      "record_id": "MKT-006",
+      "kind": "exact_info",
+      "query": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme kya hai"
+    },
+    {
+      "id": "MKT-006-PORTAL",
+      "record_id": "MKT-006",
+      "kind": "portal",
+      "query": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme official portal kya hai"
+    },
+    {
+      "id": "MKT-006-PROCESS",
+      "record_id": "MKT-006",
+      "kind": "process",
+      "query": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme apply kaise kare"
+    },
+    {
+      "id": "MKT-006-ELIG",
+      "record_id": "MKT-006",
+      "kind": "eligibility",
+      "query": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "MKT-006-DOCS",
+      "record_id": "MKT-006",
+      "kind": "documents",
+      "query": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "MKT-006-CALC-NEEDS",
+      "record_id": "MKT-006",
+      "kind": "calc_missing",
+      "query": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme calculation batao"
+    },
+    {
+      "id": "MKT-006-CALC-NUM",
+      "record_id": "MKT-006",
+      "kind": "calc_numeric",
+      "query": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "MKT-007-EXACT-INFO",
+      "record_id": "MKT-007",
+      "kind": "exact_info",
+      "query": "MICE Promotion Scheme kya hai"
+    },
+    {
+      "id": "MKT-007-PORTAL",
+      "record_id": "MKT-007",
+      "kind": "portal",
+      "query": "MICE Promotion Scheme official portal kya hai"
+    },
+    {
+      "id": "MKT-007-PROCESS",
+      "record_id": "MKT-007",
+      "kind": "process",
+      "query": "MICE Promotion Scheme apply kaise kare"
+    },
+    {
+      "id": "MKT-007-ELIG",
+      "record_id": "MKT-007",
+      "kind": "eligibility",
+      "query": "MICE Promotion Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "MKT-007-DOCS",
+      "record_id": "MKT-007",
+      "kind": "documents",
+      "query": "MICE Promotion Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "MKT-007-CALC-NEEDS",
+      "record_id": "MKT-007",
+      "kind": "calc_missing",
+      "query": "MICE Promotion Scheme calculation batao"
+    },
+    {
+      "id": "MKT-007-CALC-NUM",
+      "record_id": "MKT-007",
+      "kind": "calc_numeric",
+      "query": "MICE Promotion Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "MKT-008-EXACT-INFO",
+      "record_id": "MKT-008",
+      "kind": "exact_info",
+      "query": "Export Performance-Based Incentive Scheme kya hai"
+    },
+    {
+      "id": "MKT-008-PORTAL",
+      "record_id": "MKT-008",
+      "kind": "portal",
+      "query": "Export Performance-Based Incentive Scheme official portal kya hai"
+    },
+    {
+      "id": "MKT-008-PROCESS",
+      "record_id": "MKT-008",
+      "kind": "process",
+      "query": "Export Performance-Based Incentive Scheme apply kaise kare"
+    },
+    {
+      "id": "MKT-008-ELIG",
+      "record_id": "MKT-008",
+      "kind": "eligibility",
+      "query": "Export Performance-Based Incentive Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "MKT-008-DOCS",
+      "record_id": "MKT-008",
+      "kind": "documents",
+      "query": "Export Performance-Based Incentive Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "MKT-008-CALC-NEEDS",
+      "record_id": "MKT-008",
+      "kind": "calc_missing",
+      "query": "Export Performance-Based Incentive Scheme calculation batao"
+    },
+    {
+      "id": "MKT-008-CALC-NUM",
+      "record_id": "MKT-008",
+      "kind": "calc_numeric",
+      "query": "Export Performance-Based Incentive Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "MKT-009-EXACT-INFO",
+      "record_id": "MKT-009",
+      "kind": "exact_info",
+      "query": "Financial Assistance for Service Sector Marketing kya hai"
+    },
+    {
+      "id": "MKT-009-PORTAL",
+      "record_id": "MKT-009",
+      "kind": "portal",
+      "query": "Financial Assistance for Service Sector Marketing official portal kya hai"
+    },
+    {
+      "id": "MKT-009-PROCESS",
+      "record_id": "MKT-009",
+      "kind": "process",
+      "query": "Financial Assistance for Service Sector Marketing apply kaise kare"
+    },
+    {
+      "id": "MKT-009-ELIG",
+      "record_id": "MKT-009",
+      "kind": "eligibility",
+      "query": "Financial Assistance for Service Sector Marketing ke liye kaun eligible hai"
+    },
+    {
+      "id": "MKT-009-DOCS",
+      "record_id": "MKT-009",
+      "kind": "documents",
+      "query": "Financial Assistance for Service Sector Marketing ke documents kya chahiye"
+    },
+    {
+      "id": "MKT-009-CALC-NEEDS",
+      "record_id": "MKT-009",
+      "kind": "calc_missing",
+      "query": "Financial Assistance for Service Sector Marketing calculation batao"
+    },
+    {
+      "id": "MKT-009-CALC-NUM",
+      "record_id": "MKT-009",
+      "kind": "calc_numeric",
+      "query": "Financial Assistance for Service Sector Marketing me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "MKT-010-EXACT-INFO",
+      "record_id": "MKT-010",
+      "kind": "exact_info",
+      "query": "Handicraft Marketing Promotion Scheme kya hai"
+    },
+    {
+      "id": "MKT-010-PORTAL",
+      "record_id": "MKT-010",
+      "kind": "portal",
+      "query": "Handicraft Marketing Promotion Scheme official portal kya hai"
+    },
+    {
+      "id": "MKT-010-PROCESS",
+      "record_id": "MKT-010",
+      "kind": "process",
+      "query": "Handicraft Marketing Promotion Scheme apply kaise kare"
+    },
+    {
+      "id": "MKT-010-ELIG",
+      "record_id": "MKT-010",
+      "kind": "eligibility",
+      "query": "Handicraft Marketing Promotion Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "MKT-010-DOCS",
+      "record_id": "MKT-010",
+      "kind": "documents",
+      "query": "Handicraft Marketing Promotion Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "MKT-010-CALC-NEEDS",
+      "record_id": "MKT-010",
+      "kind": "calc_missing",
+      "query": "Handicraft Marketing Promotion Scheme calculation batao"
+    },
+    {
+      "id": "MKT-010-CALC-NUM",
+      "record_id": "MKT-010",
+      "kind": "calc_numeric",
+      "query": "Handicraft Marketing Promotion Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "CAP-001-EXACT-INFO",
+      "record_id": "CAP-001",
+      "kind": "exact_info",
+      "query": "Vishwakarma Shram Samman Yojana (VSSY) kya hai"
+    },
+    {
+      "id": "CAP-001-PORTAL",
+      "record_id": "CAP-001",
+      "kind": "portal",
+      "query": "Vishwakarma Shram Samman Yojana (VSSY) official portal kya hai"
+    },
+    {
+      "id": "CAP-001-PROCESS",
+      "record_id": "CAP-001",
+      "kind": "process",
+      "query": "Vishwakarma Shram Samman Yojana (VSSY) apply kaise kare"
+    },
+    {
+      "id": "CAP-001-ELIG",
+      "record_id": "CAP-001",
+      "kind": "eligibility",
+      "query": "Vishwakarma Shram Samman Yojana (VSSY) ke liye kaun eligible hai"
+    },
+    {
+      "id": "CAP-001-DOCS",
+      "record_id": "CAP-001",
+      "kind": "documents",
+      "query": "Vishwakarma Shram Samman Yojana (VSSY) ke documents kya chahiye"
+    },
+    {
+      "id": "CAP-002-EXACT-INFO",
+      "record_id": "CAP-002",
+      "kind": "exact_info",
+      "query": "ODOP Training and Toolkit Scheme kya hai"
+    },
+    {
+      "id": "CAP-002-PORTAL",
+      "record_id": "CAP-002",
+      "kind": "portal",
+      "query": "ODOP Training and Toolkit Scheme official portal kya hai"
+    },
+    {
+      "id": "CAP-002-PROCESS",
+      "record_id": "CAP-002",
+      "kind": "process",
+      "query": "ODOP Training and Toolkit Scheme apply kaise kare"
+    },
+    {
+      "id": "CAP-002-ELIG",
+      "record_id": "CAP-002",
+      "kind": "eligibility",
+      "query": "ODOP Training and Toolkit Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "CAP-002-DOCS",
+      "record_id": "CAP-002",
+      "kind": "documents",
+      "query": "ODOP Training and Toolkit Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "CAP-002-CALC-NEEDS",
+      "record_id": "CAP-002",
+      "kind": "calc_missing",
+      "query": "ODOP Training and Toolkit Scheme calculation batao"
+    },
+    {
+      "id": "CAP-002-CALC-NUM",
+      "record_id": "CAP-002",
+      "kind": "calc_numeric",
+      "query": "ODOP Training and Toolkit Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "CAP-003-EXACT-INFO",
+      "record_id": "CAP-003",
+      "kind": "exact_info",
+      "query": "Scheme for Training of SC/ST People kya hai"
+    },
+    {
+      "id": "CAP-003-PORTAL",
+      "record_id": "CAP-003",
+      "kind": "portal",
+      "query": "Scheme for Training of SC/ST People official portal kya hai"
+    },
+    {
+      "id": "CAP-003-PROCESS",
+      "record_id": "CAP-003",
+      "kind": "process",
+      "query": "Scheme for Training of SC/ST People apply kaise kare"
+    },
+    {
+      "id": "CAP-003-ELIG",
+      "record_id": "CAP-003",
+      "kind": "eligibility",
+      "query": "Scheme for Training of SC/ST People ke liye kaun eligible hai"
+    },
+    {
+      "id": "CAP-003-DOCS",
+      "record_id": "CAP-003",
+      "kind": "documents",
+      "query": "Scheme for Training of SC/ST People ke documents kya chahiye"
+    },
+    {
+      "id": "CREDIT-005-EXACT-INFO",
+      "record_id": "CREDIT-005",
+      "kind": "exact_info",
+      "query": "Pradhan Mantri MUDRA Yojana (MUDRA) kya hai"
+    },
+    {
+      "id": "CREDIT-005-PORTAL",
+      "record_id": "CREDIT-005",
+      "kind": "portal",
+      "query": "Pradhan Mantri MUDRA Yojana (MUDRA) official portal kya hai"
+    },
+    {
+      "id": "CREDIT-005-PROCESS",
+      "record_id": "CREDIT-005",
+      "kind": "process",
+      "query": "Pradhan Mantri MUDRA Yojana (MUDRA) apply kaise kare"
+    },
+    {
+      "id": "CREDIT-005-ELIG",
+      "record_id": "CREDIT-005",
+      "kind": "eligibility",
+      "query": "Pradhan Mantri MUDRA Yojana (MUDRA) ke liye kaun eligible hai"
+    },
+    {
+      "id": "CREDIT-005-DOCS",
+      "record_id": "CREDIT-005",
+      "kind": "documents",
+      "query": "Pradhan Mantri MUDRA Yojana (MUDRA) ke documents kya chahiye"
+    },
+    {
+      "id": "CAP-004-EXACT-INFO",
+      "record_id": "CAP-004",
+      "kind": "exact_info",
+      "query": "Scheme for Training of OBC People kya hai"
+    },
+    {
+      "id": "CAP-004-PORTAL",
+      "record_id": "CAP-004",
+      "kind": "portal",
+      "query": "Scheme for Training of OBC People official portal kya hai"
+    },
+    {
+      "id": "CAP-004-PROCESS",
+      "record_id": "CAP-004",
+      "kind": "process",
+      "query": "Scheme for Training of OBC People apply kaise kare"
+    },
+    {
+      "id": "CAP-004-ELIG",
+      "record_id": "CAP-004",
+      "kind": "eligibility",
+      "query": "Scheme for Training of OBC People ke liye kaun eligible hai"
+    },
+    {
+      "id": "CAP-004-DOCS",
+      "record_id": "CAP-004",
+      "kind": "documents",
+      "query": "Scheme for Training of OBC People ke documents kya chahiye"
+    },
+    {
+      "id": "SOCIAL-001-EXACT-INFO",
+      "record_id": "SOCIAL-001",
+      "kind": "exact_info",
+      "query": "Export Credit Insurance Support Scheme kya hai"
+    },
+    {
+      "id": "SOCIAL-001-PORTAL",
+      "record_id": "SOCIAL-001",
+      "kind": "portal",
+      "query": "Export Credit Insurance Support Scheme official portal kya hai"
+    },
+    {
+      "id": "SOCIAL-001-PROCESS",
+      "record_id": "SOCIAL-001",
+      "kind": "process",
+      "query": "Export Credit Insurance Support Scheme apply kaise kare"
+    },
+    {
+      "id": "SOCIAL-001-ELIG",
+      "record_id": "SOCIAL-001",
+      "kind": "eligibility",
+      "query": "Export Credit Insurance Support Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "SOCIAL-001-DOCS",
+      "record_id": "SOCIAL-001",
+      "kind": "documents",
+      "query": "Export Credit Insurance Support Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "SOCIAL-001-CALC-NEEDS",
+      "record_id": "SOCIAL-001",
+      "kind": "calc_missing",
+      "query": "Export Credit Insurance Support Scheme calculation batao"
+    },
+    {
+      "id": "SOCIAL-001-CALC-NUM",
+      "record_id": "SOCIAL-001",
+      "kind": "calc_numeric",
+      "query": "Export Credit Insurance Support Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "SOCIAL-002-EXACT-INFO",
+      "record_id": "SOCIAL-002",
+      "kind": "exact_info",
+      "query": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana kya hai"
+    },
+    {
+      "id": "SOCIAL-002-PORTAL",
+      "record_id": "SOCIAL-002",
+      "kind": "portal",
+      "query": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana official portal kya hai"
+    },
+    {
+      "id": "SOCIAL-002-PROCESS",
+      "record_id": "SOCIAL-002",
+      "kind": "process",
+      "query": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana apply kaise kare"
+    },
+    {
+      "id": "SOCIAL-002-ELIG",
+      "record_id": "SOCIAL-002",
+      "kind": "eligibility",
+      "query": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana ke liye kaun eligible hai"
+    },
+    {
+      "id": "SOCIAL-002-DOCS",
+      "record_id": "SOCIAL-002",
+      "kind": "documents",
+      "query": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana ke documents kya chahiye"
+    },
+    {
+      "id": "SOCIAL-002-CALC-NEEDS",
+      "record_id": "SOCIAL-002",
+      "kind": "calc_missing",
+      "query": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana calculation batao"
+    },
+    {
+      "id": "SOCIAL-002-CALC-NUM",
+      "record_id": "SOCIAL-002",
+      "kind": "calc_numeric",
+      "query": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "SOCIAL-003-EXACT-INFO",
+      "record_id": "SOCIAL-003",
+      "kind": "exact_info",
+      "query": "CM Handicrafts Pension Scheme kya hai"
+    },
+    {
+      "id": "SOCIAL-003-PORTAL",
+      "record_id": "SOCIAL-003",
+      "kind": "portal",
+      "query": "CM Handicrafts Pension Scheme official portal kya hai"
+    },
+    {
+      "id": "SOCIAL-003-PROCESS",
+      "record_id": "SOCIAL-003",
+      "kind": "process",
+      "query": "CM Handicrafts Pension Scheme apply kaise kare"
+    },
+    {
+      "id": "SOCIAL-003-ELIG",
+      "record_id": "SOCIAL-003",
+      "kind": "eligibility",
+      "query": "CM Handicrafts Pension Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "SOCIAL-003-DOCS",
+      "record_id": "SOCIAL-003",
+      "kind": "documents",
+      "query": "CM Handicrafts Pension Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "SOCIAL-003-CALC-NEEDS",
+      "record_id": "SOCIAL-003",
+      "kind": "calc_missing",
+      "query": "CM Handicrafts Pension Scheme calculation batao"
+    },
+    {
+      "id": "SOCIAL-003-CALC-NUM",
+      "record_id": "SOCIAL-003",
+      "kind": "calc_numeric",
+      "query": "CM Handicrafts Pension Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "SOCIAL-004-EXACT-INFO",
+      "record_id": "SOCIAL-004",
+      "kind": "exact_info",
+      "query": "Distinguished ARTISEN Pension Scheme kya hai"
+    },
+    {
+      "id": "SOCIAL-004-PORTAL",
+      "record_id": "SOCIAL-004",
+      "kind": "portal",
+      "query": "Distinguished ARTISEN Pension Scheme official portal kya hai"
+    },
+    {
+      "id": "SOCIAL-004-PROCESS",
+      "record_id": "SOCIAL-004",
+      "kind": "process",
+      "query": "Distinguished ARTISEN Pension Scheme apply kaise kare"
+    },
+    {
+      "id": "SOCIAL-004-ELIG",
+      "record_id": "SOCIAL-004",
+      "kind": "eligibility",
+      "query": "Distinguished ARTISEN Pension Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "SOCIAL-004-DOCS",
+      "record_id": "SOCIAL-004",
+      "kind": "documents",
+      "query": "Distinguished ARTISEN Pension Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "SOCIAL-004-CALC-NEEDS",
+      "record_id": "SOCIAL-004",
+      "kind": "calc_missing",
+      "query": "Distinguished ARTISEN Pension Scheme calculation batao"
+    },
+    {
+      "id": "SOCIAL-004-CALC-NUM",
+      "record_id": "SOCIAL-004",
+      "kind": "calc_numeric",
+      "query": "Distinguished ARTISEN Pension Scheme me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "AWARD-001-EXACT-INFO",
+      "record_id": "AWARD-001",
+      "kind": "exact_info",
+      "query": "U.P. MSME State Award Scheme kya hai"
+    },
+    {
+      "id": "AWARD-001-PORTAL",
+      "record_id": "AWARD-001",
+      "kind": "portal",
+      "query": "U.P. MSME State Award Scheme official portal kya hai"
+    },
+    {
+      "id": "AWARD-001-PROCESS",
+      "record_id": "AWARD-001",
+      "kind": "process",
+      "query": "U.P. MSME State Award Scheme apply kaise kare"
+    },
+    {
+      "id": "AWARD-001-ELIG",
+      "record_id": "AWARD-001",
+      "kind": "eligibility",
+      "query": "U.P. MSME State Award Scheme ke liye kaun eligible hai"
+    },
+    {
+      "id": "AWARD-001-DOCS",
+      "record_id": "AWARD-001",
+      "kind": "documents",
+      "query": "U.P. MSME State Award Scheme ke documents kya chahiye"
+    },
+    {
+      "id": "AWARD-002-EXACT-INFO",
+      "record_id": "AWARD-002",
+      "kind": "exact_info",
+      "query": "State Export Award (Uttar Pradesh) kya hai"
+    },
+    {
+      "id": "AWARD-002-PORTAL",
+      "record_id": "AWARD-002",
+      "kind": "portal",
+      "query": "State Export Award (Uttar Pradesh) official portal kya hai"
+    },
+    {
+      "id": "AWARD-002-PROCESS",
+      "record_id": "AWARD-002",
+      "kind": "process",
+      "query": "State Export Award (Uttar Pradesh) apply kaise kare"
+    },
+    {
+      "id": "AWARD-002-ELIG",
+      "record_id": "AWARD-002",
+      "kind": "eligibility",
+      "query": "State Export Award (Uttar Pradesh) ke liye kaun eligible hai"
+    },
+    {
+      "id": "AWARD-002-DOCS",
+      "record_id": "AWARD-002",
+      "kind": "documents",
+      "query": "State Export Award (Uttar Pradesh) ke documents kya chahiye"
+    },
+    {
+      "id": "AWARD-003-EXACT-INFO",
+      "record_id": "AWARD-003",
+      "kind": "exact_info",
+      "query": "Handicrafts Award kya hai"
+    },
+    {
+      "id": "AWARD-003-PORTAL",
+      "record_id": "AWARD-003",
+      "kind": "portal",
+      "query": "Handicrafts Award official portal kya hai"
+    },
+    {
+      "id": "AWARD-003-PROCESS",
+      "record_id": "AWARD-003",
+      "kind": "process",
+      "query": "Handicrafts Award apply kaise kare"
+    },
+    {
+      "id": "AWARD-003-ELIG",
+      "record_id": "AWARD-003",
+      "kind": "eligibility",
+      "query": "Handicrafts Award ke liye kaun eligible hai"
+    },
+    {
+      "id": "AWARD-003-DOCS",
+      "record_id": "AWARD-003",
+      "kind": "documents",
+      "query": "Handicrafts Award ke documents kya chahiye"
+    },
+    {
+      "id": "AWARD-003-CALC-NEEDS",
+      "record_id": "AWARD-003",
+      "kind": "calc_missing",
+      "query": "Handicrafts Award calculation batao"
+    },
+    {
+      "id": "AWARD-003-CALC-NUM",
+      "record_id": "AWARD-003",
+      "kind": "calc_numeric",
+      "query": "Handicrafts Award me 10 lakh project par subsidy kitni"
+    },
+    {
+      "id": "AWARD-004-EXACT-INFO",
+      "record_id": "AWARD-004",
+      "kind": "exact_info",
+      "query": "Sant Kabir Rajya Hathkargha Award kya hai"
+    },
+    {
+      "id": "AWARD-004-PORTAL",
+      "record_id": "AWARD-004",
+      "kind": "portal",
+      "query": "Sant Kabir Rajya Hathkargha Award official portal kya hai"
+    },
+    {
+      "id": "AWARD-004-PROCESS",
+      "record_id": "AWARD-004",
+      "kind": "process",
+      "query": "Sant Kabir Rajya Hathkargha Award apply kaise kare"
+    },
+    {
+      "id": "AWARD-004-ELIG",
+      "record_id": "AWARD-004",
+      "kind": "eligibility",
+      "query": "Sant Kabir Rajya Hathkargha Award ke liye kaun eligible hai"
+    },
+    {
+      "id": "AWARD-004-DOCS",
+      "record_id": "AWARD-004",
+      "kind": "documents",
+      "query": "Sant Kabir Rajya Hathkargha Award ke documents kya chahiye"
+    },
+    {
+      "id": "FORM-001-EXACT-INFO",
+      "record_id": "FORM-001",
+      "kind": "exact_info",
+      "query": "MSME Classification kya hai"
+    },
+    {
+      "id": "FORM-001-PORTAL",
+      "record_id": "FORM-001",
+      "kind": "portal",
+      "query": "MSME Classification official portal kya hai"
+    },
+    {
+      "id": "FORM-001-PROCESS",
+      "record_id": "FORM-001",
+      "kind": "process",
+      "query": "MSME Classification apply kaise kare"
+    },
+    {
+      "id": "FORM-001-ELIG",
+      "record_id": "FORM-001",
+      "kind": "eligibility",
+      "query": "MSME Classification ke liye kaun eligible hai"
+    },
+    {
+      "id": "FORM-001-DOCS",
+      "record_id": "FORM-001",
+      "kind": "documents",
+      "query": "MSME Classification ke documents kya chahiye"
+    },
+    {
+      "id": "FORM-002-EXACT-INFO",
+      "record_id": "FORM-002",
+      "kind": "exact_info",
+      "query": "Udyam Registration kya hai"
+    },
+    {
+      "id": "FORM-002-PORTAL",
+      "record_id": "FORM-002",
+      "kind": "portal",
+      "query": "Udyam Registration official portal kya hai"
+    },
+    {
+      "id": "FORM-002-PROCESS",
+      "record_id": "FORM-002",
+      "kind": "process",
+      "query": "Udyam Registration apply kaise kare"
+    },
+    {
+      "id": "FORM-002-ELIG",
+      "record_id": "FORM-002",
+      "kind": "eligibility",
+      "query": "Udyam Registration ke liye kaun eligible hai"
+    },
+    {
+      "id": "FORM-002-DOCS",
+      "record_id": "FORM-002",
+      "kind": "documents",
+      "query": "Udyam Registration ke documents kya chahiye"
+    },
+    {
+      "id": "FORM-003-EXACT-INFO",
+      "record_id": "FORM-003",
+      "kind": "exact_info",
+      "query": "Udyam Assist Platform kya hai"
+    },
+    {
+      "id": "FORM-003-PORTAL",
+      "record_id": "FORM-003",
+      "kind": "portal",
+      "query": "Udyam Assist Platform official portal kya hai"
+    },
+    {
+      "id": "FORM-003-PROCESS",
+      "record_id": "FORM-003",
+      "kind": "process",
+      "query": "Udyam Assist Platform apply kaise kare"
+    },
+    {
+      "id": "FORM-003-ELIG",
+      "record_id": "FORM-003",
+      "kind": "eligibility",
+      "query": "Udyam Assist Platform ke liye kaun eligible hai"
+    },
+    {
+      "id": "FORM-003-DOCS",
+      "record_id": "FORM-003",
+      "kind": "documents",
+      "query": "Udyam Assist Platform ke documents kya chahiye"
+    },
+    {
+      "id": "GRIEV-001-EXACT-INFO",
+      "record_id": "GRIEV-001",
+      "kind": "exact_info",
+      "query": "MSFEC Councils for Delayed Payments (ODR) kya hai"
+    },
+    {
+      "id": "GRIEV-001-PORTAL",
+      "record_id": "GRIEV-001",
+      "kind": "portal",
+      "query": "MSFEC Councils for Delayed Payments (ODR) official portal kya hai"
+    },
+    {
+      "id": "GRIEV-001-PROCESS",
+      "record_id": "GRIEV-001",
+      "kind": "process",
+      "query": "MSFEC Councils for Delayed Payments (ODR) apply kaise kare"
+    },
+    {
+      "id": "GRIEV-001-ELIG",
+      "record_id": "GRIEV-001",
+      "kind": "eligibility",
+      "query": "MSFEC Councils for Delayed Payments (ODR) ke liye kaun eligible hai"
+    },
+    {
+      "id": "GRIEV-001-DOCS",
+      "record_id": "GRIEV-001",
+      "kind": "documents",
+      "query": "MSFEC Councils for Delayed Payments (ODR) ke documents kya chahiye"
+    },
+    {
+      "id": "MKT-011-EXACT-INFO",
+      "record_id": "MKT-011",
+      "kind": "exact_info",
+      "query": "GeM Portal (Government e-Marketplace) kya hai"
+    },
+    {
+      "id": "MKT-011-PORTAL",
+      "record_id": "MKT-011",
+      "kind": "portal",
+      "query": "GeM Portal (Government e-Marketplace) official portal kya hai"
+    },
+    {
+      "id": "MKT-011-PROCESS",
+      "record_id": "MKT-011",
+      "kind": "process",
+      "query": "GeM Portal (Government e-Marketplace) apply kaise kare"
+    },
+    {
+      "id": "MKT-011-ELIG",
+      "record_id": "MKT-011",
+      "kind": "eligibility",
+      "query": "GeM Portal (Government e-Marketplace) ke liye kaun eligible hai"
+    },
+    {
+      "id": "MKT-011-DOCS",
+      "record_id": "MKT-011",
+      "kind": "documents",
+      "query": "GeM Portal (Government e-Marketplace) ke documents kya chahiye"
+    },
+    {
+      "id": "DIRECTORY-001-EXACT-INFO",
+      "record_id": "DIRECTORY-001",
+      "kind": "exact_info",
+      "query": "District Industries Centre Directory kya hai"
+    },
+    {
+      "id": "DIRECTORY-001-PORTAL",
+      "record_id": "DIRECTORY-001",
+      "kind": "portal",
+      "query": "District Industries Centre Directory official portal kya hai"
+    },
+    {
+      "id": "DIRECTORY-001-PROCESS",
+      "record_id": "DIRECTORY-001",
+      "kind": "process",
+      "query": "District Industries Centre Directory apply kaise kare"
+    },
+    {
+      "id": "DIRECTORY-001-ELIG",
+      "record_id": "DIRECTORY-001",
+      "kind": "eligibility",
+      "query": "District Industries Centre Directory ke liye kaun eligible hai"
+    },
+    {
+      "id": "DIRECTORY-001-DOCS",
+      "record_id": "DIRECTORY-001",
+      "kind": "documents",
+      "query": "District Industries Centre Directory ke documents kya chahiye"
+    },
+    {
+      "id": "CONCEPT-001-EXACT-INFO",
+      "record_id": "CONCEPT-001",
+      "kind": "exact_info",
+      "query": "zed kya hai"
+    },
+    {
+      "id": "CONCEPT-001-PORTAL",
+      "record_id": "CONCEPT-001",
+      "kind": "portal",
+      "query": "zed official portal kya hai"
+    },
+    {
+      "id": "CONCEPT-001-PROCESS",
+      "record_id": "CONCEPT-001",
+      "kind": "process",
+      "query": "zed apply kaise kare"
+    },
+    {
+      "id": "CONCEPT-001-ELIG",
+      "record_id": "CONCEPT-001",
+      "kind": "eligibility",
+      "query": "zed ke liye kaun eligible hai"
+    },
+    {
+      "id": "CONCEPT-001-DOCS",
+      "record_id": "CONCEPT-001",
+      "kind": "documents",
+      "query": "zed ke documents kya chahiye"
+    },
+    {
+      "id": "CONCEPT-002-EXACT-INFO",
+      "record_id": "CONCEPT-002",
+      "kind": "exact_info",
+      "query": "carpenter kya hai"
+    },
+    {
+      "id": "CONCEPT-002-PORTAL",
+      "record_id": "CONCEPT-002",
+      "kind": "portal",
+      "query": "carpenter official portal kya hai"
+    },
+    {
+      "id": "CONCEPT-002-PROCESS",
+      "record_id": "CONCEPT-002",
+      "kind": "process",
+      "query": "carpenter apply kaise kare"
+    },
+    {
+      "id": "CONCEPT-002-ELIG",
+      "record_id": "CONCEPT-002",
+      "kind": "eligibility",
+      "query": "carpenter ke liye kaun eligible hai"
+    },
+    {
+      "id": "CONCEPT-002-DOCS",
+      "record_id": "CONCEPT-002",
+      "kind": "documents",
+      "query": "carpenter ke documents kya chahiye"
+    },
+    {
+      "id": "CONCEPT-004-EXACT-INFO",
+      "record_id": "CONCEPT-004",
+      "kind": "exact_info",
+      "query": "treds kya hai"
+    },
+    {
+      "id": "CONCEPT-004-PORTAL",
+      "record_id": "CONCEPT-004",
+      "kind": "portal",
+      "query": "treds official portal kya hai"
+    },
+    {
+      "id": "CONCEPT-004-PROCESS",
+      "record_id": "CONCEPT-004",
+      "kind": "process",
+      "query": "treds apply kaise kare"
+    },
+    {
+      "id": "CONCEPT-004-ELIG",
+      "record_id": "CONCEPT-004",
+      "kind": "eligibility",
+      "query": "treds ke liye kaun eligible hai"
+    },
+    {
+      "id": "CONCEPT-004-DOCS",
+      "record_id": "CONCEPT-004",
+      "kind": "documents",
+      "query": "treds ke documents kya chahiye"
+    },
+    {
+      "id": "CONCEPT-005-EXACT-INFO",
+      "record_id": "CONCEPT-005",
+      "kind": "exact_info",
+      "query": "spv kya hai"
+    },
+    {
+      "id": "CONCEPT-005-PORTAL",
+      "record_id": "CONCEPT-005",
+      "kind": "portal",
+      "query": "spv official portal kya hai"
+    },
+    {
+      "id": "CONCEPT-005-PROCESS",
+      "record_id": "CONCEPT-005",
+      "kind": "process",
+      "query": "spv apply kaise kare"
+    },
+    {
+      "id": "CONCEPT-005-ELIG",
+      "record_id": "CONCEPT-005",
+      "kind": "eligibility",
+      "query": "spv ke liye kaun eligible hai"
+    },
+    {
+      "id": "CONCEPT-005-DOCS",
+      "record_id": "CONCEPT-005",
+      "kind": "documents",
+      "query": "spv ke documents kya chahiye"
+    },
+    {
+      "id": "CONCEPT-006-EXACT-INFO",
+      "record_id": "CONCEPT-006",
+      "kind": "exact_info",
+      "query": "cfc kya hai"
+    },
+    {
+      "id": "CONCEPT-006-PORTAL",
+      "record_id": "CONCEPT-006",
+      "kind": "portal",
+      "query": "cfc official portal kya hai"
+    },
+    {
+      "id": "CONCEPT-006-PROCESS",
+      "record_id": "CONCEPT-006",
+      "kind": "process",
+      "query": "cfc apply kaise kare"
+    },
+    {
+      "id": "CONCEPT-006-ELIG",
+      "record_id": "CONCEPT-006",
+      "kind": "eligibility",
+      "query": "cfc ke liye kaun eligible hai"
+    },
+    {
+      "id": "CONCEPT-006-DOCS",
+      "record_id": "CONCEPT-006",
+      "kind": "documents",
+      "query": "cfc ke documents kya chahiye"
+    },
+    {
+      "id": "CONCEPT-007-EXACT-INFO",
+      "record_id": "CONCEPT-007",
+      "kind": "exact_info",
+      "query": "margin money kya hai"
+    },
+    {
+      "id": "CONCEPT-007-PORTAL",
+      "record_id": "CONCEPT-007",
+      "kind": "portal",
+      "query": "margin money official portal kya hai"
+    },
+    {
+      "id": "CONCEPT-007-PROCESS",
+      "record_id": "CONCEPT-007",
+      "kind": "process",
+      "query": "margin money apply kaise kare"
+    },
+    {
+      "id": "CONCEPT-007-ELIG",
+      "record_id": "CONCEPT-007",
+      "kind": "eligibility",
+      "query": "margin money ke liye kaun eligible hai"
+    },
+    {
+      "id": "CONCEPT-007-DOCS",
+      "record_id": "CONCEPT-007",
+      "kind": "documents",
+      "query": "margin money ke documents kya chahiye"
+    },
+    {
+      "id": "CONCEPT-008-EXACT-INFO",
+      "record_id": "CONCEPT-008",
+      "kind": "exact_info",
+      "query": "udyam assist kya hai"
+    },
+    {
+      "id": "CONCEPT-008-PORTAL",
+      "record_id": "CONCEPT-008",
+      "kind": "portal",
+      "query": "udyam assist official portal kya hai"
+    },
+    {
+      "id": "CONCEPT-008-PROCESS",
+      "record_id": "CONCEPT-008",
+      "kind": "process",
+      "query": "udyam assist apply kaise kare"
+    },
+    {
+      "id": "CONCEPT-008-ELIG",
+      "record_id": "CONCEPT-008",
+      "kind": "eligibility",
+      "query": "udyam assist ke liye kaun eligible hai"
+    },
+    {
+      "id": "CONCEPT-008-DOCS",
+      "record_id": "CONCEPT-008",
+      "kind": "documents",
+      "query": "udyam assist ke documents kya chahiye"
+    },
+    {
+      "id": "CONCEPT-009-EXACT-INFO",
+      "record_id": "CONCEPT-009",
+      "kind": "exact_info",
+      "query": "working capital kya hai"
+    },
+    {
+      "id": "CONCEPT-009-PORTAL",
+      "record_id": "CONCEPT-009",
+      "kind": "portal",
+      "query": "working capital official portal kya hai"
+    },
+    {
+      "id": "CONCEPT-009-PROCESS",
+      "record_id": "CONCEPT-009",
+      "kind": "process",
+      "query": "working capital apply kaise kare"
+    },
+    {
+      "id": "CONCEPT-009-ELIG",
+      "record_id": "CONCEPT-009",
+      "kind": "eligibility",
+      "query": "working capital ke liye kaun eligible hai"
+    },
+    {
+      "id": "CONCEPT-009-DOCS",
+      "record_id": "CONCEPT-009",
+      "kind": "documents",
+      "query": "working capital ke documents kya chahiye"
+    },
+    {
+      "id": "GEN-340",
+      "record_id": "",
+      "kind": "family_finance",
+      "query": "mukhyamantri me 10 lakh chahiye"
+    },
+    {
+      "id": "GEN-341",
+      "record_id": "",
+      "kind": "family_finance",
+      "query": "mukhyamantri ki loan scheme"
+    },
+    {
+      "id": "GEN-342",
+      "record_id": "",
+      "kind": "family_subsidy",
+      "query": "ODOP me subsidy kitni hai"
+    },
+    {
+      "id": "GEN-343",
+      "record_id": "",
+      "kind": "family_info",
+      "query": "ODOP ki scheme batao"
+    },
+    {
+      "id": "GEN-344",
+      "record_id": "",
+      "kind": "exact_family",
+      "query": "ODOP CFC kaise milega"
+    },
+    {
+      "id": "GEN-345",
+      "record_id": "",
+      "kind": "family_subsidy",
+      "query": "handloom me subsidy kitni"
+    },
+    {
+      "id": "GEN-346",
+      "record_id": "",
+      "kind": "family_info",
+      "query": "training wali yojana batao"
+    },
+    {
+      "id": "GEN-347",
+      "record_id": "",
+      "kind": "family_info",
+      "query": "export ke liye government help"
+    },
+    {
+      "id": "GEN-348",
+      "record_id": "",
+      "kind": "multi_track",
+      "query": "loan + CFC + export chahiye"
+    },
+    {
+      "id": "GEN-349",
+      "record_id": "",
+      "kind": "multi_scheme_compare",
+      "query": "PMEGP, MYSY aur CM-YUVA compare karo"
+    },
+    {
+      "id": "GEN-350",
+      "record_id": "",
+      "kind": "multi_scheme_info",
+      "query": "PMEGP, MYSY aur CM-YUVA ki eligibility aur subsidy batao"
+    },
+    {
+      "id": "GEN-351",
+      "record_id": "",
+      "kind": "generic_finance",
+      "query": "mere paas 20 lakh project hai, kitna loan milega"
+    },
+    {
+      "id": "GEN-352",
+      "record_id": "",
+      "kind": "generic_loan",
+      "query": "mujhe 20 lakh loan chahiye"
+    },
+    {
+      "id": "GEN-353",
+      "record_id": "",
+      "kind": "project_cost",
+      "query": "mujhe 20 lakh project investment hai"
+    },
+    {
+      "id": "GEN-354",
+      "record_id": "",
+      "kind": "comparison",
+      "query": "MYSY aur CM-YUVA ki tulna karo"
+    }
+  ]
+}

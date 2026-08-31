@@ -1,0 +1,16 @@
+{
+  "total": 60,
+  "start": 300,
+  "end": 360,
+  "fullCorpus": 714,
+  "runtimeExceptions": 0,
+  "grounded": 32,
+  "abstain": 0,
+  "safe": 28,
+  "unknownMode": 0,
+  "foreignEvidence": 0,
+  "legacyOracleSchemeMismatches": 0,
+  "failClosedInvariant": true,
+  "examples": [],
+  "rc": 0
+}

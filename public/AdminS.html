@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="admin-auth.js"></script>
+    <link rel="stylesheet" href="admin-modern.css" />
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📋 Scheme & Service Editor</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f1f5f9;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            max-width: 1400px;
+            margin: auto;
+            background: white;
+            border-radius: 16px;
+            padding: 24px 28px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+        }
+        h1 {
+            margin: 0 0 8px 0;
+            color: #0f172a;
+            font-size: 28px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .subtitle {
+            color: #64748b;
+            margin: 0 0 20px 0;
+            font-size: 15px;
+        }
+        .selector-bar {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 24px;
+            align-items: center;
+        }
+        .selector-bar select,
+        .selector-bar .filter-select {
+            padding: 10px 16px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 14px;
+            background: #f8fafc;
+            min-width: 180px;
+            flex: 1;
+        }
+        .selector-bar .badge-record {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .btn-refresh {
+            background: #e2e8f0;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            color: #334155;
+            transition: 0.2s;
+        }
+        .btn-refresh:hover { background: #cbd5e1; }
+
+        .table-container {
+            overflow-x: auto;
+            margin-top: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+        th {
+            background: #f1f5f9;
+            text-align: left;
+            padding: 10px 12px;
+            border-bottom: 2px solid #e2e8f0;
+            font-weight: 600;
+            color: #1e293b;
+            white-space: nowrap;
+        }
+        td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #f1f5f9;
+            vertical-align: top;
+            line-height: 1.5;
+        }
+        .group-header td {
+            background: #f8fafc;
+            font-weight: 700;
+            color: #0f172a;
+            padding: 12px 12px 6px 12px;
+            border-bottom: 2px solid #e2e8f0;
+            font-size: 15px;
+        }
+        .field-label {
+            font-weight: 500;
+            color: #334155;
+            white-space: nowrap;
+            min-width: 160px;
+        }
+        .value-cell {
+            max-width: 300px;
+            word-break: break-word;
+            white-space: pre-wrap;
+        }
+        .value-cell .null {
+            color: #94a3b8;
+            font-style: italic;
+        }
+        .value-cell .array-item {
+            background: #f1f5f9;
+            padding: 2px 8px;
+            border-radius: 4px;
+            display: inline-block;
+            margin: 2px 4px 2px 0;
+            font-size: 12px;
+        }
+        .edit-btn {
+            background: none;
+            border: none;
+            color: #3b82f6;
+            cursor: pointer;
+            font-size: 16px;
+            padding: 4px 8px;
+            border-radius: 4px;
+            transition: 0.2s;
+        }
+        .edit-btn:hover {
+            background: #dbeafe;
+        }
+
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(15,23,42,0.6);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .modal-overlay.active { display: flex; }
+        .modal-box {
+            background: white;
+            border-radius: 16px;
+            max-width: 700px;
+            width: 100%;
+            padding: 28px 32px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+        .modal-box h2 {
+            margin-top: 0;
+            color: #0f172a;
+            font-size: 20px;
+        }
+        .modal-box .field-path {
+            color: #64748b;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+        .modal-box label {
+            display: block;
+            font-weight: 600;
+            color: #334155;
+            margin-bottom: 4px;
+        }
+        .modal-box textarea, .modal-box input {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 14px;
+            font-family: 'Courier New', monospace;
+            resize: vertical;
+            min-height: 80px;
+        }
+        .modal-box .btn-row {
+            display: flex;
+            gap: 12px;
+            margin-top: 16px;
+            justify-content: flex-end;
+        }
+        .modal-box .btn-row button {
+            padding: 10px 28px;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .btn-save { background: #2563eb; color: white; }
+        .btn-save:hover { background: #1d4ed8; }
+        .btn-cancel { background: #e2e8f0; color: #1e293b; }
+        .btn-cancel:hover { background: #cbd5e1; }
+
+        #imageUploadSection {
+            background: #f8fafc;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            border: 1px dashed #cbd5e1;
+        }
+        #imageUploadSection input[type="file"] {
+            padding: 6px;
+        }
+        #imagePreviewContainer img {
+            max-width: 120px;
+            max-height: 80px;
+            border-radius: 6px;
+            border: 1px solid #cbd5e1;
+            margin: 4px 0;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #0f172a;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+            display: none;
+            z-index: 999;
+            font-weight: 500;
+        }
+        .toast.success { background: #16a34a; }
+        .toast.error { background: #dc2626; }
+        .toast.show { display: block; }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 16px; }
+            .selector-bar select, .selector-bar .filter-select { min-width: 100%; }
+            td, th { padding: 6px 8px; font-size: 13px; }
+            .field-label { min-width: 100px; }
+            .value-cell { max-width: 150px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container" id="app">
+    <h1>📋 Scheme & Service Editor</h1>
+    <p class="subtitle">View and edit any field of any scheme or service. Hindi values appear when available.</p>
+
+    <div class="selector-bar">
+        <select id="filterSelect" class="filter-select">
+            <option value="all">All (Schemes + Services)</option>
+            <option value="scheme">Only Schemes</option>
+            <option value="service">Only Services</option>
+        </select>
+        <select id="itemSelect">
+            <option value="">-- Select Scheme/Service --</option>
+        </select>
+        <span id="recordTypeBadge" class="badge-record">—</span>
+        <button class="btn-refresh" id="refreshBtn">🔄 Refresh</button>
+    </div>
+
+    <div id="tableContainer">
+        <div class="loading">Select a scheme or service to view details.</div>
+    </div>
+</div>
+
+<!-- Edit Modal -->
+<div class="modal-overlay" id="editModal">
+    <div class="modal-box">
+        <h2 id="modalTitle">Edit Field</h2>
+        <div class="field-path" id="modalFieldPath">scheme.name</div>
+        <div id="imageUploadSection" style="display:none;">
+            <label>Upload Image</label>
+            <input type="file" id="imageFileInput" accept="image/*" style="margin-bottom: 6px;">
+            <button id="imageUploadBtn" class="btn-save" style="padding: 6px 16px;">📤 Upload</button>
+            <div id="imagePreviewContainer" style="margin-top: 6px;"></div>
+        </div>
+        <label for="modalInput">Value</label>
+        <textarea id="modalInput" rows="6"></textarea>
+        <div class="btn-row">
+            <button class="btn-cancel" id="modalCancel">Cancel</button>
+            <button class="btn-save" id="modalSave">💾 Save</button>
+        </div>
+    </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script>
+    // ============================================================
+    // 🔥 CONFIG
+    // ============================================================
+    function getAdminKey() {
+        return (window.ODOPAdmin && window.ODOPAdmin.getKey()) || sessionStorage.getItem('odop_admin_key') || '';
+    }
+
+    // ============================================================
+    // STATE
+    // ============================================================
+    let allItems = [];               // full list of items from API
+    let filteredItems = [];          // items after filter
+    let currentItem = null;
+    let currentItemType = null;      // 'scheme' or 'service'
+    let editingField = null;
+
+    // ============================================================
+    // DOM REFS
+    // ============================================================
+    const filterSelect = document.getElementById('filterSelect');
+    const selectEl = document.getElementById('itemSelect');
+    const badgeEl = document.getElementById('recordTypeBadge');
+    const tableContainer = document.getElementById('tableContainer');
+    const refreshBtn = document.getElementById('refreshBtn');
+
+    const modalOverlay = document.getElementById('editModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalFieldPath = document.getElementById('modalFieldPath');
+    const modalInput = document.getElementById('modalInput');
+    const modalSave = document.getElementById('modalSave');
+    const modalCancel = document.getElementById('modalCancel');
+    const toastEl = document.getElementById('toast');
+
+    const imageUploadSection = document.getElementById('imageUploadSection');
+    const imageFileInput = document.getElementById('imageFileInput');
+    const imageUploadBtn = document.getElementById('imageUploadBtn');
+    const imagePreviewContainer = document.getElementById('imagePreviewContainer');
+
+    let isImageField = false;
+    let editContext = {};
+
+    // ============================================================
+    // HELPERS
+    // ============================================================
+    const ADMIN_KEY = (window.ODOPAdmin && window.ODOPAdmin.getKey()) || sessionStorage.getItem('odop_admin_key') || '';
+    if (ADMIN_KEY) sessionStorage.setItem('odop_admin_key', ADMIN_KEY);
+    function adminFetch(url, options = {}) { options.headers = { ...(options.headers || {}), 'x-admin-key': ADMIN_KEY }; return fetch(url, options); }
+
+    function showToast(msg, type = 'success') {
+        toastEl.textContent = msg;
+        toastEl.className = 'toast ' + type + ' show';
+        clearTimeout(toastEl._timer);
+        toastEl._timer = setTimeout(() => { toastEl.classList.remove('show'); }, 4000);
+    }
+
+    function formatValue(val) {
+        if (val === null || val === undefined) return '<span class="null">—</span>';
+        if (Array.isArray(val)) {
+            if (!val.length) return '<span class="null">Empty</span>';
+            return `<div style="display:flex;flex-wrap:wrap;gap:5px;">${val.map((v,i) => `<span class="array-item" style="display:inline-block;background:#eef4ff;border:1px solid #dbeafe;color:#1d4ed8;border-radius:999px;padding:3px 8px;">${escapeHtml(typeof v === 'object' ? `Item ${i+1}` : String(v))}</span>`).join('')}</div>`;
+        }
+        if (typeof val === 'object') {
+            const rows = Object.entries(val).slice(0, 8).map(([k,v]) => `<div style="display:flex;gap:8px;padding:4px 0;border-bottom:1px solid #eef2f7;"><strong style="min-width:140px;">${escapeHtml(k.replace(/_/g,' '))}</strong><span>${escapeHtml(typeof v === 'object' ? (Array.isArray(v) ? `${v.length} items` : 'Details') : String(v))}</span></div>`).join('');
+            const more = Object.keys(val).length > 8 ? `<div style="margin-top:5px;color:#64748b;font-size:11px;">More details available in Easy Data Editor.</div>` : '';
+            return `<div style="font-size:12px;background:#f8fafc;padding:7px;border-radius:7px;">${rows}${more}</div>`;
+        }
+        return escapeHtml(String(val));
+    }
+
+    function escapeHtml(text) {
+        const div = document.createElement('div');
+        div.textContent = text;
+        return div.innerHTML;
+    }
+
+    function getNestedValue(obj, path) {
+        return path.split('.').reduce((acc, key) => acc && acc[key] !== undefined ? acc[key] : undefined, obj);
+    }
+
+    // ============================================================
+    // LOAD ITEMS
+    // ============================================================
+    async function loadItems() {
+        try {
+            const res = await adminFetch('/api/admin/schemes/list');
+            const data = await res.json();
+            if (!data.success) throw new Error(data.error || 'Failed to load');
+
+            allItems = data.schemes.map(item => ({
+                id: item.id,
+                name: item.name,
+                record_type: item.record_type || item._originalService?.record_type || 'Scheme',
+                type: item._isService ? 'service' : 'scheme',
+                _raw: item
+            }));
+
+            allItems.sort((a,b) => {
+                if (a.type === 'scheme' && b.type === 'service') return -1;
+                if (a.type === 'service' && b.type === 'scheme') return 1;
+                return a.name.localeCompare(b.name);
+            });
+
+            applyFilter();
+        } catch (err) {
+            showToast('Error loading items: ' + err.message, 'error');
+            console.error(err);
+        }
+    }
+
+    function applyFilter() {
+        const filter = filterSelect.value;
+        if (filter === 'scheme') {
+            filteredItems = allItems.filter(item => item.type === 'scheme');
+        } else if (filter === 'service') {
+            filteredItems = allItems.filter(item => item.type === 'service');
+        } else {
+            filteredItems = allItems;
+        }
+        populateSelect();
+        // Auto-select first item if any
+        if (filteredItems.length > 0) {
+            selectEl.value = filteredItems[0].id;
+            loadItemDetail(filteredItems[0].id);
+        } else {
+            selectEl.value = '';
+            tableContainer.innerHTML = '<div class="loading">No items found for the selected filter.</div>';
+            badgeEl.textContent = '—';
+        }
+    }
+
+    function populateSelect() {
+        selectEl.innerHTML = '<option value="">-- Select Scheme/Service --</option>';
+        filteredItems.forEach(item => {
+            const opt = document.createElement('option');
+            opt.value = item.id;
+            const label = `${item.name} (${item.record_type})`;
+            opt.textContent = label;
+            selectEl.appendChild(opt);
+        });
+    }
+
+    // ============================================================
+    // LOAD DETAIL
+    // ============================================================
+    async function loadItemDetail(id) {
+        if (!id) {
+            tableContainer.innerHTML = '<div class="loading">Select a scheme or service to view details.</div>';
+            badgeEl.textContent = '—';
+            currentItem = null;
+            return;
+        }
+
+        try {
+            const res = await adminFetch(`/api/admin/scheme/${id}/full`);
+            const data = await res.json();
+            if (!data.success) throw new Error(data.error || 'Failed to load detail');
+
+            currentItem = data.item;
+            currentItemType = data.item._isService ? 'service' : 'scheme';
+
+            const recordType = currentItem.record_type || (currentItemType === 'service' ? 'Service' : 'Scheme');
+            badgeEl.textContent = recordType;
+
+            renderTable(currentItem, currentItemType);
+        } catch (err) {
+            showToast('Error loading detail: ' + err.message, 'error');
+            console.error(err);
+        }
+    }
+
+    // ============================================================
+    // RENDER TABLE – DYNAMIC BASED ON TYPE + ALL FIELDS
+    // ============================================================
+    function renderTable(item, type) {
+        const isService = (type === 'service');
+        // Use _raw if available (for services it will be original service)
+        const raw = item._raw || item;
+
+        // Filter out internal keys for Other Fields
+        const internalKeys = ['_raw', '_isService', '_originalService', 'modules', '_transformed'];
+
+        let groups = [];
+
+        if (isService) {
+            // ----- SERVICE GROUPS -----
+            groups.push({
+                label: '1️⃣ Basic Information (मूल जानकारी)',
+                fields: [
+                    { key: 'id', labelEn: 'Service ID', labelHi: 'सेवा आईडी', hiKey: 'id' },
+                    { key: 'name', labelEn: 'Service Name', labelHi: 'सेवा का नाम', hiKey: 'name_hi' },
+                    { key: 'record_type', labelEn: 'Record Type', labelHi: 'रेकॉर्ड प्रकार', hiKey: 'record_type' },
+                    { key: 'category', labelEn: 'Category', labelHi: 'श्रेणी', hiKey: 'category_hi' },
+                    { key: 'launch_date', labelEn: 'Launch Date', labelHi: 'शुरुआत तिथि', hiKey: 'launch_date' },
+                    { key: 'official_portal', labelEn: 'Official Portal', labelHi: 'आधिकारिक पोर्टल', hiKey: 'official_portal' },
+                    { key: 'go_link', labelEn: 'GO Link', labelHi: 'गो लिंक', hiKey: 'go_link' }
+                ]
+            });
+            groups.push({
+                label: '2️⃣ Description & Purpose (विवरण एवं उद्देश्य)',
+                fields: [
+                    { key: 'description', labelEn: 'Description', labelHi: 'विवरण', hiKey: 'description_hi' },
+                    { key: 'what_is_this', labelEn: 'What is this?', labelHi: 'यह क्या है?', hiKey: 'what_is_this' }
+                ]
+            });
+            groups.push({
+                label: '3️⃣ Eligibility (पात्रता)',
+                fields: [
+                    { key: 'eligibility', labelEn: 'Eligibility', labelHi: 'पात्रता', hiKey: 'eligibility_hi' }
+                ]
+            });
+            groups.push({
+                label: '4️⃣ Benefits & Key Details (लाभ एवं मुख्य विवरण)',
+                fields: [
+                    { key: 'benefits_why', labelEn: 'Benefits / Why', labelHi: 'लाभ / क्यों', hiKey: 'benefits_why' },
+                    { key: 'key_details_hi', labelEn: 'Key Details (Hindi)', labelHi: 'मुख्य विवरण (हिंदी)', hiKey: 'key_details_hi' },
+                    { key: 'key_benefits', labelEn: 'Key Benefits', labelHi: 'मुख्य लाभ', hiKey: 'key_benefits' }
+                ]
+            });
+            if (raw.investment_limits || raw.turnover_limits) {
+                let limitFields = [];
+                if (raw.investment_limits) limitFields.push({ key: 'investment_limits', labelEn: 'Investment Limits', labelHi: 'निवेश सीमाएँ', hiKey: 'investment_limits' });
+                if (raw.turnover_limits) limitFields.push({ key: 'turnover_limits', labelEn: 'Turnover Limits', labelHi: 'टर्नओवर सीमाएँ', hiKey: 'turnover_limits' });
+                groups.push({
+                    label: '5️⃣ Limits (सीमाएँ)',
+                    fields: limitFields
+                });
+            }
+            if (raw.process_tier_1 || raw.process_tier_2 || raw.process_tier_3) {
+                let procFields = [];
+                if (raw.process_tier_1) procFields.push({ key: 'process_tier_1', labelEn: 'Process Tier 1', labelHi: 'प्रक्रिया स्तर 1', hiKey: 'process_tier_1' });
+                if (raw.process_tier_2) procFields.push({ key: 'process_tier_2', labelEn: 'Process Tier 2', labelHi: 'प्रक्रिया स्तर 2', hiKey: 'process_tier_2' });
+                if (raw.process_tier_3) procFields.push({ key: 'process_tier_3', labelEn: 'Process Tier 3', labelHi: 'प्रक्रिया स्तर 3', hiKey: 'process_tier_3' });
+                groups.push({
+                    label: '6️⃣ Process (प्रक्रिया)',
+                    fields: procFields
+                });
+            }
+            groups.push({
+                label: '7️⃣ Key Outputs & Access (मुख्य आउटपुट एवं पहुँच)',
+                fields: [
+                    { key: 'key_outputs', labelEn: 'Key Outputs', labelHi: 'मुख्य आउटपुट', hiKey: 'key_outputs' },
+                    { key: 'key_access', labelEn: 'Key Access', labelHi: 'मुख्य पहुँच', hiKey: 'key_access' },
+                    { key: 'msme_benefits', labelEn: 'MSME Benefits', labelHi: 'एमएसएमई लाभ', hiKey: 'msme_benefits' },
+                    { key: 'process_features', labelEn: 'Process Features', labelHi: 'प्रक्रिया विशेषताएँ', hiKey: 'process_features' }
+                ]
+            });
+            groups.push({
+                label: '8️⃣ Keywords & Synonyms (कीवर्ड एवं पर्यायवाची)',
+                fields: [
+                    { key: 'keywords', labelEn: 'Keywords', labelHi: 'कीवर्ड', hiKey: 'keywords' },
+                    { key: 'synonyms', labelEn: 'Synonyms', labelHi: 'पर्यायवाची', hiKey: 'synonyms' },
+                    { key: 'colloquial_searches', labelEn: 'Colloquial Searches', labelHi: 'सामान्य खोज', hiKey: 'colloquial_searches' },
+                    { key: 'common_questions', labelEn: 'Common Questions', labelHi: 'सामान्य प्रश्न', hiKey: 'common_questions' },
+                    { key: 'hinglish_queries', labelEn: 'Hinglish Queries', labelHi: 'हिंग्लिश खोज', hiKey: 'hinglish_queries' },
+                    { key: 'typo_variants', labelEn: 'Typo Variants', labelHi: 'टाइपो वेरिएंट', hiKey: 'typo_variants' },
+                    { key: 'related_questions', labelEn: 'Related Questions', labelHi: 'संबंधित प्रश्न', hiKey: 'related_questions' }
+                ]
+            });
+        } else {
+            // ----- SCHEME GROUPS -----
+            groups.push({
+                label: '1️⃣ Basic Information (मूल जानकारी)',
+                fields: [
+                    { key: 'id', labelEn: 'Scheme ID', labelHi: 'स्कीम आईडी', hiKey: 'id' },
+                    { key: 'name', labelEn: 'Scheme Name', labelHi: 'योजना का नाम', hiKey: 'name_hi' },
+                    { key: 'scheme_code', labelEn: 'Scheme Code', labelHi: 'स्कीम कोड', hiKey: 'scheme_code' },
+                    { key: 'record_type', labelEn: 'Record Type', labelHi: 'रेकॉर्ड प्रकार', hiKey: 'record_type' },
+                    { key: 'category', labelEn: 'Category', labelHi: 'श्रेणी', hiKey: 'category_hi' },
+                    { key: 'status', labelEn: 'Status', labelHi: 'स्थिति', hiKey: 'status' },
+                    { key: 'government_level', labelEn: 'Government Level', labelHi: 'सरकारी स्तर', hiKey: 'government_level' },
+                    { key: 'launch_date', labelEn: 'Launch Date', labelHi: 'शुरुआत तिथि', hiKey: 'launch_date' },
+                    { key: 'implementing_agency', labelEn: 'Implementing Agency', labelHi: 'कार्यान्वयन एजेंसी', hiKey: 'implementing_agency' },
+                    { key: 'department', labelEn: 'Department', labelHi: 'विभाग', hiKey: 'department' },
+                    { key: 'state', labelEn: 'State', labelHi: 'राज्य', hiKey: 'state' }
+                ]
+            });
+            groups.push({
+                label: '2️⃣ Description & Vision (विवरण एवं उद्देश्य)',
+                fields: [
+                    { key: 'description', labelEn: 'Description', labelHi: 'विवरण', hiKey: 'description_hi' },
+                    { key: 'policy_vision', labelEn: 'Policy Vision', labelHi: 'नीति का लक्ष्य', hiKey: 'policy_vision' },
+                    { key: 'objective_why', labelEn: 'Objective', labelHi: 'उद्देश्य', hiKey: 'objective_why' }
+                ]
+            });
+            groups.push({
+                label: '3️⃣ Eligibility & Rejection (पात्रता एवं अयोग्यता)',
+                fields: [
+                    { key: 'eligibility', labelEn: 'Eligibility', labelHi: 'पात्रता', hiKey: 'eligibility_hi' },
+                    { key: 'age_min', labelEn: 'Age Min', labelHi: 'न्यूनतम आयु', hiKey: 'age_min' },
+                    { key: 'age_max', labelEn: 'Age Max', labelHi: 'अधिकतम आयु', hiKey: 'age_max' },
+                    { key: 'education_req', labelEn: 'Education Required', labelHi: 'शैक्षणिक योग्यता', hiKey: 'education_req' },
+                    { key: 'relaxations', labelEn: 'Relaxations', labelHi: 'छूट/रियायत', hiKey: 'relaxations' },
+                    { key: 'rejection_criteria', labelEn: 'Rejection Criteria', labelHi: 'अयोग्यता मानदंड', hiKey: 'rejection_criteria' }
+                ]
+            });
+            groups.push({
+                label: '4️⃣ Benefits & Exclusions (लाभ एवं अपवर्जन)',
+                fields: [
+                    { key: 'benefits', labelEn: 'Benefits', labelHi: 'लाभ', hiKey: 'benefits_hi' },
+                    { key: 'exclusions', labelEn: 'Exclusions', labelHi: 'अपवर्जन', hiKey: 'exclusions_hi' }
+                ]
+            });
+            groups.push({
+                label: '5️⃣ Portals & Limits (पोर्टल एवं सीमाएँ)',
+                fields: [
+                    { key: 'application_portal', labelEn: 'Application Portal', labelHi: 'आवेदन पोर्टल', hiKey: 'application_portal' },
+                    { key: 'official_portal', labelEn: 'Official Portal', labelHi: 'आधिकारिक पोर्टल', hiKey: 'official_portal' },
+                    { key: 'go_link', labelEn: 'GO Link', labelHi: 'गो लिंक', hiKey: 'go_link' },
+                    { key: 'max_limit', labelEn: 'Max Limit', labelHi: 'अधिकतम सीमा', hiKey: 'max_limit' },
+                    { key: 'max_limit_value', labelEn: 'Max Limit Value', labelHi: 'अधिकतम सीमा (मूल्य)', hiKey: 'max_limit_value' }
+                ]
+            });
+            groups.push({
+                label: '6️⃣ Keywords & Search Optimization (कीवर्ड एवं खोज)',
+                fields: [
+                    { key: 'keywords', labelEn: 'Keywords', labelHi: 'कीवर्ड', hiKey: 'keywords' },
+                    { key: 'colloquial_searches', labelEn: 'Colloquial Searches', labelHi: 'सामान्य खोज', hiKey: 'colloquial_searches' },
+                    { key: 'hinglish_queries', labelEn: 'Hinglish Queries', labelHi: 'हिंग्लिश खोज', hiKey: 'hinglish_queries' },
+                    { key: 'typo_variants', labelEn: 'Typo Variants', labelHi: 'टाइपो वेरिएंट', hiKey: 'typo_variants' },
+                    { key: 'related_questions', labelEn: 'Related Questions', labelHi: 'संबंधित प्रश्न', hiKey: 'related_questions' }
+                ]
+            });
+            groups.push({
+                label: '7️⃣ Additional Provisions (अतिरिक्त प्रावधान)',
+                fields: [
+                    { key: 'Additional_Provisions', labelEn: 'Additional Provisions', labelHi: 'अतिरिक्त प्रावधान', hiKey: 'Additional_Provisions' }
+                ]
+            });
+            groups.push({
+                label: '8️⃣ Applicant & Activities (आवेदक एवं गतिविधियाँ)',
+                fields: [
+                    { key: 'applicant_type', labelEn: 'Applicant Types', labelHi: 'आवेदक प्रकार', hiKey: 'applicant_type' },
+                    { key: 'activities_covered', labelEn: 'Activities Covered', labelHi: 'कवर की गई गतिविधियाँ', hiKey: 'activities_covered' },
+                    { key: 'target_beneficiaries', labelEn: 'Target Beneficiaries', labelHi: 'लक्षित लाभार्थी', hiKey: 'target_beneficiaries' },
+                    { key: 'sector', labelEn: 'Sector', labelHi: 'क्षेत्र', hiKey: 'sector' }
+                ]
+            });
+            groups.push({
+                label: '9️⃣ Subsidy & Financial Details (सब्सिडी एवं वित्तीय विवरण)',
+                fields: [
+                    { key: 'subsidy_details', labelEn: 'Subsidy Details', labelHi: 'सब्सिडी विवरण', hiKey: 'subsidy_details' },
+                    { key: 'central_assistance', labelEn: 'Central Assistance', labelHi: 'केंद्रीय सहायता', hiKey: 'central_assistance' },
+                    { key: 'funding_amount', labelEn: 'Funding Amount (₹ Cr)', labelHi: 'फंडिंग राशि (₹ करोड़)', hiKey: 'funding_amount' },
+                    { key: 'subsidy_percentage', labelEn: 'Subsidy Percentage', labelHi: 'सब्सिडी प्रतिशत', hiKey: 'subsidy_percentage' },
+                    { key: 'loan_amount', labelEn: 'Max Loan (₹ Lakh)', labelHi: 'अधिकतम ऋण (₹ लाख)', hiKey: 'loan_amount' },
+                    { key: 'repayment_tenure', labelEn: 'Repayment Tenure', labelHi: 'पुनर्भुगतान अवधि', hiKey: 'repayment_tenure' }
+                ]
+            });
+            groups.push({
+                label: '🔟 Training & Project (प्रशिक्षण एवं परियोजना)',
+                fields: [
+                    { key: 'training_details', labelEn: 'Training Details', labelHi: 'प्रशिक्षण विवरण', hiKey: 'training_details' },
+                    { key: 'project_example', labelEn: 'Project Example', labelHi: 'परियोजना उदाहरण', hiKey: 'project_example' }
+                ]
+            });
+            groups.push({
+                label: '1️⃣1️⃣ Channels & Linkage (चैनल एवं संबंध)',
+                fields: [
+                    { key: 'application_channels', labelEn: 'Application Channels', labelHi: 'आवेदन चैनल', hiKey: 'application_channels' },
+                    { key: 'policy_linkage', labelEn: 'Policy Linkage', labelHi: 'नीति संबंध', hiKey: 'policy_linkage' },
+                    { key: 'policy_under', labelEn: 'Policy Under', labelHi: 'नीति के अंतर्गत', hiKey: 'policy_under' }
+                ]
+            });
+            groups.push({
+                label: '1️⃣2️⃣ Other Details (अन्य विवरण)',
+                fields: [
+                    { key: 'scheme_type', labelEn: 'Scheme Type', labelHi: 'योजना प्रकार', hiKey: 'scheme_type' },
+                    { key: 'required_documents', labelEn: 'Required Documents', labelHi: 'आवश्यक दस्तावेज़', hiKey: 'required_documents' },
+                    { key: 'application_process', labelEn: 'Application Process', labelHi: 'आवेदन प्रक्रिया', hiKey: 'application_process' },
+                    { key: 'contact_info', labelEn: 'Contact Info', labelHi: 'संपर्क जानकारी', hiKey: 'contact_info' },
+                    { key: 'last_updated', labelEn: 'Last Updated', labelHi: 'अंतिम अद्यतन', hiKey: 'last_updated' },
+                    { key: 'helpline_number', labelEn: 'Helpline Number', labelHi: 'हेल्पलाइन नंबर', hiKey: 'helpline_number' },
+                    { key: 'application_deadline', labelEn: 'Application Deadline', labelHi: 'आवेदन की अंतिम तिथि', hiKey: 'application_deadline' }
+                ]
+            });
+            if (raw.calculation) {
+                const calc = raw.calculation;
+                groups.push({
+                    label: '1️⃣3️⃣ Calculation (गणना) — सबसे जरूरी!',
+                    fields: [
+                        { key: 'calculation.type', labelEn: 'Calculation Type', labelHi: 'गणना प्रकार', hiKey: 'calculation.type' },
+                        { key: 'calculation.inputs', labelEn: 'Inputs', labelHi: 'इनपुट', hiKey: 'calculation.inputs' },
+                        { key: 'calculation.rules', labelEn: 'Rules', labelHi: 'नियम', hiKey: 'calculation.rules' },
+                        { key: 'calculation.outputs', labelEn: 'Outputs', labelHi: 'आउटपुट', hiKey: 'calculation.outputs' },
+                        { key: 'calculation.templates.hi', labelEn: 'Template (Hindi)', labelHi: 'टेम्पलेट (हिंदी)', hiKey: 'calculation.templates.hi' },
+                        { key: 'calculation.templates.en', labelEn: 'Template (English)', labelHi: 'टेम्पलेट (अंग्रेज़ी)', hiKey: 'calculation.templates.en' }
+                    ]
+                });
+            }
+            if (raw.images || raw.image_url) {
+                groups.push({
+                    label: '1️⃣4️⃣ Images (चित्र)',
+                    fields: [
+                        { key: 'image_url', labelEn: 'Image URL', labelHi: 'चित्र यूआरएल', hiKey: 'image_url' },
+                        { key: 'images', labelEn: 'Images', labelHi: 'चित्र', hiKey: 'images' }
+                    ]
+                });
+            }
+        }
+
+        // ---- Other Fields (remaining keys not in any group) ----
+        const usedKeys = new Set();
+        for (const group of groups) {
+            for (const field of group.fields) {
+                const baseKey = field.key.split('.')[0];
+                usedKeys.add(baseKey);
+                if (field.hiKey) {
+                    const hiBase = field.hiKey.split('.')[0];
+                    usedKeys.add(hiBase);
+                }
+            }
+        }
+
+        const allKeys = Object.keys(raw);
+        const remainingKeys = allKeys.filter(k => !usedKeys.has(k) && !internalKeys.includes(k) && !k.startsWith('_'));
+        if (remainingKeys.length > 0) {
+            const otherFields = remainingKeys.map(k => {
+                const hiKey = (raw[k + '_hi'] !== undefined) ? k + '_hi' : k;
+                return {
+                    key: k,
+                    labelEn: k.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase()),
+                    labelHi: k.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase()),
+                    hiKey: hiKey
+                };
+            });
+            groups.push({
+                label: 'Other Fields (अन्य फील्ड्स)',
+                fields: otherFields
+            });
+        }
+
+        // Build HTML
+        let html = `<div class="table-container"><table>`;
+        for (const group of groups) {
+            if (!group.fields || group.fields.length === 0) continue;
+            html += `<tr class="group-header"><td colspan="5">${group.label}</td></tr>`;
+            for (const field of group.fields) {
+                const enVal = getNestedValue(raw, field.key);
+                const hiVal = getNestedValue(raw, field.hiKey);
+                html += `<tr>`;
+                html += `<td class="field-label">${field.labelEn}</td>`;
+                html += `<td class="value-cell">${formatValue(enVal)}</td>`;
+                html += `<td class="field-label">${field.labelHi}</td>`;
+                html += `<td class="value-cell">${formatValue(hiVal)}</td>`;
+                html += `<td><button class="edit-btn" data-path="${field.key}" data-hi="${field.hiKey}" data-type="${typeof enVal}" title="Edit">✏️</button></td>`;
+                html += `</tr>`;
+            }
+        }
+        html += `</table></div>`;
+        tableContainer.innerHTML = html;
+
+        // Attach edit listeners
+        document.querySelectorAll('.edit-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const path = this.dataset.path;
+                const hiPath = this.dataset.hi;
+                const value = getNestedValue(raw, path);
+                const hiValue = getNestedValue(raw, hiPath);
+                openEditModal(path, hiPath, value, hiValue);
+            });
+        });
+    }
+
+    // ============================================================
+    // EDIT MODAL
+    // ============================================================
+    function openEditModal(path, hiPath, value, hiValue) {
+        const isArray = Array.isArray(value);
+        const isObject = value && typeof value === 'object' && !isArray;
+
+        let displayValue = '';
+        if (isArray || isObject) {
+            document.getElementById('odopEasyEditFab')?.click();
+            return;
+        } else {
+            displayValue = value !== undefined && value !== null ? String(value) : '';
+        }
+
+        modalTitle.textContent = `Edit: ${path}`;
+        modalFieldPath.textContent = `Path: ${path}  |  Hindi Path: ${hiPath}`;
+        modalInput.value = displayValue;
+
+        editContext = { path, hiPath, originalValue: value, originalHiValue: hiValue };
+
+        // Show/hide image upload section
+        isImageField = (path === 'image_url' || path === 'images');
+        if (isImageField) {
+            imageUploadSection.style.display = 'block';
+            if (Array.isArray(value) && value.length > 0) {
+                let previewHtml = '<div style="margin-top:4px;"><strong>Current Images:</strong></div>';
+                value.forEach((img, idx) => {
+                    previewHtml += `<div style="display:flex; align-items:center; gap:8px; margin:4px 0;">
+                        <img src="${escapeHtml(img.url)}" style="max-width:80px; max-height:60px; border-radius:4px;">
+                        <span>${escapeHtml(img.title)}</span>
+                    </div>`;
+                });
+                imagePreviewContainer.innerHTML = previewHtml;
+            } else if (typeof value === 'string' && value.startsWith('/uploads/')) {
+                imagePreviewContainer.innerHTML = `<div><img src="${escapeHtml(value)}" style="max-width:150px; max-height:100px; border-radius:4px;"></div>`;
+            } else {
+                imagePreviewContainer.innerHTML = '';
+            }
+        } else {
+            imageUploadSection.style.display = 'none';
+            imagePreviewContainer.innerHTML = '';
+        }
+
+        modalOverlay.classList.add('active');
+    }
+
+    async function saveEdit() {
+        const { path, hiPath, originalValue } = editContext;
+        const newRaw = modalInput.value;
+
+        let parsedValue;
+        const isArray = Array.isArray(originalValue);
+        const isObject = originalValue && typeof originalValue === 'object' && !isArray;
+
+        if (isArray || isObject) {
+            try {
+                parsedValue = JSON.parse(newRaw);
+            } catch (e) {
+                showToast('Invalid JSON format. Please correct it.', 'error');
+                return;
+            }
+        } else {
+            parsedValue = newRaw;
+        }
+
+        try {
+            const res = await fetch(`/api/admin/scheme/${currentItem.id}/field/${encodeURIComponent(path)}`, {
+                method: 'PUT',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'x-admin-key': getAdminKey()
+                },
+                body: JSON.stringify({ value: parsedValue })
+            });
+            const data = await res.json();
+            if (data.success) {
+                showToast('✅ Field updated successfully!', 'success');
+                modalOverlay.classList.remove('active');
+                loadItemDetail(currentItem.id);
+            } else {
+                showToast('❌ Update failed: ' + (data.error || 'Unknown'), 'error');
+            }
+        } catch (err) {
+            showToast('❌ Error saving: ' + err.message, 'error');
+        }
+    }
+
+    // ============================================================
+    // IMAGE UPLOAD
+    // ============================================================
+    imageUploadBtn.addEventListener('click', async function() {
+        const file = imageFileInput.files[0];
+        if (!file) {
+            showToast('Please select an image file first.', 'error');
+            return;
+        }
+        if (!currentItem || !currentItem.id) {
+            showToast('No scheme selected.', 'error');
+            return;
+        }
+
+        const formData = new FormData();
+        formData.append('image', file);
+
+        try {
+            const res = await fetch(`/api/admin/scheme/${currentItem.id}/field/${editContext.path}/upload`, {
+                method: 'POST',
+                headers: {
+                    'x-admin-key': getAdminKey()
+                },
+                body: formData
+            });
+            const data = await res.json();
+            if (data.success) {
+                showToast('✅ Image uploaded and field updated!', 'success');
+                modalOverlay.classList.remove('active');
+                loadItemDetail(currentItem.id);
+            } else {
+                showToast('❌ Upload failed: ' + (data.error || 'Unknown'), 'error');
+            }
+        } catch (err) {
+            showToast('❌ Error uploading: ' + err.message, 'error');
+        }
+    });
+
+    // ============================================================
+    // EVENT BINDING
+    // ============================================================
+    filterSelect.addEventListener('change', function() {
+        applyFilter();
+    });
+
+    selectEl.addEventListener('change', function() {
+        const id = this.value;
+        if (id) {
+            loadItemDetail(id);
+        } else {
+            tableContainer.innerHTML = '<div class="loading">Select a scheme or service to view details.</div>';
+            badgeEl.textContent = '—';
+        }
+    });
+
+    refreshBtn.addEventListener('click', function() {
+        loadItems();
+        showToast('🔄 Refreshed', 'success');
+    });
+
+    modalCancel.addEventListener('click', function() {
+        modalOverlay.classList.remove('active');
+    });
+
+    modalSave.addEventListener('click', saveEdit);
+
+    modalOverlay.addEventListener('click', function(e) {
+        if (e.target === this) modalOverlay.classList.remove('active');
+    });
+
+    // ============================================================
+    // INIT
+    // ============================================================
+    loadItems();
+</script>
+
+<script src="admin-easy-editor.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="admin-auth.js"></script>
+    <link rel="stylesheet" href="admin-modern.css" />
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Advisor Analytics</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1200px; margin: 0 auto; padding: 20px; background-color: #f4f7f9; }
+        h1, h2 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        .container { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 20px; }
+        .card { background: #fff; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); padding: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { text-align: left; padding: 12px; border-bottom: 1px solid #ddd; }
+        th { background-color: #3498db; color: white; }
+        tr:nth-child(even) { background-color: #f2f2f2; }
+        tr:hover { background-color: #e8f4fd; }
+        .auth-container { text-align: center; margin: 50px auto; padding: 30px; background: #fff; border-radius: 8px; max-width: 400px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        input[type="password"] { padding: 10px; width: 80%; border: 1px solid #ccc; border-radius: 4px; margin-bottom: 15px; }
+        button { padding: 10px 20px; background-color: #3498db; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+        button:hover { background-color: #2980b9; }
+        #dashboard { display: none; }
+        .total-queries { font-size: 2em; font-weight: bold; color: #2c3e50; text-align: center; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <div id="authContainer" class="auth-container">
+        <h1>Admin Access</h1>
+        <input type="password" id="adminKey" placeholder="Enter Admin Key">
+        <button onclick="fetchAnalytics()">Login</button>
+    </div>
+
+    <div id="dashboard">
+        <h1>📊 AI Advisor Analytics Report</h1>
+        <div id="totalQueries" class="total-queries"></div>
+
+        <div class="container">
+            <div class="card">
+                <h2>Most Frequent Schemes</h2>
+                <table id="schemesTable">
+                    <thead><tr><th>Scheme Name</th><th>Count</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div class="card">
+                <h2>Most Frequent Intents</h2>
+                <table id="intentsTable">
+                     <thead><tr><th>Intent/Mode</th><th>Count</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+        <div class="card" style="margin-top: 20px;">
+            <h2>Last 10 Queries</h2>
+            <table id="lastQueriesTable">
+                <thead><tr><th>Timestamp</th><th>Question</th><th>Intent</th><th>Scheme</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        async function fetchAnalytics() {
+            const adminKey = document.getElementById('adminKey').value;
+            if (!adminKey) {
+                alert('Please enter the current ADMIN_SECRET_KEY configured for this server. The browser cannot read Windows environment variables automatically.');
+                return;
+            }
+
+            try {
+                const response = await fetch('/api/admin/analytics', {
+                    headers: { 'x-admin-key': adminKey }
+                });
+
+                if (!response.ok) {
+                    if (response.status === 401) {
+                        alert('Unauthorized. Invalid admin key.');
+                    } else {
+                        alert('Failed to fetch analytics data.');
+                    }
+                    return;
+                }
+
+                const data = await response.json();
+                if (data.success) {
+                    document.getElementById('authContainer').style.display = 'none';
+                    document.getElementById('dashboard').style.display = 'block';
+                    populateTables(data.report);
+                } else {
+                    alert('Error: ' + data.error);
+                }
+            } catch (error) {
+                console.error('Error fetching analytics:', error);
+                alert('An error occurred while fetching data.');
+            }
+        }
+
+        function populateTables(report) {
+            document.getElementById('totalQueries').innerText = `Total Queries: ${report.totalQueries}`;
+
+            const populate = (tableId, data) => {
+                const tableBody = document.querySelector(`#${tableId} tbody`);
+                tableBody.innerHTML = '';
+                data.forEach(item => {
+                    const row = `<tr><td>${item[0]}</td><td>${item[1]}</td></tr>`;
+                    tableBody.innerHTML += row;
+                });
+            };
+
+            const populateLastQueries = (tableId, data) => {
+                const tableBody = document.querySelector(`#${tableId} tbody`);
+                tableBody.innerHTML = '';
+                data.forEach(item => {
+                    const row = `<tr><td>${new Date(item.timestamp).toLocaleString()}</td><td>${item.question}</td><td>${item.intent}</td><td>${item.schemeName || 'N/A'}</td></tr>`;
+                    tableBody.innerHTML += row;
+                });
+            };
+
+            populate('schemesTable', report.mostFrequentSchemes);
+            populate('intentsTable', report.mostFrequentIntents);
+            populateLastQueries('lastQueriesTable', report.last10Queries);
+        }
+    </script>
+
+<script src="admin-easy-editor.js"></script>
+</body>
+</html>

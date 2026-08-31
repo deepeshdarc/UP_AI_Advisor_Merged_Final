@@ -1,0 +1,18 @@
+{
+  "services/mainHandler.js": "78a7da4e1a621bc5476441f55acaca29cd909edbf0f93cb1d82eb1607d4ebc8d",
+  "services/aiProviderManager.js": "b250e562fd19152f69704010cd5e4035fd6fc66ef1e028f1fb490c437a1a2059",
+  "services/localLlamaService.js": "9f12e9d890db201226ccde61657d7d0d889edbbc113a37650fc6b98b39727dd9",
+  "routes/api.js": "bda98ed0730e54686f82281c623904dc8ddd37311275d2e26c9793efddc0ac5e",
+  "services/comparisonHandler.js": "062ff30fe4be1c5af58407bcb72407714ab8a773f91938fdae4d0764f19bb68c",
+  "services/queryParser.js": "dff6827f82ac22feaf545bd59e7b8bba7f45ecbde5f099bc1d7aada25c749c3f",
+  "services/calculator.js": "ddc24ccecf9aa579c734547717f83310fc70b1bc9c994f0bc8f1d7fc7b97d949",
+  "services/dynamicCalculator.js": "a927b428cc756443271304b11c4fa4a09115de3dc65ee9c55ca23afc05b7fef3",
+  "public/script-improved.js": "b28119fc8386a02ebfb972e033c7726ddfc1d453e1c7bdf155a20a0e3b8d81a5",
+  "public/AIControl.html": "e3921c8ab2383b27f85c49203ed05e773045e0d2278e48ccf41d04705531942b",
+  "public/MasterPage.html": "5267bf1926db2b45bf8f05e08b98badf6b01421f4371b3f1b0246f13421a41da",
+  "test/ai_v50_boundary_selection_order.test.js": "700ad49c83d401105cecf0616acde0e8817c56d7e7a37d8990450881fe4eeecc",
+  "test/ai_v50_local_stream_timeout_policy.test.js": "333dbc81213ed7590baf84c0711752b225087163145c98f6979f1f3e916286f5",
+  "V50_RELEASE_NOTES.md": "0d2d2ce9ba557c8ecfa05fe5cba143da7cfff8438cd931b9a4680dd4e1ab1ff1",
+  "package.json": "a4141534948e9c64684fd31ca64cfb317c5eabcb5504ab14ea3a7ac00746d356",
+  "V50.1_RELEASE_NOTES.md": "f29cbb6d0e920ff2bfae337a00028b86b408498f2bcb036df848fa58c33c33a8"
+}

@@ -1,0 +1,2763 @@
+{
+  "services": [
+    {
+      "eligibility_profile": {
+        "applicant_scope": "business",
+        "age_rule": {
+          "type": "unknown",
+          "min": null,
+          "max": null
+        }
+      },
+      "id": "FORM-001",
+      "name": "MSME Classification",
+      "name_hi": "एमएसएमई वर्गीकरण",
+      "record_type": "Service",
+      "category": "Formulation",
+      "category_hi": "गठन",
+      "description": "Defines Micro, Small, Medium enterprises based on Investment and Turnover.",
+      "description_hi": "निवेश और टर्नओवर के आधार पर सूक्ष्म, लघु, मध्यम उद्यमों की परिभाषा।",
+      "what_is_this": "वर्गीकरण नियम (Classification Rules)",
+      "investment_limits": {
+        "micro": "₹2.5 Cr",
+        "small": "₹25 Cr",
+        "medium": "₹125 Cr"
+      },
+      "turnover_limits": {
+        "micro": "₹10 Cr",
+        "small": "₹100 Cr",
+        "medium": "₹500 Cr"
+      },
+      "benefits_why": "यह तय करता है कि आप Micro, Small या Medium हैं, जिससे आपको पता चलता है कि कौन-सी स्कीम (सब्सिडी, लोन) आपको मिल सकती है।",
+      "key_details_hi": "निवेश: सूक्ष्म ₹2.5Cr, लघु ₹25Cr, मध्यम ₹125Cr; टर्नओवर: सूक्ष्म ₹10Cr, लघु ₹100Cr, मध्यम ₹500Cr",
+      "eligibility": "All Manufacturing & Service enterprises in India",
+      "eligibility_hi": "भारत के सभी विनिर्माण एवं सेवा उद्यम",
+      "launch_date": null,
+      "official_portal": "https://udyamregistration.gov.in/",
+      "go_link": "https://udyamregistration.gov.in/Important.aspx",
+      "keywords": [
+        "MSME",
+        "Classification",
+        "Investment",
+        "Turnover",
+        "Micro",
+        "Small",
+        "Medium"
+      ],
+      "synonyms": [
+        "MSME definition",
+        "Enterprise classification",
+        "Investment limits",
+        "Turnover limits"
+      ],
+      "colloquial_searches": [
+        "MSME kaise bane",
+        "Micro limit",
+        "what is MSME",
+        "MSME kya he",
+        "MSME category",
+        "small business definition",
+        "udyog classification",
+        "investment limit kya he",
+        "turnover limit kya he",
+        "kaun sa udyog hu",
+        "udyog kaise pata karein"
+      ],
+      "common_questions": [
+        "What are limits for micro enterprises?",
+        "What is the turnover limit for small enterprises?",
+        "Who is a medium enterprise?",
+        "How to classify my business?",
+        "How to find my MSME category?"
+      ],
+      "hinglish_queries": [
+        "MSME kaise bane",
+        "Micro limit kya he",
+        "Small enterprise kaise bane",
+        "Udyog classification",
+        "Investment limit kitna he",
+        "Turnover limit kitna he",
+        "Mera MSME kaun si category me aata he"
+      ],
+      "typo_variants": [
+        "MSME clasification",
+        "MSME classfication",
+        "micro limit",
+        "small limit",
+        "medium limit",
+        "invstment limit",
+        "turnnovr limit"
+      ],
+      "related_questions": [
+        "What is MSME?",
+        "Who is eligible for MSME?",
+        "What are the categories of MSME?",
+        "How to check MSME status?"
+      ],
+      "source_url": "https://udyamregistration.gov.in/Important.aspx",
+      "source_type": "official_government_portal",
+      "last_updated": "2026-08-31",
+      "source_verification_note": "Classification thresholds verified against the current official Udyam portal on 2026-08-31; revised criteria apply from 01-04-2025."
+    },
+    {
+      "id": "FORM-002",
+      "name": "Udyam Registration",
+      "eligibility_profile": {
+        "applicant_scope": "business",
+        "age_rule": {
+          "type": "unknown",
+          "min": null,
+          "max": null
+        }
+      },
+      "name_hi": "उद्यम पंजीकरण",
+      "record_type": "Service",
+      "category": "Formulation",
+      "category_hi": "गठन",
+      "description": "Online registration for MSMEs providing Udyam Registration Number (URN).",
+      "description_hi": "एमएसएमई के लिए ऑनलाइन पंजीकरण, उद्यम पंजीकरण संख्या (URN) प्रदान करता है।",
+      "what_is_this": "पंजीकरण सेवा (Registration Service)",
+      "key_outputs": "Udyam Registration Number (URN)",
+      "key_access": [
+        "GeM",
+        "SAMADHAAN",
+        "TReDS"
+      ],
+      "key_benefits": "Official MSME registration identity; access to eligible MSME-linked services and protections subject to scheme rules",
+      "benefits_why": "उद्यम पंजीकरण सरकारी MSME पहचान और कई MSME सेवाओं/लाभों तक पहुँच के लिए उपयोगी है। कुछ योजनाओं में Udyam Registration की शर्त हो सकती है; हर सरकारी योजना के लिए इसे स्वतः अनिवार्य न मानें। पंजीकरण केवल आधिकारिक Udyam पोर्टल से निःशुल्क किया जाता है।",
+      "key_details_hi": "मुख्य आउटपुट: URN; पहुँच: GeM, SAMADHAAN, TReDS; लाभ: निविदा प्राथमिकता, विलंबित भुगतान सुरक्षा",
+      "eligibility": "Proprietor (Aadhaar) / Partner (Aadhaar) / HUF (Karta) / Company (GSTIN+PAN+Auth Signatory)",
+      "eligibility_hi": "Proprietor (आधार) / Partner (आधार) / HUF (कर्ता) / Company (GSTIN+PAN+प्राधिकृत हस्ताक्षरकर्ता)",
+      "launch_date": "2020-07-01",
+      "official_portal": "https://udyamregistration.gov.in/",
+      "go_link": "https://udyamregistration.gov.in/",
+      "keywords": [
+        "Udyam",
+        "Registration",
+        "URN",
+        "GeM",
+        "SAMADHAAN",
+        "TReDS",
+        "MSME Registration",
+        "Udyam Number"
+      ],
+      "synonyms": [
+        "Udyam Registration",
+        "MSME Registration",
+        "Udyam Portal",
+        "Online MSME Registration",
+        "Udyum registration"
+      ],
+      "colloquial_searches": [
+        "Udyam registration online",
+        "URN download",
+        "MSME register kaise karein",
+        "Udyam certificate kaise download karein",
+        "Udyam portal",
+        "MSME registration free he",
+        "Udyam number kya he",
+        "GeM registration",
+        "TReDS kya he",
+        "SAMADHAAN portal",
+        "delayed payment protection",
+        "MSME card kaise banaye",
+        "Udyam certificate download",
+        "Udyum registration"
+      ],
+      "common_questions": [
+        "Is Udyam registration free?",
+        "What documents are required for Udyam?",
+        "How to get Udyam certificate?",
+        "Is Udyam mandatory for MSMEs?",
+        "How to register on GeM?",
+        "What is TReDS?",
+        "What is SAMADHAAN?",
+        "How to get priority in tenders?",
+        "How long does Udyam registration take?"
+      ],
+      "hinglish_queries": [
+        "Udyam registration online kaise karein",
+        "URN kya he",
+        "MSME register kaise karein",
+        "Udyam certificate kaise download karein",
+        "GeM pe kaise register karein",
+        "SAMADHAAN kya he",
+        "TReDS kya he",
+        "tender me priority kaise mile",
+        "MSME card kaise mile",
+        "free registration he kya"
+      ],
+      "typo_variants": [
+        "Udyam rejistrashan",
+        "Udyam registr",
+        "URN nmbr",
+        "GEM portal",
+        "SAMADHAN",
+        "TREDS",
+        "MSME registr",
+        "certifikate download",
+        "Udyum registration"
+      ],
+      "related_questions": [
+        "Is Udyam mandatory?",
+        "What is the fee for Udyam?",
+        "How long does Udyam registration take?",
+        "Can I edit Udyam details?",
+        "What is the benefit of Udyam?",
+        "Can I apply for schemes without Udyam?"
+      ],
+      "application_process": [
+        "Official Udyam portal खोलें: https://udyamregistration.gov.in",
+        "New Registration विकल्प चुनें और Aadhaar verification करें; नए enterprise registration के लिए Aadhaar आवश्यक है.",
+        "PAN verification और basic enterprise details भरें.",
+        "Official address, plant/unit details और अन्य मांगी गई जानकारी भरें.",
+        "Self-declaration के आधार पर registration submit करें.",
+        "Registration पूरा होने पर Udyam Registration Number और online certificate जारी होता है."
+      ],
+      "process_source_url": "https://udyamregistration.gov.in/",
+      "process_verified_on": "2026-08-31",
+      "process_source_type": "official_government_portal",
+      "last_verified": "2026-08-31",
+      "source_url": "https://udyamregistration.gov.in/",
+      "source_verification_note": "Current official Udyam portal checked on 2026-08-31. Scheme-specific Udyam requirements must be checked separately."
+    },
+    {
+      "id": "FORM-003",
+      "name": "Udyam Assist Platform",
+      "eligibility_profile": {
+        "applicant_scope": "business",
+        "age_rule": {
+          "type": "unknown",
+          "min": null,
+          "max": null
+        }
+      },
+      "name_hi": "उद्यम सहायक मंच",
+      "record_type": "Service",
+      "category": "Formulation",
+      "category_hi": "गठन",
+      "description": "Platform for Informal Micro Enterprises (IMEs) registration.",
+      "description_hi": "अनौपचारिक सूक्ष्म उद्यमों (IME) के पंजीकरण के लिए मंच।",
+      "what_is_this": "पंजीकरण सेवा (Registration Service)",
+      "key_outputs": "Udyam-I Number, Udyam Assist Certificate (UAC)",
+      "key_access": "Priority Sector Lending eligibility",
+      "benefits_why": "यह अनौपचारिक (Informal) MSMEs को औपचारिक पहचान (Udyam-I) देता है। लाभ: इससे आपको बैंकों से 'प्रायोरिटी सेक्टर लोन' (Priority Sector Lending) और सरकारी योजनाओं का लाभ मिलना शुरू हो जाता है।",
+      "key_details_hi": "मुख्य आउटपुट: Udyam-I, UAC; लाभ: प्राथमिकता क्षेत्र ऋण",
+      "eligibility": "Informal Micro Enterprises (IMEs) supported by SCBs/MFIs/NBFCs",
+      "eligibility_hi": "SCBs/MFIs/NBFCs द्वारा समर्थित अनौपचारिक सूक्ष्म उद्यम",
+      "launch_date": "2023-01-11",
+      "official_portal": "https://www.udyamassist.gov.in",
+      "go_link": "https://www.udyamassist.gov.in",
+      "keywords": [
+        "Udyam Assist",
+        "IME",
+        "SIDBI",
+        "Informal MSME",
+        "Priority Sector Lending"
+      ],
+      "synonyms": [
+        "Udyam Assist",
+        "Udyam-I",
+        "UAP",
+        "IME Registration"
+      ],
+      "colloquial_searches": [
+        "Informal MSME registration",
+        "Udyam I registration",
+        "Udyam Assist Certificate",
+        "IME registration",
+        "informal business registration",
+        "priority sector lending kya he",
+        "bank loan kaise lein",
+        "bina GST MSME",
+        "chhota udyog"
+      ],
+      "common_questions": [
+        "Who can register under UAP?",
+        "What is Udyam Assist?",
+        "What is Udyam-I number?",
+        "How to get priority sector lending?",
+        "How to get loan for informal business?",
+        "Can I register without GST?"
+      ],
+      "hinglish_queries": [
+        "Informal MSME registration kya he",
+        "Udyam I number kya he",
+        "Udyam Assist Certificate kaise mile",
+        "priority sector lending kya he",
+        "bank loan kaise lein",
+        "informal business loan",
+        "bina GST wala MSME kaise register karein",
+        "loan chahiye"
+      ],
+      "typo_variants": [
+        "Udyam asssit",
+        "Udyam-I numbr",
+        "UAC certifiket",
+        "infrml MSME",
+        "SIDBI",
+        "priority sector lending",
+        "IME"
+      ],
+      "related_questions": [
+        "What is the difference between Udyam and Udyam Assist?",
+        "Who is eligible for UAP?",
+        "What documents are needed for UAP?",
+        "How to get Udyam-I number?",
+        "Can I get loan through UAP?"
+      ]
+    },
+    {
+      "id": "GRIEV-001",
+      "name": "MSFEC Councils for Delayed Payments (ODR)",
+      "eligibility_profile": {
+        "applicant_scope": "business",
+        "age_rule": {
+          "type": "unknown",
+          "min": null,
+          "max": null
+        }
+      },
+      "name_hi": "एमएसएफईसी विलंबित भुगतान परिषद",
+      "record_type": "Service",
+      "category": "Grievance",
+      "category_hi": "शिकायत निवारण",
+      "description": "Online Dispute Resolution (ODR) for delayed payments.",
+      "description_hi": "विलंबित भुगतानों के लिए ऑनलाइन विवाद समाधान (ODR)",
+      "what_is_this": "शिकायत निवारण मंच (Grievance Platform)",
+      "process_tier_1": "Pre-MSEC: Digital Guided Pathway / Unmanned Negotiation",
+      "process_tier_2": "Statutory MSEC: Conciliation/Mediation/Arbitration",
+      "process_tier_3": "End-to-end digital case management (e-filing, hearings, awards)",
+      "benefits_why": "यह आपके विलंबित (Delayed) भुगतान को रोकने का कानूनी मंच है। बिना लंबी अदालती कार्यवाही के, यह डिजिटल माध्यम से आपके पैसे दिलाने में मदद करता है (Conciliation/Arbitration).",
+      "key_details_hi": "स्तर 1: प्री-एमएसईसी (डिजिटल वार्ता); स्तर 2: MSEC (सुलह/मध्यस्थता/पंचाट); स्तर 3: डिजिटल केस प्रबंधन",
+      "eligibility": "MSMEs with delayed payment issues",
+      "eligibility_hi": "विलंबित भुगतान समस्याओं वाले MSME",
+      "launch_date": "2006",
+      "official_portal": null,
+      "go_link": null,
+      "keywords": [
+        "MSFEC",
+        "Delayed Payment",
+        "ODR",
+        "MSMED Act",
+        "Arbitration",
+        "Conciliation",
+        "Payment Recovery"
+      ],
+      "synonyms": [
+        "ODR",
+        "MSFEC",
+        "Payment Recovery",
+        "Dispute Resolution"
+      ],
+      "colloquial_searches": [
+        "Payment nahi mil raha kya karein",
+        "paisa fas gaya",
+        "paise nahi aaye",
+        "buyer ne payment nahi di",
+        "dhoka ho gaya",
+        "fraud kiya",
+        "MSME payment recovery",
+        "ODR portal",
+        "MSFEC kya he",
+        "arbitration kya he",
+        "conciliation kya he",
+        "digital dispute resolution",
+        "legal notice kaise bheje"
+      ],
+      "common_questions": [
+        "How to file complaint for delayed payment?",
+        "What is ODR portal?",
+        "What is MSFEC?",
+        "What is conciliation?",
+        "What is arbitration?",
+        "How to recover payment from buyer?",
+        "What if buyer doesn't pay after 60 days?",
+        "Can I file legal case?"
+      ],
+      "hinglish_queries": [
+        "Payment nahi mil raha kya karein",
+        "paisa fas gaya he",
+        "paise nahi aaye",
+        "buyer ne fraud kiya",
+        "MSME payment complaint kaise karein",
+        "ODR portal kya he",
+        "MSFEC kya he",
+        "arbitration kya he",
+        "conciliation kya he",
+        "buyer se payment kaise recover karein",
+        "legal action kaise lein",
+        "court case karein"
+      ],
+      "typo_variants": [
+        "MSFEC",
+        "ODR",
+        "MSMED act",
+        "arbtration",
+        "conciliation",
+        "payment recovery",
+        "delayd payment",
+        "complaint",
+        "paisaa fas",
+        "paise nahi",
+        "dhoka",
+        "fraud",
+        "legel notice"
+      ],
+      "related_questions": [
+        "What is the timeline for delayed payment complaint?",
+        "Is there any fee for ODR?",
+        "Can I file complaint online?",
+        "What happens after complaint?",
+        "How long does arbitration take?"
+      ]
+    },
+    {
+      "id": "MKT-011",
+      "name": "GeM Portal (Government e-Marketplace)",
+      "eligibility_profile": {
+        "applicant_scope": "business",
+        "age_rule": {
+          "type": "unknown",
+          "min": null,
+          "max": null
+        }
+      },
+      "name_hi": "जीईएम पोर्टल (सरकारी ई-मार्केटप्लेस)",
+      "record_type": "Service",
+      "category": "Procurement",
+      "category_hi": "खरीदारी",
+      "description": "Centralized public procurement portal for government departments.",
+      "description_hi": "सरकारी विभागों के लिए केंद्रीकृत सार्वजनिक खरीद पोर्टल।",
+      "what_is_this": "खरीदारी पोर्टल (Procurement Portal)",
+      "key_outputs": "Transparent bidding",
+      "msme_benefits": "Ease of Doing Business (EoDB)",
+      "process_features": "Standardized tenders",
+      "benefits_why": "यह पोर्टल MSMEs को सरकारी विभागों को सीधा सामान बेचने का मौका देता है। लाभ: पारदर्शी बोली, समय पर भुगतान, और बिचौलियों (Middlemen) को हटाकर सीधी खरीदारी।",
+      "key_details_hi": "मुख्य विशेषताएँ: पारदर्शी बोली; MSME लाभ: EoDB; प्रक्रिया: मानकीकृत निविदाएँ",
+      "eligibility": "All Central/State Govt Ministries, PSUs, Suppliers",
+      "eligibility_hi": "सभी केंद्र/राज्य मंत्रालय, PSU, आपूर्तिकर्ता",
+      "launch_date": "2016",
+      "official_portal": "https://gem.gov.in",
+      "go_link": "https://gem.gov.in",
+      "keywords": [
+        "GeM",
+        "Tenders",
+        "Procurement",
+        "Public Buying",
+        "Government Tenders",
+        "EoDB"
+      ],
+      "synonyms": [
+        "Government e-Marketplace",
+        "GeM Portal",
+        "Tender Portal",
+        "Public Procurement Portal"
+      ],
+      "colloquial_searches": [
+        "Sarkari tender kaise paayein",
+        "GeM portal registration",
+        "government tender kaise lein",
+        "GeM par kaise bechein",
+        "GeM buyer registration",
+        "GeM seller registration",
+        "public procurement",
+        "government order kaise lein",
+        "bid kaise karein",
+        "sarkaari sauda"
+      ],
+      "common_questions": [
+        "How to register on GeM?",
+        "How to sell on GeM?",
+        "How to get government tenders?",
+        "Is GeM free for MSMEs?",
+        "What is EoDB?",
+        "How to participate in government procurement?",
+        "What is the bidding process on GeM?"
+      ],
+      "hinglish_queries": [
+        "GeM portal kaise use karein",
+        "sarkari tender kaise lein",
+        "GeM seller kaise bane",
+        "government tender kaise paayein",
+        "public procurement kya he",
+        "EoDB kya he",
+        "e-tender kaise bhare",
+        "bid kaise karein"
+      ],
+      "typo_variants": [
+        "GeM portal",
+        "Gem",
+        "GEM",
+        "government e-marketplace",
+        "tender",
+        "procurement",
+        "public buying",
+        "EODB",
+        "bid",
+        "etender"
+      ],
+      "related_questions": [
+        "Can I sell on GeM without Udyam?",
+        "Is GeM free?",
+        "How to get paid on GeM?",
+        "What are the categories on GeM?",
+        "How to find tenders on GeM?"
+      ]
+    },
+    {
+      "id": "DIRECTORY-001",
+      "name": "District Industries Centre Directory",
+      "name_hi": "जिला उद्योग केंद्र निर्देशिका",
+      "record_type": "Service",
+      "category": "District Directory",
+      "category_hi": "जिला निर्देशिका",
+      "service_subtype": "district_directory",
+      "description": "District-level District Industries Centre directory for district office information.",
+      "description_hi": "जिला स्तर के जिला उद्योग केंद्र कार्यालयों की निर्देशिका।",
+      "districts": [
+        {
+          "id": "UP-D01",
+          "name": "Agra",
+          "name_hi": "आगरा",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://agra.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Stone/Marble Engraving Handicrafts",
+            "Petha Industry",
+            "Leather Products & Footwear"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D02",
+          "name": "Aligarh",
+          "name_hi": "अलीगढ़",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://aligarh.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Locks & Hardware",
+            "Metal Craft"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D03",
+          "name": "Prayagraj",
+          "name_hi": "प्रयागराज",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Allahabad",
+            "Prayag",
+            "इलाहाबाद",
+            "प्रयागराज"
+          ],
+          "official_district_portal": "https://prayagraj.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Moonj Products",
+            "Food Processing"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D04",
+          "name": "Ambedkar Nagar",
+          "name_hi": "अंबेडकर नगर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://ambedkarnagar.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Textile Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D05",
+          "name": "Amethi",
+          "name_hi": "अमेठी",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://amethi.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Moonj Products",
+            "Food Processing"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D06",
+          "name": "Amroha",
+          "name_hi": "अमरोहा",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://amroha.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Dholak (Musical Instruments)",
+            "Metal & Wooden Handicrafts",
+            "Readymade Garments"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D07",
+          "name": "Auraiya",
+          "name_hi": "औरैया",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://auraiya.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Dairy Processing (Desi Ghee)",
+            "Dairy Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D08",
+          "name": "Azamgarh",
+          "name_hi": "आजमगढ़",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://azamgarh.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Black Pottery",
+            "Silk Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D09",
+          "name": "Baghpat",
+          "name_hi": "बागपत",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Bagpat",
+            "Baghpat",
+            "बागपत"
+          ],
+          "official_district_portal": "https://baghpat.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Home Decor Products",
+            "Agricultural Implements & related accessories"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D10",
+          "name": "Bahraich",
+          "name_hi": "बहराइच",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://bahraich.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Wheat Stalk Handicrafts",
+            "Food Processing"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D11",
+          "name": "Ballia",
+          "name_hi": "बलिया",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://ballia.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Bindi",
+            "Sattu Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D12",
+          "name": "Balrampur",
+          "name_hi": "बलरामपुर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://balrampur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Food Processing (Pulses)"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D13",
+          "name": "Banda",
+          "name_hi": "बांदा",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://banda.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Shazar Stone Craft"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D14",
+          "name": "Barabanki",
+          "name_hi": "बाराबंकी",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://barabanki.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Handloom Products",
+            "Textile Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D15",
+          "name": "Bareilly",
+          "name_hi": "बरेली",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://bareilly.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Zari Zardozi",
+            "Bamboo Products",
+            "Wooden Products",
+            "Goldsmith Work"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D16",
+          "name": "Basti",
+          "name_hi": "बस्ती",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://basti.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Wood Craft",
+            "Vinegar Products (sirka)"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D17",
+          "name": "Bijnor",
+          "name_hi": "बिजनौर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://bijnor.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Wood Craft",
+            "Brushes & Related Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D18",
+          "name": "Budaun",
+          "name_hi": "बदायूं",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Badaun",
+            "Budaun",
+            "बदायूं"
+          ],
+          "official_district_portal": "https://budaun.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Zari Zardozi"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D19",
+          "name": "Bulandshahr",
+          "name_hi": "बुलंदशहर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://bulandshahr.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Ceramic Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-CHA",
+          "name": "Chandauli",
+          "name_hi": "चंदौली",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "chandauli"
+          ],
+          "dic": {
+            "office_name": "District Industries Centre, Chandauli",
+            "address": "Gautam Nagar, Chandauli, Uttar Pradesh 232104",
+            "phone": "05412-262820",
+            "email": null,
+            "gmaps_link": "https://www.google.com/maps/search/?api=1&query=District%20Industries%20Centre%20Gautam%20Nagar%20Chandauli%2C%20Uttar%20Pradesh",
+            "data_status": "legacy_directory_plus_current_listing",
+            "verification_note": "Address supported by current public listing; phone comes from older DIC directory evidence. Confirm by phone before travel."
+          },
+          "official_district_portal": "https://chandauli.nic.in/",
+          "coverage_status": "dic_detail_available",
+          "odop_products": [
+            "Zari Zardozi",
+            "Black Rice"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D21",
+          "name": "Chitrakoot",
+          "name_hi": "चित्रकूट",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://chitrakoot.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Wooden Toys",
+            "Woodcraft Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D22",
+          "name": "Deoria",
+          "name_hi": "देवरिया",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://deoria.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Decorative Products",
+            "Embroidery Weaving Related Products",
+            "Readymade Garments"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D23",
+          "name": "Etah",
+          "name_hi": "एटा",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://etah.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Ghungroo Bells",
+            "Brass Products",
+            "Chicory Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D24",
+          "name": "Etawah",
+          "name_hi": "इटावा",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Etawah",
+            "इटावा"
+          ],
+          "official_district_portal": "https://etawah.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Textile Embroidery",
+            "Tailoring",
+            "Textile Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D25",
+          "name": "Ayodhya",
+          "name_hi": "अयोध्या",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Faizabad",
+            "Ayodhya Dham",
+            "फैजाबाद",
+            "अयोध्या"
+          ],
+          "official_district_portal": "https://ayodhya.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Jaggery Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D26",
+          "name": "Farrukhabad",
+          "name_hi": "फर्रुखाबाद",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://farrukhabad.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Textile Printing",
+            "Zari Zardozi"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D27",
+          "name": "Fatehpur",
+          "name_hi": "फतेहपुर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://fatehpur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Bed Sheet",
+            "Iron Fabrication"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D28",
+          "name": "Firozabad",
+          "name_hi": "फिरोजाबाद",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://firozabad.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Glass Products",
+            "Food Processing"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D29",
+          "name": "Gautam Buddha Nagar",
+          "name_hi": "गौतम बुद्ध नगर",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Noida",
+            "Gautam Budh Nagar",
+            "गौतम बुद्ध नगर"
+          ],
+          "official_district_portal": "https://gbnagar.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Readymade Garments",
+            "Textile Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D30",
+          "name": "Ghaziabad",
+          "name_hi": "गाजियाबाद",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://ghaziabad.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Engineering Products",
+            "Metal Products",
+            "Textile & Apparel"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-GHA",
+          "name": "Ghazipur",
+          "name_hi": "गाज़ीपुर",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "ghazipur",
+            "gazipur"
+          ],
+          "dic": {
+            "office_name": "District Industries Centre, Ghazipur",
+            "address": "Ghazipur Ho, Ghazipur, Uttar Pradesh 233001",
+            "phone": "0548-2221210",
+            "email": null,
+            "gmaps_link": "https://www.google.com/maps/search/?api=1&query=District%20Industries%20Centre%20Ghazipur%2C%20Uttar%20Pradesh",
+            "data_status": "legacy_directory_plus_current_listing",
+            "verification_note": "Phone/address cross-checked against available current directory/listing evidence on 2026-08-31; confirm by phone before travel."
+          },
+          "official_district_portal": "https://ghazipur.nic.in/",
+          "coverage_status": "dic_detail_available",
+          "odop_products": [
+            "Jute Wall Hangings"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D32",
+          "name": "Gonda",
+          "name_hi": "गोंडा",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://gonda.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Food Processing (Pulses)"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D33",
+          "name": "Gorakhpur",
+          "name_hi": "गोरखपुर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://gorakhpur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Terracotta",
+            "Readymade Garments"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D34",
+          "name": "Hamirpur",
+          "name_hi": "हमीरपुर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://hamirpur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Footwear",
+            "Metal Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D35",
+          "name": "Hapur",
+          "name_hi": "हापुड़",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://hapur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Home Decor Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D36",
+          "name": "Hardoi",
+          "name_hi": "हरदोई",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://hardoi.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Handloom Products",
+            "Textile Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D37",
+          "name": "Hathras",
+          "name_hi": "हाथरस",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://hathras.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Heeng Processing",
+            "Readymade Garments"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D38",
+          "name": "Jalaun",
+          "name_hi": "जालौन",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://jalaun.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Handmade Paper",
+            "Pea Processing"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-JAU",
+          "name": "Jaunpur",
+          "name_hi": "जौनपुर",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "jaun pur"
+          ],
+          "dic": {
+            "office_name": "District Industries Center, Jaunpur",
+            "address": "Industrial Area, Sipah, Line Bazar, Jaunpur, UP 222002",
+            "phone": "05452-261445",
+            "email": "dicjaunpur@up.gov.in",
+            "gmaps_link": "https://www.google.com/maps/search/?api=1&query=District%20Industries%20Center%2C%20Jaunpur%2C%20Jaunpur%2C%20Uttar%20Pradesh",
+            "data_status": "existing_record"
+          },
+          "official_district_portal": "https://jaunpur.nic.in/",
+          "coverage_status": "dic_detail_available",
+          "odop_products": [
+            "Woolen Durrie"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D40",
+          "name": "Jhansi",
+          "name_hi": "झांसी",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://jhansi.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Soft Toys",
+            "Textile Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D41",
+          "name": "Kannauj",
+          "name_hi": "कन्नौज",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://kannauj.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Itra (Scents), Perfume Products",
+            "Incense Sticks & Dhoopbatti Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D42",
+          "name": "Kanpur Dehat",
+          "name_hi": "कानपुर देहात",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://kanpurdehat.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Aluminium utensils",
+            "Plastic Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D43",
+          "name": "Kanpur Nagar",
+          "name_hi": "कानपुर नगर",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Kanpur",
+            "कानपुर नगर"
+          ],
+          "official_district_portal": "https://kanpurnagar.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Leather Products",
+            "Textile Products",
+            "Hosiery & Textile products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D44",
+          "name": "Kasganj",
+          "name_hi": "कासगंज",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://kasganj.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Zari Zardozi"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D45",
+          "name": "Kaushambi",
+          "name_hi": "कौशांबी",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://kaushambi.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Food Processing (Guava)",
+            "Food Processing (Banana)"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D46",
+          "name": "Kushi Nagar",
+          "name_hi": "कुशीनगर",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Kushinagar",
+            "कुशीनगर",
+            "Kushi Nagar"
+          ],
+          "official_district_portal": "https://kushinagar.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Banana Fibre Products",
+            "Banana Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D47",
+          "name": "Lakhimpur Kheri",
+          "name_hi": "लखीमपुर खीरी",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Lakhimpur",
+            "Lakhimpur Kheri",
+            "लखीमपुर खीरी"
+          ],
+          "official_district_portal": "https://kheri.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Tribal Craft",
+            "Jaggery"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D48",
+          "name": "Lalitpur",
+          "name_hi": "ललितपुर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://lalitpur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Zari-Silk Saree",
+            "Hosiery Products",
+            "Readymade Garments",
+            "Food Processing"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D49",
+          "name": "Lucknow",
+          "name_hi": "लखनऊ",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://lucknow.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Chikankari",
+            "Zari Zardozi"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D50",
+          "name": "Maharajganj",
+          "name_hi": "महाराजगंज",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://maharajganj.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Furniture"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D51",
+          "name": "Mahoba",
+          "name_hi": "महोबा",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://mahoba.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Gaura Stone Craft",
+            "Metal Craft"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D52",
+          "name": "Mainpuri",
+          "name_hi": "मैनपुरी",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://mainpuri.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Tarakashi Art",
+            "Textile Products, Tailoring & Cloth Embroidery"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D53",
+          "name": "Mathura",
+          "name_hi": "मथुरा",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://mathura.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Sanitation Related Equipment",
+            "Thakur Ji Attire",
+            "Decorative Idols & Kanthi Mala Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D54",
+          "name": "Mau",
+          "name_hi": "मऊ",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Maunath Bhanjan",
+            "Mau",
+            "मऊ"
+          ],
+          "official_district_portal": "https://mau.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Textile Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D55",
+          "name": "Meerut",
+          "name_hi": "मेरठ",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://meerut.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Sports Goods"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D56",
+          "name": "Mirzapur",
+          "name_hi": "मिर्जापुर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://mirzapur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Carpets",
+            "Metal Udyog Brass"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D57",
+          "name": "Moradabad",
+          "name_hi": "मुरादाबाद",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://moradabad.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Metal Craft"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D58",
+          "name": "Muzaffar Nagar",
+          "name_hi": "मुजफ्फर नगर",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Muzaffarnagar",
+            "मुजफ्फरनगर",
+            "Muzaffar Nagar"
+          ],
+          "official_district_portal": "https://muzaffarnagar.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Jaggery"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D59",
+          "name": "Pilibhit",
+          "name_hi": "पीलीभीत",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://pilibhit.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Flutes",
+            "Wooden Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D60",
+          "name": "Pratapgarh",
+          "name_hi": "प्रतापगढ़",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://pratapgarh.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Amla Products",
+            "Food Processing"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D61",
+          "name": "Raebareli",
+          "name_hi": "रायबरेली",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Rae Bareli",
+            "रायबरेली",
+            "Raebareli"
+          ],
+          "official_district_portal": "https://raebareli.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Woodcraft (Woodwork)"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D62",
+          "name": "Rampur",
+          "name_hi": "रामपुर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://rampur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Zari Patchwork",
+            "Mentha",
+            "Patchwork With Applique Work"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D63",
+          "name": "Saharanpur",
+          "name_hi": "सहारनपुर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://saharanpur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Wood Craft (Wood Carving)",
+            "Hosiery Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D64",
+          "name": "Sambhal",
+          "name_hi": "संभल",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://sambhal.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Horn & Bone Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D65",
+          "name": "Sant Kabir Nagar",
+          "name_hi": "संत कबीर नगर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://sknagar.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Brass Utensils",
+            "Hosiery Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D66",
+          "name": "Sant Ravidas Nagar",
+          "name_hi": "संत रविदास नगर",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Bhadohi",
+            "Sant Ravidas Nagar Bhadohi",
+            "भदोही"
+          ],
+          "official_district_portal": "https://bhadohi.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Carpets"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D67",
+          "name": "Shahjahanpur",
+          "name_hi": "शाहजहांपुर",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Shahjahanpur",
+            "शाहजहांपुर"
+          ],
+          "official_district_portal": "https://shahjahanpur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Zari Zardozi"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D68",
+          "name": "Shamali",
+          "name_hi": "शामली",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Shamli",
+            "शामली"
+          ],
+          "official_district_portal": "https://shamli.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Iron Fabrication",
+            "Rim & Axle"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D69",
+          "name": "Shravasti",
+          "name_hi": "श्रावस्ती",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://shravasti.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Tribal Craft",
+            "Furniture"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D70",
+          "name": "Siddharth Nagar",
+          "name_hi": "सिद्धार्थनगर",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "Siddharthnagar",
+            "सिद्धार्थनगर",
+            "Siddharth Nagar"
+          ],
+          "official_district_portal": "https://siddharthnagar.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Kala Namak Chawal"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D71",
+          "name": "Sitapur",
+          "name_hi": "सीतापुर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://sitapur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Durrie"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D72",
+          "name": "Sonbhadra",
+          "name_hi": "सोनभद्र",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://sonbhadra.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Carpets"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D73",
+          "name": "Sultanpur",
+          "name_hi": "सुल्तानपुर",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://sultanpur.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Moonj Products",
+            "Iron & Steel Fabrication"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-D74",
+          "name": "Unnao",
+          "name_hi": "उन्नाव",
+          "state": "Uttar Pradesh",
+          "aliases": [],
+          "official_district_portal": "https://unnao.nic.in/",
+          "coverage_status": "district_profile_only",
+          "dic": null,
+          "verification_note": "District is covered for official district-portal discovery, but a verified DIC office address/phone/email was not located in the current official source set; do not infer or invent DIC contact details.",
+          "odop_products": [
+            "Zari Zardozi",
+            "Leather Products"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        },
+        {
+          "id": "UP-VAR",
+          "name": "Varanasi",
+          "name_hi": "वाराणसी",
+          "state": "Uttar Pradesh",
+          "aliases": [
+            "banaras",
+            "kashi"
+          ],
+          "dic": {
+            "office_name": "District Industries Center, Varanasi",
+            "address": "Lahartara, Varanasi, Uttar Pradesh 221002",
+            "phone": "0542-2372125",
+            "email": "dicvaranasi@up.gov.in",
+            "gmaps_link": "https://www.google.com/maps/search/?api=1&query=District%20Industries%20Center%2C%20Varanasi%2C%20Varanasi%2C%20Uttar%20Pradesh",
+            "data_status": "government_listing_current_address",
+            "verification_note": "Address cross-checked against a Government e-Marketplace bid document identifying the District Industries Promotion and Entrepreneurship Development Centre, Varanasi, Lahartara, 221002; confirm office details by phone before travel.",
+            "source_url": "https://bidplus.gem.gov.in/showbidDocument/7004316",
+            "verified_on": "2026-08-31"
+          },
+          "official_district_portal": "https://varanasi.nic.in/",
+          "coverage_status": "dic_detail_available",
+          "odop_products": [
+            "Silk Products",
+            "Gulabi Meenakari",
+            "Wooden Toys"
+          ],
+          "odop_source_url": "https://odopup.in/en/districts",
+          "odop_verified_on": "2026-08-31",
+          "odop_data_status": "official_current_portal"
+        }
+      ],
+      "keywords": [
+        "DIC",
+        "District Industries Centre",
+        "District Industries Center",
+        "जिला उद्योग केंद्र",
+        "डीआईसी"
+      ],
+      "colloquial_searches": [
+        "DIC office",
+        "district industries office",
+        "जिला उद्योग केंद्र"
+      ],
+      "related_questions": [
+        "DIC office",
+        "District Industries Centre",
+        "जिला उद्योग केंद्र"
+      ],
+      "last_updated": "2026-08-31",
+      "source_url": "https://nri.up.gov.in/en/page/district-profiles",
+      "source_verification_note": "State has 75 districts and all 75 official district portal links are represented. Current ODOP district-wise products are also mapped for all 75 districts from the official ODOP portal. DIC contact details are only populated where verified current/traceable data is available; missing DIC details are not inferred.",
+      "coverage_summary": {
+        "state": "Uttar Pradesh",
+        "district_count": 75,
+        "dic_detail_records": 4,
+        "district_profile_only_records": 71,
+        "official_district_portal_basis": "Government of Uttar Pradesh district profile list",
+        "odop_product_detail_records": 75,
+        "odop_source": "https://odopup.in/en/districts"
+      },
+      "benefits": [
+        "Find the official district portal and, where verified, DIC office contact details."
+      ],
+      "benefits_hi": [
+        "आधिकारिक जिला पोर्टल और जहाँ सत्यापित हो वहाँ DIC कार्यालय की संपर्क जानकारी खोजने में मदद।"
+      ],
+      "application_portal": "https://nri.up.gov.in/en/page/district-profiles",
+      "eligibility": "Not an eligibility-based scheme; it is a district-office information service.",
+      "eligibility_hi": "यह पात्रता-आधारित योजना नहीं है; यह जिला कार्यालय जानकारी सेवा है।"
+    },
+    {
+      "id": "CONCEPT-001",
+      "name": "zed",
+      "name_hi": "zed",
+      "record_type": "Service",
+      "service_subtype": "concept_definition",
+      "category": "Concept Definition",
+      "description": "**ZED (जीरो डिफेक्ट जीरो इफेक्ट)**\n\nZED (जीरो डिफेक्ट जीरो इफेक्ट) MSMEs के लिए एक प्रमाणन (certification) है। इसका उद्देश्य है कि उत्पाद बिना किसी दोष (Zero Defect) के बनें और पर्यावरण पर कोई बुरा प्रभाव (Zero Effect) न डालें। ZED सर्टिफाइड MSMEs को कई योजनाओं में प्राथमिकता और छूट मिलती है।",
+      "description_hi": "**ZED (जीरो डिफेक्ट जीरो इफेक्ट)**\n\nZED (जीरो डिफेक्ट जीरो इफेक्ट) MSMEs के लिए एक प्रमाणन (certification) है। इसका उद्देश्य है कि उत्पाद बिना किसी दोष (Zero Defect) के बनें और पर्यावरण पर कोई बुरा प्रभाव (Zero Effect) न डालें। ZED सर्टिफाइड MSMEs को कई योजनाओं में प्राथमिकता और छूट मिलती है।",
+      "keywords": [
+        "zed",
+        "zero defect",
+        "जेडईडी",
+        "Zero Defect Zero Effect"
+      ],
+      "synonyms": [
+        "zed",
+        "zero defect",
+        "जेडईडी",
+        "Zero Defect Zero Effect"
+      ],
+      "colloquial_searches": [
+        "zed",
+        "zero defect",
+        "जेडईडी",
+        "Zero Defect Zero Effect"
+      ],
+      "related_questions": [
+        "zed",
+        "zero defect",
+        "जेडईडी",
+        "Zero Defect Zero Effect"
+      ],
+      "status": "Active",
+      "source_type": "internal_data_record"
+    },
+    {
+      "id": "CONCEPT-002",
+      "name": "carpenter",
+      "name_hi": "carpenter",
+      "record_type": "Service",
+      "service_subtype": "concept_definition",
+      "category": "Concept Definition",
+      "description": "**बढ़ई (Carpenter)** – बढ़ई के लिए **Vishwakarma Shram Samman Yojana (VSSY)** सबसे उपयुक्त है, जिसमें 10 दिन का निःशुल्क प्रशिक्षण और उन्नत टूलकिट दिया जाता है। इसके अलावा, **ODOP Toolkit** और **PMEGP** (लोन) का भी लाभ लिया जा सकता है।",
+      "description_hi": "**बढ़ई (Carpenter)** – बढ़ई के लिए **Vishwakarma Shram Samman Yojana (VSSY)** सबसे उपयुक्त है, जिसमें 10 दिन का निःशुल्क प्रशिक्षण और उन्नत टूलकिट दिया जाता है। इसके अलावा, **ODOP Toolkit** और **PMEGP** (लोन) का भी लाभ लिया जा सकता है।",
+      "keywords": [
+        "carpenter",
+        "बढ़ई",
+        "badhai"
+      ],
+      "synonyms": [
+        "carpenter",
+        "बढ़ई",
+        "badhai"
+      ],
+      "colloquial_searches": [
+        "carpenter",
+        "बढ़ई",
+        "badhai"
+      ],
+      "related_questions": [
+        "carpenter",
+        "बढ़ई",
+        "badhai"
+      ],
+      "status": "Active",
+      "source_type": "internal_data_record"
+    },
+    {
+      "id": "CONCEPT-004",
+      "name": "treds",
+      "name_hi": "treds",
+      "record_type": "Service",
+      "service_subtype": "concept_definition",
+      "category": "Concept Definition",
+      "description": "**TReDS (Trade Receivables Discounting System)** एक इलेक्ट्रॉनिक प्लेटफॉर्म व्यवस्था है जिसके माध्यम से MSME व्यापारिक receivables को financiers के माध्यम से discount/finance कराया जा सकता है। यह working-capital liquidity तक पहुँच बेहतर करने में मदद कर सकता है।",
+      "description_hi": "**TReDS (Trade Receivables Discounting System)** एक इलेक्ट्रॉनिक प्लेटफॉर्म व्यवस्था है जिसके माध्यम से MSME व्यापारिक receivables को financiers के माध्यम से discount/finance कराया जा सकता है। यह working-capital liquidity तक पहुँच बेहतर करने में मदद कर सकता है।",
+      "keywords": [
+        "treds",
+        "treDS",
+        "trade receivables",
+        "ट्रेड रिसीवेबल्स"
+      ],
+      "synonyms": [
+        "treds",
+        "treDS",
+        "trade receivables",
+        "ट्रेड रिसीवेबल्स"
+      ],
+      "colloquial_searches": [
+        "treds",
+        "treDS",
+        "trade receivables",
+        "ट्रेड रिसीवेबल्स"
+      ],
+      "related_questions": [
+        "treds",
+        "treDS",
+        "trade receivables",
+        "ट्रेड रिसीवेबल्स"
+      ],
+      "status": "Active",
+      "source_type": "internal_data_record"
+    },
+    {
+      "id": "CONCEPT-005",
+      "name": "spv",
+      "name_hi": "spv",
+      "record_type": "Service",
+      "service_subtype": "concept_definition",
+      "category": "Concept Definition",
+      "description": "**SPV (Special Purpose Vehicle)** किसी खास परियोजना या उद्देश्य के लिए बनाई गई अलग कानूनी/संगठनात्मक इकाई होती है। किसी scheme में SPV की भूमिका, योगदान और पात्रता संबंधित scheme के JSON data के अनुसार बदल सकती है।",
+      "description_hi": "**SPV (Special Purpose Vehicle)** किसी खास परियोजना या उद्देश्य के लिए बनाई गई अलग कानूनी/संगठनात्मक इकाई होती है। किसी scheme में SPV की भूमिका, योगदान और पात्रता संबंधित scheme के JSON data के अनुसार बदल सकती है।",
+      "keywords": [
+        "spv",
+        "special purpose vehicle",
+        "विशेष प्रयोजन वाहन"
+      ],
+      "synonyms": [
+        "spv",
+        "special purpose vehicle",
+        "विशेष प्रयोजन वाहन"
+      ],
+      "colloquial_searches": [
+        "spv",
+        "special purpose vehicle",
+        "विशेष प्रयोजन वाहन"
+      ],
+      "related_questions": [
+        "spv",
+        "special purpose vehicle",
+        "विशेष प्रयोजन वाहन"
+      ],
+      "status": "Active",
+      "source_type": "internal_data_record"
+    },
+    {
+      "id": "CONCEPT-006",
+      "name": "cfc",
+      "name_hi": "cfc",
+      "record_type": "Service",
+      "service_subtype": "concept_definition",
+      "category": "Concept Definition",
+      "description": "**CFC (Common Facility Centre)** ऐसी साझा सुविधा है जिसका उपयोग किसी cluster या जुड़े हुए enterprises/artisans द्वारा common machinery, testing, processing, training या अन्य साझा सुविधाओं के लिए किया जा सकता है। किसी specific CFC scheme के funding rules अलग हो सकते हैं।",
+      "description_hi": "**CFC (Common Facility Centre)** ऐसी साझा सुविधा है जिसका उपयोग किसी cluster या जुड़े हुए enterprises/artisans द्वारा common machinery, testing, processing, training या अन्य साझा सुविधाओं के लिए किया जा सकता है। किसी specific CFC scheme के funding rules अलग हो सकते हैं।",
+      "keywords": [
+        "cfc",
+        "common facility centre",
+        "common facility centres",
+        "सामान्य सुविधा केंद्र"
+      ],
+      "synonyms": [
+        "cfc",
+        "common facility centre",
+        "common facility centres",
+        "सामान्य सुविधा केंद्र"
+      ],
+      "colloquial_searches": [
+        "cfc",
+        "common facility centre",
+        "common facility centres",
+        "सामान्य सुविधा केंद्र"
+      ],
+      "related_questions": [
+        "cfc",
+        "common facility centre",
+        "common facility centres",
+        "सामान्य सुविधा केंद्र"
+      ],
+      "status": "Active",
+      "source_type": "internal_data_record"
+    },
+    {
+      "id": "CONCEPT-007",
+      "name": "margin money",
+      "name_hi": "margin money",
+      "record_type": "Service",
+      "service_subtype": "concept_definition",
+      "category": "Concept Definition",
+      "description": "**Margin Money** सामान्यतः किसी financing arrangement में beneficiary/borrower की अपनी contribution या financing gap को पूरा करने वाली राशि को कहा जाता है। इसकी प्रतिशत दर, सीमा और calculation संबंधित scheme के JSON rules पर निर्भर करती है।",
+      "description_hi": "**Margin Money** सामान्यतः किसी financing arrangement में beneficiary/borrower की अपनी contribution या financing gap को पूरा करने वाली राशि को कहा जाता है। इसकी प्रतिशत दर, सीमा और calculation संबंधित scheme के JSON rules पर निर्भर करती है।",
+      "keywords": [
+        "margin money",
+        "margin money meaning",
+        "मार्जिन मनी"
+      ],
+      "synonyms": [
+        "margin money",
+        "margin money meaning",
+        "मार्जिन मनी"
+      ],
+      "colloquial_searches": [
+        "margin money",
+        "margin money meaning",
+        "मार्जिन मनी"
+      ],
+      "related_questions": [
+        "margin money",
+        "margin money meaning",
+        "मार्जिन मनी"
+      ],
+      "status": "Active",
+      "source_type": "internal_data_record"
+    },
+    {
+      "id": "CONCEPT-008",
+      "name": "udyam assist",
+      "name_hi": "udyam assist",
+      "record_type": "Service",
+      "service_subtype": "concept_definition",
+      "category": "Concept Definition",
+      "description": "**Udyam Assist Platform** informal/micro enterprises को formalisation और MSME ecosystem तक पहुँच में सहायता देने के लिए उपयोग किया जाने वाला platform है। इससे जुड़ी सेवा-विशेष जानकारी current services.json से निर्धारित होगी।",
+      "description_hi": "**Udyam Assist Platform** informal/micro enterprises को formalisation और MSME ecosystem तक पहुँच में सहायता देने के लिए उपयोग किया जाने वाला platform है। इससे जुड़ी सेवा-विशेष जानकारी current services.json से निर्धारित होगी।",
+      "keywords": [
+        "udyam assist",
+        "udyam assist platform",
+        "उद्यम असिस्ट प्लेटफॉर्म"
+      ],
+      "synonyms": [
+        "udyam assist",
+        "udyam assist platform",
+        "उद्यम असिस्ट प्लेटफॉर्म"
+      ],
+      "colloquial_searches": [
+        "udyam assist",
+        "udyam assist platform",
+        "उद्यम असिस्ट प्लेटफॉर्म"
+      ],
+      "related_questions": [
+        "udyam assist",
+        "udyam assist platform",
+        "उद्यम असिस्ट प्लेटफॉर्म"
+      ],
+      "status": "Active",
+      "source_type": "internal_data_record"
+    },
+    {
+      "id": "CONCEPT-009",
+      "name": "working capital",
+      "name_hi": "working capital",
+      "record_type": "Service",
+      "service_subtype": "concept_definition",
+      "category": "Concept Definition",
+      "description": "**Working Capital** व्यवसाय के रोज़मर्रा के संचालन के लिए आवश्यक funds को कहा जाता है, जैसे inventory, receivables, wages, utilities और अन्य short-term operating needs।",
+      "description_hi": "**Working Capital** व्यवसाय के रोज़मर्रा के संचालन के लिए आवश्यक funds को कहा जाता है, जैसे inventory, receivables, wages, utilities और अन्य short-term operating needs।",
+      "keywords": [
+        "working capital",
+        "working capital meaning",
+        "कार्यशील पूंजी"
+      ],
+      "synonyms": [
+        "working capital",
+        "working capital meaning",
+        "कार्यशील पूंजी"
+      ],
+      "colloquial_searches": [
+        "working capital",
+        "working capital meaning",
+        "कार्यशील पूंजी"
+      ],
+      "related_questions": [
+        "working capital",
+        "working capital meaning",
+        "कार्यशील पूंजी"
+      ],
+      "status": "Active",
+      "source_type": "internal_data_record"
+    },
+    {
+      "id": "MSME-CLASSIFICATION-001",
+      "name": "MSME Classification",
+      "name_hi": "MSME वर्गीकरण",
+      "record_type": "Service",
+      "category": "MSME Information",
+      "category_hi": "एमएसएमई जानकारी",
+      "service_subtype": "msme_classification",
+      "description": "Current official MSME classification rules using investment and annual turnover ceilings. Final classification requires both criteria.",
+      "description_hi": "वर्तमान आधिकारिक MSME वर्गीकरण नियम; अंतिम श्रेणी निवेश और वार्षिक टर्नओवर दोनों मानदंडों पर निर्भर करती है।",
+      "keywords": [
+        "MSME classification",
+        "micro small medium",
+        "Udyam classification",
+        "turnover category",
+        "investment category",
+        "एमएसएमई वर्गीकरण",
+        "टर्नओवर श्रेणी",
+        "निवेश श्रेणी"
+      ],
+      "source_url": "https://udyamregistration.gov.in/Important.aspx",
+      "official_portal": "https://udyamregistration.gov.in/",
+      "last_updated": "2026-08-31",
+      "verification_note": "Official Udyam Registration portal currently states: Micro investment <= ₹2.5 crore and turnover <= ₹10 crore; Small <= ₹25 crore and <= ₹100 crore; Medium <= ₹125 crore and <= ₹500 crore.",
+      "eligibility": "Applicable to enterprises seeking MSME classification under the current Udyam criteria; final category requires both investment and turnover.",
+      "eligibility_hi": "वर्तमान उद्यम मानदंड के अनुसार MSME वर्गीकरण जानने वाले उद्यमों के लिए; अंतिम श्रेणी के लिए निवेश और टर्नओवर दोनों देखे जाते हैं।",
+      "benefits": [
+        "Determines current MSME category using both investment and turnover ceilings.",
+        "Helps route users to relevant MSME scheme eligibility and support."
+      ],
+      "benefits_hi": [
+        "निवेश और टर्नओवर दोनों सीमाओं के आधार पर वर्तमान MSME श्रेणी निर्धारित करने में मदद।",
+        "उपयुक्त MSME योजना/सहायता की पहचान में मदद।"
+      ],
+      "application_portal": "https://udyamregistration.gov.in/",
+      "source_verification_note": "Current MSME classification thresholds cross-checked against the official Udyam Registration portal on 2026-08-31; final classification requires both investment and turnover."
+    },
+    {
+      "id": "DEPT-001",
+      "name": "UP MSME Department & Support Directory",
+      "name_hi": "उत्तर प्रदेश MSME विभाग एवं सहायता निर्देशिका",
+      "record_type": "Service",
+      "category": "Official Directory",
+      "category_hi": "आधिकारिक निर्देशिका",
+      "service_subtype": "department_directory",
+      "description": "Verified official directory of UP MSME-related departments, agencies and support portals published by UP MSME 1-Connect.",
+      "description_hi": "UP MSME 1-Connect पर प्रकाशित सत्यापित विभाग, एजेंसियों और सहायता पोर्टलों की आधिकारिक निर्देशिका।",
+      "source_url": "https://msme1connect.up.gov.in/department-directory",
+      "source_type": "official_government_portal",
+      "last_updated": "2026-08-31",
+      "source_verification_note": "Department names and website links were transcribed from the official UP MSME 1-Connect Departments Directory page on 31-Aug-2026. No local office contact is inferred from these entries.",
+      "official_portal": "https://msme1connect.up.gov.in/department-directory",
+      "departments": [
+        {
+          "name": "Infrastructure & Industrial Development Dept. (IIDD, UP Govt) – Invest UP Portal",
+          "category": "MSME Departments",
+          "description": "Industrial policy and investment promotion",
+          "url": "https://invest.up.gov.in/"
+        },
+        {
+          "name": "Invest Uttar Pradesh (State Investment Promotion Agency)",
+          "category": "MSME Departments",
+          "description": "State investment promotion",
+          "url": "https://invest.up.gov.in/"
+        },
+        {
+          "name": "Uttar Pradesh State Industrial Development Authority (UPSIDA)",
+          "category": "MSME Departments",
+          "description": "Industrial land and park development",
+          "url": "https://onlineupsida.com/"
+        },
+        {
+          "name": "Uttar Pradesh Expressways Industrial Development Authority (UPEIDA)",
+          "category": "MSME Departments",
+          "description": "Expressway-linked industrial zones",
+          "url": "https://upeida.up.gov.in/"
+        },
+        {
+          "name": "Uttar Pradesh Financial Corporation (UPFC)",
+          "category": "MSME Departments",
+          "description": "Industrial loans and funding support",
+          "url": "https://upfcindia.com/"
+        },
+        {
+          "name": "Pradeshiya Industrial & Investment Corporation of UP (PICUP)",
+          "category": "MSME Departments",
+          "description": "Industrial investment and funding",
+          "url": "https://picupindia.com/"
+        },
+        {
+          "name": "Nivesh Mitra (UP Single Window Clearance Portal)",
+          "category": "MSME Departments",
+          "description": "Clearances and approvals portal",
+          "url": "https://niveshmitra.up.nic.in/"
+        },
+        {
+          "name": "Mukhya Mantri Udyami Mitra (Investor Facilitation Scheme)",
+          "category": "MSME Departments",
+          "description": "Investor facilitation",
+          "url": "https://invest.up.gov.in/"
+        },
+        {
+          "name": "Udyam Registration Portal (MSME Registration – GoI)",
+          "category": "MSME Departments",
+          "description": "National MSME registration portal",
+          "url": "https://udyamregistration.gov.in/"
+        },
+        {
+          "name": "Yamuna Expressway Industrial Development Authority",
+          "category": "Infrastructure",
+          "description": "Expressway-linked industrial zones",
+          "url": "https://www.yamunaexpresswayauthority.com/"
+        },
+        {
+          "name": "Noida Authority",
+          "category": "Infrastructure",
+          "description": "Urban-industrial infrastructure management",
+          "url": "https://www.noidaauthorityonline.in/"
+        },
+        {
+          "name": "MSME Development Institute Kanpur",
+          "category": "MSME Support",
+          "description": "MSME training and advisory",
+          "url": "https://msmedikanpur.gov.in/"
+        },
+        {
+          "name": "Labour Department",
+          "category": "Labour & Employment",
+          "description": "Worker welfare and labour law enforcement",
+          "url": "https://uplabour.gov.in/"
+        },
+        {
+          "name": "Electrical Safety Department",
+          "category": "Compliance",
+          "description": "Electrical safety regulations",
+          "url": "https://vidyutsuraksha.org/"
+        },
+        {
+          "name": "Legal Metrology",
+          "category": "Compliance",
+          "description": "Weights and measures regulation",
+          "url": "https://legalmetrology-up.gov.in/"
+        },
+        {
+          "name": "Registrar of Firms & Societies",
+          "category": "Business Registration",
+          "description": "Firm and society registration",
+          "url": "https://uprfsc.gov.in/"
+        },
+        {
+          "name": "Revenue Department",
+          "category": "Land & Revenue",
+          "description": "Land records and revenue collection",
+          "url": "https://bor.up.nic.in/"
+        },
+        {
+          "name": "Stamp & Registration Department",
+          "category": "Revenue",
+          "description": "Property registration and stamp duty",
+          "url": "https://igrsup.gov.in/"
+        },
+        {
+          "name": "Urban Development Department",
+          "category": "Urban Governance",
+          "description": "City planning and development",
+          "url": "https://urbandevelopment.up.nic.in/"
+        },
+        {
+          "name": "Housing Department (UPAVP)",
+          "category": "Urban Development",
+          "description": "Housing schemes and infrastructure",
+          "url": "https://upavp.in/"
+        },
+        {
+          "name": "Public Works Department (PWD)",
+          "category": "Infrastructure",
+          "description": "Roads and public infrastructure",
+          "url": "https://uppwd.gov.in/"
+        },
+        {
+          "name": "Forest Department",
+          "category": "Environment",
+          "description": "Forest and wildlife conservation",
+          "url": "https://upforest.gov.in/"
+        },
+        {
+          "name": "Food Safety & Drug Administration",
+          "category": "Health",
+          "description": "Food and drug quality control",
+          "url": "https://fsdaup.gov.in/"
+        },
+        {
+          "name": "Fire Services Department",
+          "category": "Public Safety",
+          "description": "Fire prevention and emergency services",
+          "url": "https://upfireservice.gov.in/"
+        }
+      ]
+    },
+    {
+      "id": "OFFICIAL-RESOURCES-001",
+      "name": "Official Policies, GO & Document Registry",
+      "name_hi": "आधिकारिक नीति, शासनादेश एवं दस्तावेज़ रजिस्ट्री",
+      "record_type": "Service",
+      "category": "Official Resources",
+      "category_hi": "आधिकारिक संसाधन",
+      "service_subtype": "official_resources",
+      "description": "Verified official policy documents, GO/document hubs and government portals; direct documents are shown only where verified.",
+      "description_hi": "सत्यापित आधिकारिक नीति दस्तावेज़, शासनादेश/दस्तावेज़ हब और सरकारी पोर्टल; direct document links केवल सत्यापित होने पर दिखाए जाते हैं।",
+      "source_url": "https://msme1connect.up.gov.in/department-directory",
+      "official_portal": "https://msme1connect.up.gov.in/",
+      "source_type": "official_government_portal",
+      "last_updated": "2026-08-31",
+      "source_verification_note": "Policy document URLs were obtained from the official UP MSME 1-Connect Policy Document & GO directory on 31-Aug-2026. This registry does not infer GO numbers or dates when they are not captured from the document itself.",
+      "policy_catalog": [
+        {
+          "name": "Mukhyamantri Yuva Swarojgar Yojana Government Order / Details & Documents",
+          "aliases": [
+            "MYSY",
+            "MYSY GO",
+            "MYSY government order",
+            "MYSY government order pdf",
+            "MYSY ka GO",
+            "MYSY ka government order"
+          ],
+          "document_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+          "source_url": "https://msme1connect.up.gov.in/scheme-list/mukhyamantri-yuva-swarojgar-yojana",
+          "type": "official_scheme_document_hub",
+          "verified": "2026-08-31",
+          "note": "The current official scheme page lists the Government order under Details & Documents. A direct PDF action URL is not exposed by the fetched page, so the verified scheme page is used as the document hub rather than inventing a direct PDF URL."
+        },
+        {
+          "name": "UP MSME Promotion Policy 2022",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_MSME_Policy_2022.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31",
+          "aliases": [
+            "MSME Policy 2022",
+            "UP MSME Policy 2022",
+            "एमएसएमई नीति 2022"
+          ]
+        },
+        {
+          "name": "UP Textile and Garmenting Policy 2022",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Textile_Policy_2022.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31",
+          "aliases": [
+            "UP Textile Policy 2022",
+            "Textile Policy 2022",
+            "टेक्सटाइल पॉलिसी 2022"
+          ]
+        },
+        {
+          "name": "UP Food Processing Industry Policy 2023",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Food_Processing_Industry_Policy_2023.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31",
+          "aliases": [
+            "UP Food Processing Policy 2023",
+            "Food Processing Policy 2023"
+          ]
+        },
+        {
+          "name": "UP Dairy Development and Milk Products Promotion Policy 2022",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Dairy_Development_and_Milk_products_Promotion_Policy_2022.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP State Bio-Energy Policy 2022",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_State_BioEnergy_Policy_2022.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP Electric Vehicle Manufacturing and Mobility Policy 2022",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Electric_Vehicle_Manufacturing_and_Mobility_Policy_2022.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP Poultry Establishment Policy 2022",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Poultry_Establishment_Policy_2022.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP Semiconductor Policy 2024",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Semiconductor_Policy_2024.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP Agriculture Export Policy 2021",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Agriculture_Export_Policy_2021.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP Industrial Investment & Employment Promotion Policy 2022",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_Industrial_Investment_Employment_Promotion_Policy_2022.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "Leather and Footwear Policy 2025",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Leather_and_Footwear_Policy_2025.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31",
+          "aliases": [
+            "UP Leather Footwear Policy 2025",
+            "Leather Footwear Policy 2025"
+          ]
+        },
+        {
+          "name": "UP Aerospace and Defence Unit and Employment Promotion Policy 2024",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Aerospace_and_Defence_Unit_and_Employment_Promotion_Policy_2024.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "Bioplastic Industry Policy 2024 in Uttar Pradesh",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Bioplastic_Industry_Policy_2024_in_UttarPradesh.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP Green Hydrogen Policy 2024",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Green_Hydrogen_Policy.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31",
+          "aliases": [
+            "Green Hydrogen Policy 2024",
+            "हरित हाइड्रोजन नीति 2024"
+          ]
+        },
+        {
+          "name": "UP Pharmaceutical and Medical Device Policy 2023",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/UP_Pharmaceutical_and_Medical_Device_Policy_2023.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "Tourism Policy 2022",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Tourism_Policy_2022.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "IT and ITeS Policy of Uttar Pradesh 2022",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/IT_and_ITeS_Policy_of_UP_2022.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31",
+          "aliases": [
+            "UP IT ITeS Policy 2022",
+            "IT ITeS Policy 2022"
+          ]
+        },
+        {
+          "name": "Uttar Pradesh Startup Policy 2020 (First Amendment 2022)",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_Startup_Policy_2020_First_Amendment_2022.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31",
+          "aliases": [
+            "UP Startup Policy 2020",
+            "Startup Policy 2020"
+          ]
+        },
+        {
+          "name": "Uttar Pradesh Defence and Aerospace Unit and Employment Promotion Policy 2022",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_Defence_and_Aerospace_Unit_and_Employment_Promotion_Policy_2022.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "Uttar Pradesh Data Center Policy 2021",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_DataCenter_Policy_2021.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "Uttar Pradesh Pharmaceutical Policy 2018",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_Pharmaceutical_Policy_2018.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "Uttar Pradesh Export Promotion Policy 2025-30",
+          "document_url": "https://msme1connect.up.gov.in/pdf/Policies/Uttar_Pradesh_Export_Promotion_Policy_2025.pdf",
+          "source_directory": "https://msme1connect.up.gov.in/",
+          "verified": "2026-08-31",
+          "aliases": [
+            "UP Export Promotion Policy 2025-30",
+            "UP Export Policy 2025-30",
+            "Export Promotion Policy 2025-30",
+            "निर्यात प्रोत्साहन नीति 2025-30"
+          ],
+          "document_status": "Draft (as shown on official PDF cover)",
+          "verification_note": "Official PDF was directly checked on 31-Aug-2026; cover explicitly labels the document Draft. Do not describe it as a final notified policy without a later official notification."
+        }
+      ],
+      "official_hubs": [
+        {
+          "name": "UP ODOP Portal",
+          "url": "https://odopup.in/"
+        },
+        {
+          "name": "UP MSME 1-Connect",
+          "url": "https://msme1connect.up.gov.in/"
+        },
+        {
+          "name": "UPMSME Directorate Portal",
+          "url": "https://www.diupmsme.upsdc.gov.in/"
+        },
+        {
+          "name": "DFS PMMY",
+          "url": "https://financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy"
+        },
+        {
+          "name": "UP MSME 1-Connect Departments Directory",
+          "url": "https://msme1connect.up.gov.in/departments"
+        },
+        {
+          "name": "UP ODOP Common Facility Centre List",
+          "url": "https://odopup.in/en/article/common-facility-centre-list"
+        },
+        {
+          "name": "UP ODOP Training & Toolkit source PDF",
+          "url": "https://msme1connect.up.gov.in/GovernmentScheme/GovernmentScheme638769666097415675.pdf"
+        },
+        {
+          "name": "Udyam Registration Portal",
+          "url": "https://udyamregistration.gov.in/",
+          "type": "official_government_portal",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "Udyam Classification – Important",
+          "url": "https://udyamregistration.gov.in/Important.aspx",
+          "type": "official_government_portal",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "Udyam 24.10.2025 Reverse-Graduation Clarification",
+          "url": "https://udyamregistration.gov.in/docs/Circular_reverse_24102025.pdf",
+          "type": "official_circular",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP MSME 1-Connect Department Directory",
+          "url": "https://msme1connect.up.gov.in/department-directory",
+          "type": "official_directory",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP ODOP District-wise Products",
+          "url": "https://odopup.in/en/districts",
+          "type": "official_district_product_directory",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP ODOP CFC List",
+          "url": "https://odopup.in/en/resources/cfc-list",
+          "type": "official_cfc_directory",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP ODOP QCI Compendium",
+          "url": "https://odopup.in/en/resources/qci-compendium",
+          "type": "official_compendium",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP ODOP Product Videos",
+          "url": "https://odopup.in/en/knowledge-base/project-video",
+          "type": "official_media_index",
+          "verified": "2026-08-31"
+        },
+        {
+          "name": "UP ODOP GI Products",
+          "url": "https://odopup.in/gi-products",
+          "type": "official_product_reference",
+          "verified": "2026-08-31"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "odop_product_source": "https://odopup.in/en/districts",
+    "odop_products_verified_on": "2026-08-31",
+    "department_directory_source": "https://msme1connect.up.gov.in/department-directory",
+    "department_directory_verified_on": "2026-08-31"
+  }
+}

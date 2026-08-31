@@ -1,0 +1,41 @@
+{
+  "base_url": "http://127.0.0.1:3000/api/ask",
+  "duration_ms": 180400,
+  "configured_duration_ms": 180000,
+  "concurrency": 20,
+  "requests": {
+    "total": 2770,
+    "pass": 2770,
+    "fail": 0,
+    "requests_per_second": 15.35
+  },
+  "errors": {
+    "http_429": 0,
+    "http_5xx": 0,
+    "timeouts": 0,
+    "validation_errors": []
+  },
+  "latency_ms": {
+    "min": 325,
+    "p50": 1209,
+    "p95": 1923,
+    "max": 2630,
+    "avg": 1282.1
+  },
+  "server": {
+    "pid": 28964,
+    "first_sample": {
+      "t_ms": 8963,
+      "rss_mb": 228.234375,
+      "cpu_s": 41.046875
+    },
+    "last_sample": {
+      "t_ms": 179134,
+      "rss_mb": 276.5546875,
+      "cpu_s": 219.796875
+    },
+    "memory_growth_mb": 48.3203125
+  },
+  "samples_count": 35,
+  "verdict": "PASS"
+}

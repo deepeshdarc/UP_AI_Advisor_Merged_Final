@@ -1,0 +1,472 @@
+[
+  {
+    "id": "G01",
+    "q": "PMEGP kya hai?",
+    "mode": "scheme_detail_full",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "PMEGP",
+      "आधिकारिक पोर्टल"
+    ]
+  },
+  {
+    "id": "G02",
+    "q": "PMEGP me 20 lakh project urban general manufacturing",
+    "mode": "calculation",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "सब्सिडी",
+      "स्थान|श्रेणी|क्षेत्र"
+    ]
+  },
+  {
+    "id": "G03",
+    "q": "PMEGP me 20 lakh project, urban, general, manufacturing — subsidy, contribution aur bank loan batao.",
+    "mode": "calculation",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "3",
+      "2",
+      "15"
+    ]
+  },
+  {
+    "id": "G04",
+    "q": "MYSY me 10 lakh manufacturing project me kitna loan",
+    "mode": "calculation",
+    "scheme": "CREDIT-002",
+    "contains": [
+      "7.5"
+    ]
+  },
+  {
+    "id": "G05",
+    "q": "CM-YUVA me 8 lakh project me margin money kitni?",
+    "mode": "calculation",
+    "scheme": "CREDIT-001",
+    "contains": [
+      "0.8"
+    ]
+  },
+  {
+    "id": "G06",
+    "q": "ODOP Margin Money me 20 lakh project me subsidy kitni?",
+    "mode": "calculation",
+    "scheme": "CREDIT-003",
+    "contains": [
+      "5"
+    ]
+  },
+  {
+    "id": "G07",
+    "q": "ODOP CFC me 8 crore project me SPV ka kitna share?",
+    "mode": "calculation",
+    "scheme": "INFRA-003",
+    "contains": [
+      "1.6",
+      "20"
+    ]
+  },
+  {
+    "id": "G08",
+    "q": "MSE-CDP me 10 crore CFC general project.",
+    "mode": "calculation",
+    "scheme": "INFRA-004",
+    "contains": [
+      "7",
+      "2",
+      "1"
+    ]
+  },
+  {
+    "id": "G09",
+    "q": "MICE scheme me 99 participants",
+    "mode": "calculation",
+    "scheme": "MKT-007",
+    "contains": [
+      "99",
+      "0"
+    ]
+  },
+  {
+    "id": "G10",
+    "q": "MICE scheme me 100 participants",
+    "mode": "calculation",
+    "scheme": "MKT-007",
+    "contains": [
+      "100",
+      "7",
+      "6"
+    ]
+  },
+  {
+    "id": "G11",
+    "q": "MICE scheme me 250 participants",
+    "mode": "calculation",
+    "scheme": "MKT-007",
+    "contains": [
+      "250",
+      "17.5",
+      "6"
+    ]
+  },
+  {
+    "id": "G12",
+    "q": "PMEGP aur MUDRA mein kya antar hai",
+    "mode": "comparison",
+    "contains": [
+      "PMEGP",
+      "MUDRA"
+    ]
+  },
+  {
+    "id": "G13",
+    "q": "Mere paas 25 lakh hain. Main rural area me food processing unit lagana chahta hoon. General category hoon. PMEGP, MYSY aur ODOP Margin Money me difference batao aur calculation karo.",
+    "mode": "calculated_comparison",
+    "contains": [
+      "PMEGP",
+      "MYSY",
+      "ODOP",
+      "6.25",
+      "18.75"
+    ]
+  },
+  {
+    "id": "G14",
+    "q": "MSE-CDP aur ODOP CFC me difference? 8 crore funding compare karo",
+    "mode": "calculated_comparison",
+    "contains": [
+      "ODOP CFC",
+      "MSE-CDP",
+      "6.4",
+      "1.6",
+      "5.6",
+      "0.8"
+    ]
+  },
+  {
+    "id": "G15",
+    "q": "Main 29 saal ka hoon aur mujhe training + loan + marketing support chahiye. Mere business ke liye pehle kaunsi scheme dekhu?",
+    "mode": "recommendation",
+    "contains": [
+      "PMEGP",
+      "Training",
+      "Marketing"
+    ]
+  },
+  {
+    "id": "G16",
+    "q": "Meri existing manufacturing unit chal rahi hai. Ab expansion ke liye 40 lakh chahiye. Main urban general hoon. PMEGP use kar sakta hoon?",
+    "mode": "eligibility_check",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "पात्र",
+      "नई इकाई",
+      "CM-YUVA"
+    ]
+  },
+  {
+    "id": "G17",
+    "q": "PMEGP loan kaise lein",
+    "mode": "process",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "PMEGP"
+    ]
+  },
+  {
+    "id": "G18",
+    "q": "PMEGP official portal kya hai",
+    "mode": "info_get",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "msme1connect"
+    ]
+  },
+  {
+    "id": "G19",
+    "q": "MUDRA ke documents",
+    "mode": "documents",
+    "scheme": "CREDIT-005",
+    "contains": [
+      "Proof of Identity",
+      "Business plan"
+    ]
+  },
+  {
+    "id": "G20",
+    "q": "MUDRA loan kaun le sakta hai",
+    "mode": "eligibility_info",
+    "scheme": "CREDIT-005"
+  },
+  {
+    "id": "G21",
+    "q": "handloom scheme",
+    "mode": "clarification_needed",
+    "contains": [
+      "Textile",
+      "Handloom",
+      "Powerloom"
+    ]
+  },
+  {
+    "id": "G22",
+    "q": "CFC kya hai?",
+    "mode": "concept",
+    "scheme": "CONCEPT-006",
+    "contains": [
+      "Common Facility Centre"
+    ]
+  },
+  {
+    "id": "G23",
+    "q": "https://example.com",
+    "mode": "clarification_needed"
+  },
+  {
+    "id": "G24",
+    "q": "Who is Elon Musk?",
+    "mode": "data_unavailable"
+  },
+  {
+    "id": "G25",
+    "q": "meri age 30 hai mujhe koi yojna batao",
+    "mode": "data_unavailable"
+  },
+  {
+    "id": "G26",
+    "q": "mujhe business ke liye loan aur subsidy chahiye",
+    "mode": "recommendation",
+    "contains": [
+      "CM-YUVA|PMEGP|MUDRA"
+    ]
+  },
+  {
+    "id": "G27",
+    "q": "MYSY me application kaise hota hai?",
+    "mode": "process",
+    "scheme": "CREDIT-002",
+    "contains": [
+      "process|प्रक्रिया"
+    ]
+  },
+  {
+    "id": "G28",
+    "q": "PMEGP me 30 lakh service project hai, urban general",
+    "mode": "calculation",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "20",
+      "3",
+      "15"
+    ]
+  },
+  {
+    "id": "G29",
+    "q": "PMEGP me 60 lakh manufacturing project, rural special hai",
+    "mode": "calculation",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "50"
+    ]
+  },
+  {
+    "id": "G30",
+    "q": "ODOP Margin Money me 25 lakh project ka subsidy batao",
+    "mode": "calculation",
+    "scheme": "CREDIT-003",
+    "contains": [
+      "6.25"
+    ]
+  },
+  {
+    "id": "G31",
+    "q": "ODOP Margin Money me 150.01 lakh project ka subsidy batao",
+    "mode": "calculation",
+    "scheme": "CREDIT-003",
+    "contains": [
+      "15.001"
+    ]
+  },
+  {
+    "id": "G32",
+    "q": "ODOP CFC funding for 4.01 crore standard project",
+    "mode": "calculation",
+    "scheme": "INFRA-003",
+    "contains": [
+      "0.802"
+    ]
+  },
+  {
+    "id": "G33",
+    "q": "ODOP CFC 10 crore project ka state share aur SPV share calculate karo",
+    "mode": "calculation",
+    "scheme": "INFRA-003",
+    "contains": [
+      "7",
+      "3"
+    ]
+  },
+  {
+    "id": "G34",
+    "q": "MSE-CDP me 15 crore ID_NEW special project.",
+    "mode": "calculation",
+    "scheme": "INFRA-004",
+    "contains": [
+      "10.5",
+      "4.5"
+    ]
+  },
+  {
+    "id": "G35",
+    "q": "MSE-CDP 10 crore special category",
+    "mode": "calculation",
+    "scheme": "INFRA-004",
+    "contains": [
+      "8",
+      "1.5",
+      "0.5"
+    ]
+  },
+  {
+    "id": "G36",
+    "q": "Technology Upgradation me 10 lakh machine par subsidy?",
+    "mode": "calculation",
+    "scheme": "TECH-002",
+    "contains": [
+      "5"
+    ]
+  },
+  {
+    "id": "G37",
+    "q": "MDA international fair me 4 lakh stall par subsidy?",
+    "mode": "calculation",
+    "scheme": "MKT-003",
+    "contains": [
+      "2"
+    ]
+  },
+  {
+    "id": "G38",
+    "q": "Air Freight me 100kg cargo freight 50,000 par subsidy?",
+    "mode": "calculation",
+    "scheme": "MKT-002",
+    "contains": [
+      "0.15"
+    ]
+  },
+  {
+    "id": "G39",
+    "q": "Gateway Port me 20ft container transport 1 lakh par incentive?",
+    "mode": "calculation",
+    "scheme": "MKT-001",
+    "contains": [
+      "0.06"
+    ]
+  },
+  {
+    "id": "G40",
+    "q": "E-Commerce Onboarding Assistance me 4 lakh fee par reimbursement?",
+    "mode": "calculation",
+    "scheme": "MKT-005",
+    "contains": [
+      "3"
+    ]
+  },
+  {
+    "id": "G41",
+    "q": "MYSY me 10 lakh service project me kitna loan",
+    "mode": "calculation",
+    "scheme": "CREDIT-002",
+    "contains": [
+      "7.5|10"
+    ]
+  },
+  {
+    "id": "G42",
+    "q": "PMEGP me 15 lakh rural general manufacturing",
+    "mode": "calculation",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "3.75",
+      "1.5",
+      "9.75"
+    ]
+  },
+  {
+    "id": "G43",
+    "q": "PMEGP me 15 lakh project hai",
+    "mode": "clarification_needed",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "स्थान",
+      "श्रेणी",
+      "क्षेत्र"
+    ]
+  },
+  {
+    "id": "G44",
+    "q": "OBC category se hoon. Kya PMEGP me special category benefit milta hai?",
+    "mode": "info_get",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "OBC",
+      "विशेष श्रेणी"
+    ]
+  },
+  {
+    "id": "G45",
+    "q": "PMEGP me documents batao aur apply karne ke steps bhi.",
+    "mode": "multi_intent",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "दस्तावेज",
+      "प्रक्रिया|steps"
+    ]
+  },
+  {
+    "id": "G46",
+    "q": "PMEGP kya hai aur 20 lakh par subsidy kitni milegi aur documents kya hain",
+    "mode": "multi_intent|calculation",
+    "scheme": "CREDIT-004",
+    "contains": [
+      "PMEGP",
+      "सब्सिडी",
+      "दस्तावेज"
+    ]
+  },
+  {
+    "id": "G47",
+    "q": "PMEGP ya MUDRA ya MYSY me se mere liye kaun sa better hai?",
+    "mode": "comparison|clarification_needed|recommendation",
+    "contains": [
+      "PMEGP",
+      "MUDRA",
+      "MYSY"
+    ]
+  },
+  {
+    "id": "G48",
+    "q": "Mera business ODOP product hai, CFC bhi banana hai aur export bhi karna hai. 3 scheme suggest karo.",
+    "mode": "recommendation|multi_intent",
+    "contains": [
+      "ODOP CFC|ODOP Margin Money|ODPMDA"
+    ]
+  },
+  {
+    "id": "G49",
+    "q": "PMEGP me 15 lakh rural general manufacturing. Ab service kar do.",
+    "mode": "calculation|clarification_needed",
+    "scheme": "CREDIT-004"
+  },
+  {
+    "id": "G50",
+    "q": "MUDRA me project cost 15 lakh ho to PMEGP wala formula mat lagana",
+    "mode": "info_get",
+    "scheme": "CREDIT-005",
+    "contains": [
+      "MUDRA",
+      "formula"
+    ]
+  }
+]

@@ -1,0 +1,761 @@
+{
+  "generated_at": "2026-08-31T13:58:09.656Z",
+  "total_records": 58,
+  "complete_core": 12,
+  "needs_data": 46,
+  "needs_verification": 39,
+  "calculation_schema_issues": 0,
+  "records": [
+    {
+      "type": "Scheme",
+      "id": "TECH-001",
+      "name": "UP MSME Promotion Policy 2022",
+      "missing": [
+        "eligibility"
+      ],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "TECH-002",
+      "name": "U.P. Technology Upgradation Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "TECH-003",
+      "name": "Textile & Garmenting Policy 2022",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "TECH-004",
+      "name": "Mukhya Mantri Handloom & Powerloom Udyog Vikas Yojana",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "TECH-005",
+      "name": "Jhalkari Bai Kori Handloom & Powerloom Development Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "TECH-006",
+      "name": "Atal Bihari Vajpayee Powerloom Bunkar Vidyut Flat Rate Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "TECH-007",
+      "name": "Handloom Weavers Electricity Rate Exemption",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "TECH-008",
+      "name": "Mulkha Mantri Bunkar Saur Urja Yojana",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "CREDIT-001",
+      "name": "Mukhyamantry Yuva Udyami Vikas Abhiyan (CM-YUVA)",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Scheme",
+      "id": "CREDIT-002",
+      "name": "Mukhyamantri Yuva Swarozgar Yojana (MYSY)",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Scheme",
+      "id": "CREDIT-003",
+      "name": "ODOP Margin Money Scheme",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Scheme",
+      "id": "CREDIT-004",
+      "name": "Prime Minister's Employment Generation Programme (PMEGP)",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Scheme",
+      "id": "INFRA-001",
+      "name": "PLEDGE Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "INFRA-002",
+      "name": "Industrial Estate Management Policy",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "INFRA-003",
+      "name": "ODOP CFC (Common Facility Centres) Scheme",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Scheme",
+      "id": "INFRA-004",
+      "name": "MSE-CDP (Micro & Small Enterprises Cluster Development Programme)",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Scheme",
+      "id": "INFRA-005",
+      "name": "Export-Oriented Specific Project Scheme",
+      "missing": [
+        "application_portal"
+      ],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "INFRA-006",
+      "name": "Export Infrastructure Development Scheme (NAVY)",
+      "missing": [
+        "application_portal"
+      ],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "MKT-001",
+      "name": "Gateway Port Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "MKT-002",
+      "name": "Air Freight Rationalization Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "MKT-003",
+      "name": "Marketing Development Assistance (MDA) Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "MKT-004",
+      "name": "ODPMDA Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "MKT-005",
+      "name": "E-Commerce Onboarding Assistance Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "MKT-006",
+      "name": "Dak Ghar Niryat Kendra (DNK) Assistance Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "MKT-007",
+      "name": "MICE Promotion Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "MKT-008",
+      "name": "Export Performance-Based Incentive Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "MKT-009",
+      "name": "Financial Assistance for Service Sector Marketing",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "MKT-010",
+      "name": "Handicraft Marketing Promotion Scheme",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Scheme",
+      "id": "CAP-001",
+      "name": "Vishwakarma Shram Samman Yojana (VSSY)",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "CAP-002",
+      "name": "ODOP Training and Toolkit Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "CAP-003",
+      "name": "Scheme for Training of SC/ST People",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "CREDIT-005",
+      "name": "Pradhan Mantri MUDRA Yojana (MUDRA)",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Scheme",
+      "id": "CAP-004",
+      "name": "Scheme for Training of OBC People",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "SOCIAL-001",
+      "name": "Export Credit Insurance Support Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "SOCIAL-002",
+      "name": "Mukhyamantri Suksham Udyami Dhurgatna Beema Yojana",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "SOCIAL-003",
+      "name": "CM Handicrafts Pension Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "SOCIAL-004",
+      "name": "Distinguished ARTISEN Pension Scheme",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Scheme",
+      "id": "AWARD-001",
+      "name": "U.P. MSME State Award Scheme",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "AWARD-002",
+      "name": "State Export Award (Uttar Pradesh)",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Scheme",
+      "id": "AWARD-003",
+      "name": "Handicrafts Award",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Scheme",
+      "id": "AWARD-004",
+      "name": "Sant Kabir Rajya Hathkargha Award",
+      "missing": [
+        "source_verification_note"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 89
+    },
+    {
+      "type": "Service",
+      "id": "FORM-001",
+      "name": "MSME Classification",
+      "missing": [
+        "benefits",
+        "application_portal"
+      ],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 78
+    },
+    {
+      "type": "Service",
+      "id": "FORM-002",
+      "name": "Udyam Registration",
+      "missing": [
+        "benefits",
+        "application_portal",
+        "last_updated"
+      ],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 67
+    },
+    {
+      "type": "Service",
+      "id": "FORM-003",
+      "name": "Udyam Assist Platform",
+      "missing": [
+        "benefits",
+        "application_portal",
+        "source_url",
+        "source_verification_note",
+        "last_updated"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 44
+    },
+    {
+      "type": "Service",
+      "id": "GRIEV-001",
+      "name": "MSFEC Councils for Delayed Payments (ODR)",
+      "missing": [
+        "benefits",
+        "application_portal",
+        "source_url",
+        "source_verification_note",
+        "last_updated"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 44
+    },
+    {
+      "type": "Service",
+      "id": "MKT-011",
+      "name": "GeM Portal (Government e-Marketplace)",
+      "missing": [
+        "benefits",
+        "application_portal",
+        "source_url",
+        "source_verification_note",
+        "last_updated"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 44
+    },
+    {
+      "type": "Service",
+      "id": "DIRECTORY-001",
+      "name": "District Industries Centre Directory",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Service",
+      "id": "CONCEPT-001",
+      "name": "zed",
+      "missing": [
+        "eligibility",
+        "benefits",
+        "application_portal",
+        "source_url",
+        "source_verification_note",
+        "last_updated"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 33
+    },
+    {
+      "type": "Service",
+      "id": "CONCEPT-002",
+      "name": "carpenter",
+      "missing": [
+        "eligibility",
+        "benefits",
+        "application_portal",
+        "source_url",
+        "source_verification_note",
+        "last_updated"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 33
+    },
+    {
+      "type": "Service",
+      "id": "CONCEPT-004",
+      "name": "treds",
+      "missing": [
+        "eligibility",
+        "benefits",
+        "application_portal",
+        "source_url",
+        "source_verification_note",
+        "last_updated"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 33
+    },
+    {
+      "type": "Service",
+      "id": "CONCEPT-005",
+      "name": "spv",
+      "missing": [
+        "eligibility",
+        "benefits",
+        "application_portal",
+        "source_url",
+        "source_verification_note",
+        "last_updated"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 33
+    },
+    {
+      "type": "Service",
+      "id": "CONCEPT-006",
+      "name": "cfc",
+      "missing": [
+        "eligibility",
+        "benefits",
+        "application_portal",
+        "source_url",
+        "source_verification_note",
+        "last_updated"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 33
+    },
+    {
+      "type": "Service",
+      "id": "CONCEPT-007",
+      "name": "margin money",
+      "missing": [
+        "eligibility",
+        "benefits",
+        "application_portal",
+        "source_url",
+        "source_verification_note",
+        "last_updated"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 33
+    },
+    {
+      "type": "Service",
+      "id": "CONCEPT-008",
+      "name": "udyam assist",
+      "missing": [
+        "eligibility",
+        "benefits",
+        "application_portal",
+        "source_url",
+        "source_verification_note",
+        "last_updated"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 33
+    },
+    {
+      "type": "Service",
+      "id": "CONCEPT-009",
+      "name": "working capital",
+      "missing": [
+        "eligibility",
+        "benefits",
+        "application_portal",
+        "source_url",
+        "source_verification_note",
+        "last_updated"
+      ],
+      "needs_verification": [
+        "source_verification_note"
+      ],
+      "calculation_schema_issue": false,
+      "readiness": 33
+    },
+    {
+      "type": "Service",
+      "id": "MSME-CLASSIFICATION-001",
+      "name": "MSME Classification",
+      "missing": [],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 100
+    },
+    {
+      "type": "Service",
+      "id": "DEPT-001",
+      "name": "UP MSME Department & Support Directory",
+      "missing": [
+        "eligibility",
+        "benefits",
+        "application_portal"
+      ],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 67
+    },
+    {
+      "type": "Service",
+      "id": "OFFICIAL-RESOURCES-001",
+      "name": "Official Policies, GO & Document Registry",
+      "missing": [
+        "eligibility",
+        "benefits",
+        "application_portal"
+      ],
+      "needs_verification": [],
+      "calculation_schema_issue": false,
+      "readiness": 67
+    }
+  ]
+}

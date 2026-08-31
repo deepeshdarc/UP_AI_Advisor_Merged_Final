@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data
+.data/
+storage/
+logs/
+tmp/
+temp/
+
+# Local databases / generated runtime files
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads / user-generated files
+public/uploads/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+
+# Local reports / generated temporary output
+*.log
+npm-debug.log*
+
+# Test generated output
+coverage/
+
+# Local model/cache files
+*.gguf
+*.bin
+*.safetensors
+
+# ZIP packages
+*.zip
